@@ -5,7 +5,7 @@ Scrapes the NEPSE index and all sub-indices from
 clone of them in `F:\MEGA\NEPSE Analysis\NEPSE Index Data`.
 
 * **14 CSV files** with the same names and column layout you supplied
-  (`NEPSE.csv`, `Banking.csv`, `Dev Bank.csv`, `Hotel and Tourism.csv`, ...).
+  (`NEPSE.csv`, `Commercial Banks.csv`, `Development Banks.csv`, `Hotels And Tourism.csv`, `Hydro Power.csv`, `Manufacturing And Processing.csv`, `Microfinance.csv`, `Tradings.csv`, ...).
 * **History from 1997-07-20**, then one new row per trading day.
 * **Holidays skipped.** Holiday history 2007-2027 is seeded from `Holidays List 2007-2027.csv` into `data/holidays/holidays.csv`.
   From **1 January 2027** an automatic check of <https://nepalstock.com/holiday-listing> (*Year in AD*, current year onward) runs on the 1st of every month and is merged into the archive.
@@ -55,6 +55,13 @@ Because part of that file is maintained by hand, it is never overwritten:
 Local sync saves a one-time copy of your original (`Dividend History.original.bak`) before the first change.
 If you edit Cash/Bonus/Total/Announcement/Book Closure by hand, the next sync will replace them with the website's values.
 
+## File names (renamed December 2026)
+File names follow the sector names in the NEPSE listed-securities file (Column E); `NEPSE.csv` keeps its name.
+`Banking` -> `Commercial Banks`, `Dev Bank` -> `Development Banks`, `Hotel and Tourism` -> `Hotels And Tourism`,
+`Hydropower` -> `Hydro Power`, `Manufacture and Processing` -> `Manufacturing And Processing`,
+`MicroFinance` -> `Microfinance`, `Trading` -> `Tradings`. Others are unchanged.
+`scripts\windows\rename_index_files.ps1` renames existing files in a folder (repo or local data folder); it can be re-run safely.
+
 ## Trading calendar
 
 | Period | Trading days |
@@ -93,7 +100,7 @@ Everything lives on F: - nothing is kept in `C:\Users\...`:
 cd "F:\MEGA\NEPSE Analysis\NEPSE Index Scraper\scripts\windows"
 powershell -ExecutionPolicy Bypass -File .\setup_local.ps1 -RepoUrl https://github.com/<user>/<repo>.git
 ```
-Runs at every Windows login, Mon-Fri 17:00, **and a silent check every 5 minutes** (so data from a manual workflow run reaches F: within about 5 minutes; the check is a cheap `git fetch` and only syncs when GitHub has something new; the laptop must be on): `git pull`, then new rows are merged into your CSVs by date
+Runs at every Windows login, Mon-Fri 17:00, **and a silent check every 2 minutes** (so data from a manual workflow run reaches F: within about 5 minutes; the check is a cheap `git fetch` and only syncs when GitHub has something new; the laptop must be on): `git pull`, then new rows are merged into your CSVs by date
 (local rows are never deleted). Check: `Get-Content "F:\MEGA\NEPSE Analysis\NEPSE Index Scraper\logs\local_sync.log" -Tail 20`.
 Tip: exclude the `NEPSE Index Scraper` folder from MEGA sync (it contains `.venv` and `.git`).
 
@@ -108,7 +115,7 @@ setx NEPSE_OUT_DIR "F:\MEGA\NEPSE Analysis\NEPSE Index Data"
 python -m nepse_scraper holidays            # build the holiday archive
 python -m nepse_scraper update              # append new trading days
 python -m nepse_scraper update --force      # scrape even if nothing is due
-python -m nepse_scraper update --indices NEPSE Banking
+python -m nepse_scraper update --indices NEPSE "Commercial Banks"
 python -m nepse_scraper backfill            # re-download everything from 1997-07-20 and merge
 python -m nepse_scraper status              # last date + pending trading days per file
 ```

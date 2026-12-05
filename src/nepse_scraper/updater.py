@@ -93,13 +93,77 @@ def run_update(out_dir: Path, specs: list[IndexSpec], force: bool = False,
     return 0
 
 
+def _legacy_aliases(stem: str) -> list[str]:
+    return [old for old, new in config.LEGACY_NAMES.items() if new == stem]
+
+
+def _find_exact(folder: Path, name: str) -> Path | None:
+    """Exact-case file lookup (NTFS is case-insensitive, so compare real names)."""
+    if not folder.is_dir():
+        return None
+    for f in folder.iterdir():
+        if f.is_file() and f.name == name:
+            return f
+    return None
+
+
+def migrate_legacy_names(dst: Path, specs: list[IndexSpec]) -> None:
+    """Make local file names match the repo names exactly. Never deletes data."""
+    if not dst.is_dir():
+        return
+    for spec in specs:
+        target = spec.file_stem + ".csv"
+        if _find_exact(dst, target):
+            current = True
+        else:
+            current = False
+        for old in _legacy_aliases(spec.file_stem):
+            f = _find_exact(dst, old + ".csv")
+            if f is None:
+                continue
+            if not current:
+                tmp = dst / (target + ".renaming")
+                f.rename(tmp)
+                tmp.rename(dst / target)
+                current = True
+                log.info("renamed %s -> %s", f.name, target)
+            else:
+                keep = dst / "_replaced_old_names"
+                keep.mkdir(exist_ok=True)
+                f.replace(keep / f.name)
+                log.info("moved duplicate %s -> _replaced_old_names", f.name)
+        # case-only difference (e.g. 'Hydropower.csv' vs 'Hydro Power.csv' handled above;
+        # 'Microfinance' vs 'MicroFinance' is case-only)
+        if not current:
+            for f in dst.iterdir():
+                if f.is_file() and f.name.lower() == target.lower() and f.name != target:
+                    tmp = dst / (target + ".renaming")
+                    f.rename(tmp)
+                    tmp.rename(dst / target)
+                    log.info("renamed %s -> %s", f.name, target)
+                    break
+
+
+def _src_path(src: Path, spec: IndexSpec) -> Path:
+    """Repo file for a spec; falls back to legacy names if the repo isn't renamed yet."""
+    p = _csv_path(src, spec)
+    if _find_exact(src, p.name):
+        return p
+    for old in _legacy_aliases(spec.file_stem):
+        f = _find_exact(src, old + ".csv")
+        if f:
+            return f
+    return p
+
+
 def run_sync(src: Path, dst: Path, specs: list[IndexSpec],
              fund_src: Path | None = None, fund_dst: Path | None = None) -> int:
     """Merge the repo's data into the local clone folder (never deletes local rows)."""
     dst.mkdir(parents=True, exist_ok=True)
+    migrate_legacy_names(dst, specs)
     code = 0
     for spec in specs:
-        s, d = _csv_path(src, spec), _csv_path(dst, spec)
+        s, d = _src_path(src, spec), _csv_path(dst, spec)
         if not s.exists():
             log.warning("%s: no source file %s", spec.file_stem, s)
             code = 1

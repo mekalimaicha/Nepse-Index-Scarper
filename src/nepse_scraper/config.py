@@ -65,19 +65,19 @@ class IndexSpec:
 
 INDICES: tuple[IndexSpec, ...] = (
     IndexSpec("NEPSE", ("NEPSE Index",)),
-    IndexSpec("Banking", ("Banking SubIndex", "Banking Index")),
-    IndexSpec("Dev Bank", ("Development Bank Index",)),
+    IndexSpec("Commercial Banks", ("Banking SubIndex", "Banking Index")),
+    IndexSpec("Development Banks", ("Development Bank Index",)),
     IndexSpec("Finance", ("Finance Index",)),
-    IndexSpec("Hotel and Tourism", ("Hotels And Tourism", "Hotel And Tourism")),
-    IndexSpec("Hydropower", ("HydroPower Index", "Hydropower Index")),
+    IndexSpec("Hotels And Tourism", ("Hotels And Tourism", "Hotel And Tourism")),
+    IndexSpec("Hydro Power", ("HydroPower Index", "Hydropower Index")),
     IndexSpec("Investment", ("Investment", "Investment Index")),
     IndexSpec("Life Insurance", ("Life Insurance",)),
-    IndexSpec("Manufacture and Processing", ("Manufacturing And Processing", "Manufacture And Processing")),
-    IndexSpec("MicroFinance", ("Microfinance Index", "Micro Finance Index")),
+    IndexSpec("Manufacturing And Processing", ("Manufacturing And Processing", "Manufacture And Processing")),
+    IndexSpec("Microfinance", ("Microfinance Index", "Micro Finance Index")),
     IndexSpec("Mutual Fund", ("Mutual Fund",)),
     IndexSpec("Non Life Insurance", ("Non Life Insurance",)),
     IndexSpec("Others", ("Others Index",)),
-    IndexSpec("Trading", ("Trading Index",)),
+    IndexSpec("Tradings", ("Trading Index",)),
     # Present in the site dropdown but not among your 14 files - off by default.
     # Set enabled=True to also clone them.
     IndexSpec("Float", ("Float Index",), enabled=False),
@@ -87,6 +87,16 @@ INDICES: tuple[IndexSpec, ...] = (
 )
 
 
+# File names used before the final rename (file names now follow the sector names of the NEPSE listed-securities file).
+# Still accepted by --indices; the files themselves are renamed by scripts/windows/rename_index_files.ps1.
+LEGACY_NAMES = {
+    "Banking": "Commercial Banks", "Dev Bank": "Development Banks", "Development Bank": "Development Banks",
+    "Hotel and Tourism": "Hotels And Tourism", "Hotels and Tourism": "Hotels And Tourism", "Hydropower": "Hydro Power",
+    "Manufacture and Processing": "Manufacturing And Processing", "Manufacturing and Processing": "Manufacturing And Processing",
+    "MicroFinance": "Microfinance", "Trading": "Tradings",
+}
+
+
 def norm_label(text: str) -> str:
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
@@ -94,7 +104,7 @@ def norm_label(text: str) -> str:
 def enabled_indices(names: list[str] | None = None) -> list[IndexSpec]:
     if not names:
         return [i for i in INDICES if i.enabled]
-    wanted = {norm_label(n) for n in names}
+    wanted = {norm_label(LEGACY_NAMES.get(n, n)) for n in names}
     picked = [i for i in INDICES if norm_label(i.file_stem) in wanted]
     missing = wanted - {norm_label(i.file_stem) for i in picked}
     if missing:

@@ -16,7 +16,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     def common(sp, out=True):
         sp.add_argument("--indices", nargs="*", metavar="NAME",
-                        help="Only these indices (file names without .csv, e.g. NEPSE Banking). Default: all enabled.")
+                        help="Only these indices (file names without .csv, e.g. NEPSE "Commercial Banks"). Default: all enabled.")
         sp.add_argument("--headed", action="store_true", help="Show the browser window (debugging).")
         if out:
             sp.add_argument("--out", metavar="DIR",

@@ -143,3 +143,30 @@ def test_merger_snapshot_sync(tmp_path):
     updater.sync_snapshots(src, dst)
     assert (dst / config.MERGER_FILE).read_bytes() == b"Status,A\r\nCompleted,1\r\n"
     assert not (dst / config.LOCKIN_FILE).exists()          # missing source files are skipped, not errors
+
+
+def test_index_file_names_match_config():
+    """Every enabled index has a CSV of exactly that name in data/indices (and nothing else is there)."""
+    need = {i.file_stem + ".csv" for i in config.INDICES if i.enabled}
+    have = {p.name for p in DATA.glob("*.csv")}
+    assert need == have, sorted(need ^ have)
+    for new in ("Commercial Banks", "Development Banks", "Hotels And Tourism", "Hydro Power",
+                "Manufacturing And Processing", "Microfinance", "Tradings"):
+        assert new + ".csv" in have
+    legacy = [s.file_stem for s in config.enabled_indices(["Banking", "MicroFinance", "Dev Bank", "Hydropower"])]
+    assert legacy == ["Commercial Banks", "Development Banks", "Hydro Power", "Microfinance"]
+
+
+def test_migrate_legacy_names(tmp_path):
+    from nepse_scraper import updater, config
+    specs = config.enabled_indices(None) if hasattr(config, "enabled_indices") else []
+    (tmp_path / "Banking.csv").write_text("a")
+    (tmp_path / "MicroFinance.csv").write_text("b")
+    (tmp_path / "Hydropower.csv").write_text("c")
+    (tmp_path / "Hydro Power.csv").write_text("new")
+    updater.migrate_legacy_names(tmp_path, specs)
+    names = {p.name for p in tmp_path.iterdir()}
+    assert "Commercial Banks.csv" in names and "Microfinance.csv" in names
+    assert "Banking.csv" not in names and "MicroFinance.csv" not in names
+    assert (tmp_path / "Hydro Power.csv").read_text() == "new"
+    assert (tmp_path / "_replaced_old_names" / "Hydropower.csv").exists()

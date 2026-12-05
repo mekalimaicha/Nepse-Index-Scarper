@@ -9,7 +9,7 @@
 #>
 param(
     [string]$Time = "17:00",
-    [int]$PollMinutes = 5,
+    [int]$PollMinutes = 2,
     [string]$Dest     = "F:\MEGA\NEPSE Analysis\NEPSE Index Data",
     [string]$FundDest = "F:\MEGA\NEPSE Analysis\Fundamental Data\Fundamental Data sheets",
     [string]$Python   = "",
