@@ -1,876 +1,879 @@
 ﻿S.N.,SYMBOL,Company,Bonus (%),Cash (%),Total (%),Announcement Date,Book Closure Date,Distribution Date,Bonus Listing Date,Fiscal Year
 1,SMCL,Sopan Multiple Company Limited,5,5.53,10.53,11/13/2026,,,,2083/2084
-2,SYPNL,SY Panel Nepal Limited,8,0.42,8.42,12/20/2026,2027-01-02,,,2082/2083
-3,LBBL,Lumbini Bikas Bank Limited,4,6,10,12/18/2026,,,,2082/2083
-4,EDBL,Excel Development Bank Limited,,8.5,8.5,12/17/2026,,,,2082/2083
-5,MEPDL,Mount Everest Power Development Limited,,7,7,12/17/2026,2026-12-31,,,2082/2083
-6,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/16/2026,,,,2082/2083
-7,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,12/16/2026,,,,2082/2083
-8,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,,3.15,3.15,12/16/2026,,,,2082/2083
-9,KHSL,Kailash Helicopter Services Limited,15.44,9.56,25,12/16/2026,,,,2082/2083
-10,NGPL,Ngadi Group Power Limited,4.75,0.25,5,12/16/2026,2026-12-24,,,2082/2083
-11,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/15/2026,2026-12-28,,,2082/2083
-12,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,7,5,12,12/14/2026,,,,2082/2083
-13,CHCL,Chilime Hydro power Company Limited,5,0.26,5.26,12/14/2026,,,,2082/2083
-14,PCBL,Prime Commercial Bank Limited,4,0.21,4.21,12/14/2026,,,,2082/2083
-15,BNT,Bottlers Nepal (Terai) Limited,,200,200,12/11/2026,2026-12-25,,,2082/2083
-16,MPFL,Multipurpose Finance Company Limited,,6.5,6.5,12/10/2026,,,,2082/2083
-17,SHIVM,Shivam Cements Limited,12,0.63,12.63,12/9/2026,2026-12-22,,,2082/2083
-18,GVL,Green Ventures Limited,20,1.05,21.05,12/8/2026,2026-12-15 [Closed],,,2082/2083
-19,SIFC,Shree Investment Finance Company Limited,,4,4,12/8/2026,,,,2082/2083
-20,HDL,Himalayan Distillery Limited,20,5,25,12/7/2026,2027-01-05,,,2082/2083
-21,BPCL,Butwal Power Company Limited,,9,9,12/7/2026,2026-12-21,,,2082/2083
-22,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,12/7/2026,,,,2082/2083
-23,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,0.53,10.53,12/2/2026,2026-12-29,,,2082/2083
-24,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,5,15,11/30/2026,2026-12-22,,,2082/2083
-25,BGWT,Bhagawati Hydropower Development Company Limited,12,0.63,12.63,11/29/2026,2026-12-11 [Closed],,,2082/2083
-26,NMBCAP,NMB Capital Limited,,20,20,11/27/2026,,,,2082/2083
-27,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,11/27/2026,2026-12-28,,,2082/2083
-28,MNBBL,Muktinath Bikas Bank Limited,,7.25,7.25,11/27/2026,,,,2082/2083
-29,SHL,Soaltee Hotel Limited,20,16.84,36.84,11/24/2026,2026-12-16 [Closed],,,2082/2083
-30,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,11/23/2026,2026-12-18 [Closed],,,2082/2083
-31,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,11/23/2026,2026-12-31,,,2082/2083
-32,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,11/20/2026,2026-12-21,,,2082/2083
-33,SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,4,0.21,4.21,11/19/2026,2027-01-06,,,2082/2083
-34,SONA,Sonapur Minerals and Oil Limited,,5.26,5.26,11/18/2026,2026-11-26 [Closed],,,2082/2083
-35,SARBTM,Sarbottam Cement Limited,6,15,21,11/17/2026,2026-12-04 [Closed],,,2082/2083
-36,SHPC,Sanima Mai Hydropower Limited,10,5,15,11/17/2026,2026-12-16 [Closed],,,2082/2083
-37,NHDL,Nepal Hydro Developer Limited,10,0.53,10.53,11/17/2026,2026-12-22,,,2082/2083
-38,SMH,Supermai Hydropower Limited,14,4.42,18.42,11/13/2026,,,,2082/2083
-39,SBI,Nepal SBI Bank Limited,3.4,4.85,8.25,11/13/2026,2026-12-03 [Closed],,,2082/2083
-40,MLBL,Mahalaxmi Bikas Bank Limited,3.7,3.78,7.48,11/6/2026,2026-12-14 [Closed],,,2082/2083
-41,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,11.96,13.04,25,11/5/2026,2026-12-08 [Closed],,,2082/2083
-42,API,Api Power Company Limited,5,0.26,5.26,11/5/2026,2026-11-24 [Closed],,,2082/2083
-43,UNL,Unilever Nepal Limited,,"1,540.00","1,540.00",11/2/2026,2026-11-25 [Closed],,,2082/2083
-44,MAKAR,Makar Jitumaya Suri Hydropower Company Limited,13,0.68,13.68,11/2/2026,2026-12-17 [Closed],,,2082/2083
-45,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,,9.4,9.4,11/2/2026,2026-12-04 [Closed],,,2082/2083
-46,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),4.75,0.25,5,11/2/2026,2026-12-09 [Closed],,,2082/2083
-47,LSL,Laxmi Sunrise Bank Limited,5,0.26,5.26,10/29/2026,2026-11-30 [Closed],,,2082/2083
-48,SCB,Standard Chartered Bank Nepal Limited,,16,16,10/27/2026,2026-11-26 [Closed],,,2082/2083
-49,MEDICARE,Medicare Hospital Limited,,31.58,31.58,10/17/2026,2026-10-25 [Closed],,,2082/2083
-50,VLUCL,Vision Lumbini Urja Company Limited,,3.68,3.68,10/17/2026,2026-11-02 [Closed],,,2082/2083
-51,MFILPNP,8.75% MFIL Perpetual Non-Cumulative Preference Share,,8.75,8.75,10/16/2026,2026-10-28 [Closed],,,2082/2083
-52,NIMBAC,NIMB Ace Capital Limited,,20,20,10/14/2026,,,,2082/2083
-53,HBLCL,Himalayan Capital Limited,,15,15,10/14/2026,,,,2082/2083
-54,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,,11.05,11.05,10/14/2026,2026-12-01 [Closed],,,2082/2083
-55,SUL,Samyukta Urja Limited,,7.5,7.5,10/14/2026,,,,2082/2083
-56,BHDC,Bindhyabasini Hydropower Development Company Limited,5,0.26,5.26,10/14/2026,2026-10-27 [Closed],,,2082/2083
-57,MEN,Mountain Energy Nepal Limited,20,1.05,21.05,10/13/2026,2026-10-27 [Closed],,,2082/2083
-58,KBC,Kosh Bewasthapan Company Limited,,10.5,10.5,10/13/2026,,,,2082/2083
-59,BARUN,Barun Hydropower Company Limited,4.75,0.25,5,10/13/2026,2026-10-28 [Closed],,,2082/2083
-60,MFIL,Manjushree Finance Limited,5,15,20,10/9/2026,2026-10-28 [Closed],,,2082/2083
-61,KBSH,Kutheli Bukhari Small Hydropower Limited,18,0.95,18.95,10/8/2026,2026-12-09 [Closed],,,2082/2083
-62,NMBPNP,8.25% NMB Perpetual Non cumulative Preference Share 2081/82,,8.25,8.25,10/8/2026,2026-11-27 [Closed],,,2082/2083
-63,NMB,NMB Bank Limited,,7,7,10/8/2026,2026-11-27 [Closed],,,2082/2083
-64,SIKLES,Sikles Hydropower Limited,12.71,0.67,13.38,10/6/2026,2026-12-04 [Closed],,,2082/2083
-65,RLEL,Ridge Line Energy Limited,,10.53,10.53,10/1/2026,2026-10-09 [Closed],,,2082/2083
-66,GILB,Global IME Laghubitta Bittiya Sanstha Limited,6,3.5,9.5,9/29/2026,2026-11-27 [Closed],,,2082/2083
-67,NCHL,Nepal Clearing House Limited,15,0.79,15.79,9/28/2026,,,,2082/2083
-68,MDB,Miteri Development Bank Limited,5,6,11,9/28/2026,2026-12-02 [Closed],,,2082/2083
-69,TAMOR,Sanima Middle Tamor Hydropower Limited,,5.26,5.26,9/24/2026,2026-10-05 [Closed],,,2082/2083
-70,CPPL,Champawati Hydropower Limited,4,16,20,9/23/2026,,,,2082/2083
-71,MSHL,Mid Solu Hydropower Company Limited,15,0.79,15.79,9/22/2026,2026-12-29,,,2082/2083
-72,CBILSL,Citizens Share Broker Limited,,4.65,4.65,9/21/2026,2026-09-29 [Closed],,,2082/2083
-73,NSML,NIMB Stock Markets Limited (former Mega Stock Markets Limited),,3.75,3.75,9/21/2026,,,,2082/2083
-74,SHEPCL,Super Hewa Power Company Limited,,3.16,3.16,9/21/2026,,,,2082/2083
-75,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,9/18/2026,2026-10-14 [Closed],,,2082/2083
-76,RMF2,RBB Mutual Fund 2,,6,6,9/18/2026,2026-09-28 [Closed],,,2082/2083
-77,RMF1,RBB Mutual Fund 1,,2.75,2.75,9/18/2026,2026-09-28 [Closed],,,2082/2083
-78,SBL,Siddhartha Bank Limited,10,10,20,9/17/2026,2026-10-02 [Closed],,,2082/2083
-79,BHCL,Bikash Hydropower Company Limited,10,0.53,10.53,9/17/2026,2026-10-05 [Closed],,,2082/2083
-80,SBLPNP,SBL 8.25% Perpetual Non cumulative Preference Share,,8.25,8.25,9/17/2026,2026-10-02 [Closed],,,2082/2083
-81,ICRA,ICRA Nepal Limited,,62.5,62.5,9/16/2026,,,,2082/2083
-82,CZBIL,Citizens Bank International Limited,3.8,0.2,4,9/16/2026,2026-10-05 [Closed],,,2082/2083
-83,KBL,Kumari Bank Limited,,2.11,2.11,9/16/2026,2026-10-05 [Closed],,,2082/2083
-84,RSML,Reliance Spinning Mills Limited,,30,30,9/15/2026,2026-09-30 [Closed],,,2082/2083
-85,SNORL,Snow Rivers Limited,10,0.53,10.53,9/15/2026,2026-09-24 [Closed],,,2082/2083
-86,NLO,Nepal Lube Oil Limited,15,6.05,21.05,9/14/2026,2026-09-21 [Closed],,,2082/2083
-87,SHINE,Shine Resunga Development Bank Limited,6,10,16,9/14/2026,2026-09-29 [Closed],,,2082/2083
-88,SAPIL,Sarvottam Paints Industries Limited,10,0.53,10.53,9/14/2026,2026-09-29 [Closed],,,2082/2083
-89,MBLPNP,8.25% Machhapuchchhre Perpetual Non-cumulative Preference Share,,8.25,8.25,9/14/2026,2026-09-28 [Closed],,,2082/2083
-90,AHPC,Arun Valley Hydropower Development Company Limited,5,0.26,5.26,9/14/2026,2026-09-29 [Closed],,,2082/2083
-91,TEAM,Team Ventures Limited,3,2,5,9/14/2026,,,,2082/2083
-92,CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,13,13,9/13/2026,2026-09-24 [Closed],,,2082/2083
-93,C30MF,Citizens Super 30 Mutual Fund,,5.25,5.25,9/13/2026,2026-09-24 [Closed],,,2082/2083
-94,SIDCL,Siddhartha Capital Limited,,30,30,9/11/2026,,,,2082/2083
-95,ASICL,Asian Concreto Limited,,7.5,7.5,9/11/2026,,,,2082/2083
-96,MBL,Machhapuchchhre Bank Limited,3,3,6,9/11/2026,2026-09-28 [Closed],,,2082/2083
-97,UMRH,United Idi-Mardi and R.B. Hydropower Limited,5,0.26,5.26,9/11/2026,2026-12-02 [Closed],,,2082/2083
-98,GBIMEL,Global IME Capital Limited,15,10,25,9/9/2026,,,,2082/2083
-99,NABILINV,Nabil Investment Banking Limited,10,11.05,21.05,9/9/2026,2026-09-24 [Closed],,,2082/2083
-100,IME,IME Limited,,20,20,9/9/2026,,,,2082/2083
-101,KDL,Kalinchowk Darshan Limited,8.5,0.45,8.95,9/9/2026,2026-09-25 [Closed],,,2082/2083
-102,NABILPNP,8% Nabil Perpetual Non cumulative Preference Share,,8,8,9/9/2026,,,,2082/2083
-103,GBBL,Garima Bikas Bank Limited,10,10,20,9/7/2026,2026-09-30 [Closed],,,2082/2083
-104,NABIL,Nabil Bank Limited,5,10.8,15.8,9/7/2026,2026-09-30 [Closed],,,2082/2083
-105,GIBF1,Global IME Balanced Fund-I,,12,12,9/7/2026,2026-09-28 [Closed],,,2082/2083
-106,NBF2,Nabil Balanced Fund - 2,,3.5,3.5,9/4/2026,2026-09-23 [Closed],,,2082/2083
-107,NBF3,Nabil Balanced Fund III,,2.5,2.5,9/4/2026,2026-09-23 [Closed],,,2082/2083
-108,H8020,Himalayan 80-20,,15,15,9/3/2026,2026-09-22 [Closed],,,2082/2083
-109,MuktinathCap,Muktinath Capital Limited,,5,5,9/3/2026,,,,2082/2083
-110,DIVINE,Divine Healthcare Limited,1.25,0.07,1.32,9/3/2026,2026-09-11 [Closed],,,2082/2083
-111,GBIME,Global IME Bank Limited,4,6,10,9/2/2026,2026-09-21 [Closed],,,2082/2083
-112,ICFC,ICFC Finance Limited,,10.53,10.53,9/1/2026,2026-09-21 [Closed],,,2082/2083
-113,NIFRA,Nepal Infrastructure Bank Limited,,5.26,5.26,8/31/2026,2026-09-30 [Closed],,,2082/2083
-114,MNMF1,Muktinath Mutual Fund 1,,2.2,2.2,8/31/2026,2026-09-09 [Closed],,,2082/2083
-115,SANIMA,Sanima Bank Limited,,10,10,8/30/2026,2026-09-17 [Closed],,,2082/2083
-116,HSLTD,Hotel Sarathi Limited,13,2.79,15.79,8/27/2026,,,,2082/2083
-117,EBL,Everest Bank Limited,5,10,15,8/27/2026,2026-09-17 [Closed],,,2082/2083
-118,SMHL,Super Madi Hydropower Limited,15,0.79,15.79,8/25/2026,2026-09-08 [Closed],,,2082/2083
-119,HHEL,Hilton Hydro Energy Limited,,20,20,8/24/2026,2026-09-04 [Closed],,,2082/2083
-120,VHPL,Venture Hire Purchase Limited,,15,15,8/24/2026,,,,2082/2083
-121,PSF,Prabhu Select Fund,,12,12,8/24/2026,2026-09-10 [Closed],,,2082/2083
-122,PRSF,Prabhu Smart Fund,,12,12,8/24/2026,2026-09-10 [Closed],,,2082/2083
-123,SAGF,Sanima Growth Fund,,5,5,8/24/2026,2026-09-03 [Closed],,,2082/2083
-124,SFEF,Sunrise Focused Equity Fund,,4.5,4.5,8/24/2026,2026-09-03 [Closed],,,2082/2083
-125,AELTD,Aashutosh Energy Limited,,18.95,18.95,8/22/2026,2026-09-04 [Closed],,,2082/2083
-126,KHCL,Kabeli Hydropower Company Limited,,16.32,16.32,8/22/2026,2026-09-04 [Closed],,,2082/2083
-127,SADBL,Shangrila Development Bank Limited,4,6.53,10.53,8/18/2026,2026-09-24 [Closed],,,2082/2083
-128,SIGS3,Siddhartha Investment Growth Scheme 3,,10,10,8/18/2026,2026-08-31 [Closed],,,2082/2083
-129,SIGS2,Siddhartha Investment Growth Scheme-2,,8,8,8/18/2026,2026-08-31 [Closed],,,2082/2083
-130,NSIF2,NMB Sulav Investment Fund - II,,10,10,8/17/2026,2026-08-24 [Closed],,,2082/2083
-131,MCL,Machhapuchchhre Capital Limited,,7,7,8/17/2026,,,,2082/2083
-132,NMBHF2,NMB Hybrid Fund L-II,,4.5,4.5,8/17/2026,2026-08-24 [Closed],,,2082/2083
-133,NMB50,NMB 50,,3.15,3.15,8/17/2026,2026-08-24 [Closed],,,2082/2083
-134,MANDU,Mandu Hydropower Limited,,12,12,8/13/2026,2026-08-21 [Closed],,,2082/2083
-135,RSY,Reliable Samriddhi Yojana,,8.42,8.42,8/13/2026,2026-08-26 [Closed],,,2082/2083
-136,NICACL,NIC Asia Capital Limited,,50,50,8/12/2026,,,,2082/2083
-137,SHLTD,Shivam Holdings Limited,,2.5,2.5,8/8/2026,,,,2082/2083
-138,KSBBL,Kamana Sewa Bikas Bank Limited,,15,15,8/7/2026,2026-09-03 [Closed],,,2082/2083
-139,KDBY,Kumari Dhanabriddhi Yojana,,10,10,8/7/2026,2026-08-20 [Closed],,,2082/2083
-140,KEF,Kumari Equity Fund,,10,10,8/7/2026,2026-08-20 [Closed],,,2082/2083
-141,NMBSBF,NMB Saral Bachat Fund - E,,5.25,5.25,8/7/2026,2026-08-06 [Closed],,,2082/2083
-142,KSLY,Kumari Sunaulo Lagani Yojana,,4.7,4.7,8/7/2026,2026-08-06 [Closed],,,2082/2083
-143,KSY,Kumari Sabal Yojana,,2.9,2.9,8/7/2026,2026-08-20 [Closed],,,2082/2083
-144,NORVIC,Norvic International Hospital and Medical College Limited,20,22.11,42.11,8/6/2026,2026-08-16 [Closed],,,2082/2083
-145,MBLEF,MBL Equity Fund,,8,8,8/6/2026,2026-08-18 [Closed],,,2082/2083
-146,SAPSU,Sapsu Kalika Hydropower Company Limited,,5,5,8/3/2026,,,,2082/2083
-147,SSIS,Siddhartha Systematic Investment Scheme,,3,3,7/26/2026,2026-07-24 [Closed],,,2082/2083
-148,RKDHL,R.K.D Holdings Limited,,5,5,6/19/2026,,,,2081/2082
-149,UAIL,United Ajod Insurance Limited,4.29,0.23,4.51,6/19/2026,2026-07-03 [Closed],,,2081/2082
-150,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,3/26/2026,2026-04-09 [Closed],,,2081/2082
-151,CIGL,Chandragiri Investment Group Limited,,4,4,3/22/2026,,,,2081/2082
-152,PHLTD,Professional Holdings Limited,2.63,50,52.63,3/19/2026,,,,2081/2082
-153,UNIGLOBE,Uniglobe Higher Secondary School Kathmandu Limited,0.26,5,5.26,3/19/2026,,,,2081/2082
-154,SGIC,Sanima GIC Insurance Limited,5,0.26,5.26,3/15/2026,2026-05-06 [Closed],,,2081/2082
-155,PRIN,Prabhu Insurance Company Limited,8.7,0.46,9.16,3/3/2026,2026-04-09 [Closed],,,2081/2082
-156,UMHL,United Modi Hydropower Limited,7,0.37,7.37,2/22/2026,2026-04-17 [Closed],,,2081/2082
-157,STC,Salt Trading Corporation Limited,9.5,0.5,10,2/12/2026,2026-05-27 [Closed],,,2081/2082
-158,SUMERU,Sumeru Polymers Limited,9,0.02,9.02,1/30/2026,2026-02-05 [Closed],,,2081/2082
-159,HIGHLAND,Highland Distillery Limited,25,1.32,25.32,1/21/2026,,,,2081/2082
-160,NIL,Neco Insurance Limited,3,12.79,13.79,1/16/2026,2026-02-08 [Closed],,,2081/2082
-161,ALICL,Asian Life Insurance Company Limited,5,5.53,10.53,1/14/2026,2026-02-12 [Closed],,,2081/2082
-162,HEI,Himalayan Everest Insurance Limited,,8,8,12/28/2025,2026-01-05 [Closed],,,2081/2082
-163,NTC,Nepal Doorsanchar Company Limited,,30,30,12/24/2025,2026-01-04 [Closed],,,2081/2082
-164,CHCL,Chilime Hydro power Company Limited,8,4,12,12/24/2025,2026-01-01 [Closed],,,2081/2082
-165,UHEWA,Upper Hewakhola Hydropower Company Limited,15,0.79,15.79,12/23/2025,2026-01-01 [Closed],,,2081/2082
-166,NHAEL,Nepal Hydro and Electric Limited,10,0.53,10.53,12/23/2025,,,,2081/2082
-167,NLG,NLG Insurance Company Limited,4,3.37,7.37,12/23/2025,2026-01-06 [Closed],,,2081/2082
-168,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,12/23/2025,2026-01-02 [Closed],,,2081/2082
-169,CIT,Citizen Investment Trust,5,8,13,12/22/2025,2026-01-05 [Closed],,,2081/2082
-170,KPCL,Kalika Power Company Limited,7,0.37,7.37,12/22/2025,2026-01-02 [Closed],,,2081/2082
-171,LICN,Life Insurance Corporation Nepal Limited,,21.05,21.05,12/21/2025,2026-01-01 [Closed],,,2081/2082
-172,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/21/2025,2025-12-31 [Closed],,,2081/2082
-173,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/21/2025,2026-01-02 [Closed],,,2081/2082
-174,CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,12.76,0.67,13.43,12/21/2025,,,,2081/2082
-175,SJLIC,SuryaJyoti Life Insurance Company Limited,,13,13,12/21/2025,2026-01-02 [Closed],,,2081/2082
-176,RNLI,Reliable Nepal Life Insurance Limited,,12,12,12/21/2025,2026-01-05 [Closed],,,2081/2082
-177,SPDL,Synergy Power Development Limited,10,0.53,10.53,12/21/2025,2025-12-29 [Closed],,,2081/2082
-178,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,12/21/2025,2026-01-05 [Closed],,,2081/2082
-179,SMB,Support Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,12/21/2025,2025-12-31 [Closed],,,2081/2082
-180,CDS,CDS & Clearing Limited,,100,100,12/19/2025,,,,2081/2082
-181,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,5.79,15.79,12/19/2025,2025-12-28 [Closed],,,2081/2082
-182,SALICO,Sagarmatha Lumbini Insurance Company Limited,,15,15,12/19/2025,2026-01-04 [Closed],,,2081/2082
-183,BFIINL,Banking Finance and Insurance Institute of Nepal Limited,,14.74,14.74,12/19/2025,,,,2081/2082
-184,PCBL,Prime Commercial Bank Limited,8,0.42,8.42,12/19/2025,2026-01-05 [Closed],,,2081/2082
-185,BPCL,Butwal Power Company Limited,,6,6,12/19/2025,2025-12-30 [Closed],,,2081/2082
-186,SNLI,Sun Nepal Life Insurance Company Limited,5,15.26,20.26,12/18/2025,2025-12-29 [Closed],,,2081/2082
-187,NLICL,National Life Insurance Company Limited,4,8.5,12.5,12/18/2025,2026-01-01 [Closed],,,2081/2082
-188,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,5,7,12,12/18/2025,2026-01-01 [Closed],,,2081/2082
-189,PMLI,Prabhu Mahalaxmi Life Insurance Company Limited,4,4.42,8.42,12/18/2025,2026-01-05 [Closed],,,2081/2082
-190,NICL,Nepal Insurance Company Limited,,6.32,6.32,12/18/2025,2025-12-29 [Closed],,,2081/2082
-191,NMFBS,National Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/17/2025,2026-01-06 [Closed],,,2081/2082
-192,SICL,Shikhar Insurance Company Limited,6,0.32,6.32,12/17/2025,2025-12-29 [Closed],,,2081/2082
-193,SRLI,Sanima Reliance Life Insurance Limited,,10.18,10.18,12/16/2025,2025-12-26 [Closed],,,2081/2082
-194,CGH,Chandragiri Hills Limited,5,0.26,5.26,12/16/2025,2025-12-26 [Closed],,,2081/2082
-195,ENL,Emerging Nepal Limited,,5.26,5.26,12/15/2025,2026-01-01 [Closed],,,2081/2082
-196,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,14,0.74,14.74,12/14/2025,2026-01-05 [Closed],,,2081/2082
-197,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,5,0.26,5.26,12/14/2025,2026-01-02 [Closed],,,2081/2082
-198,HIDCL,Hydroelectricity Investment and Development Company Limited,1.5,2,3.5,12/14/2025,2025-12-23 [Closed],,,2081/2082
-199,SPIL,Siddhartha Premier Insurance Limited,,25,25,12/12/2025,2026-01-02 [Closed],,,2081/2082
-200,ILI,IME Life Insurance Company Limited,,10.53,10.53,12/12/2025,2025-12-26 [Closed],,,2081/2082
-201,NLIC,Nepal Life Insurance Company Limited,5,16.05,21.05,12/11/2025,2025-12-22 [Closed],,,2081/2082
-202,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,5,15,12/11/2025,2025-12-31 [Closed],,,2081/2082
-203,IGI,IGI Prudential Insurance Limited,,5,5,12/11/2025,2025-12-31 [Closed],,,2081/2082
-204,SEEL,Seed Energy Limited,,3.16,3.16,12/11/2025,,,,2081/2082
-205,CLI,Citizen Life Insurance Company Limited,,20,20,12/10/2025,2025-12-23 [Closed],,,2081/2082
-206,TRH,Taragaon Regency Hotel Limited,,5,5,12/9/2025,2025-12-22 [Closed],,,2081/2082
-207,BIGIL,Business Interest Group of Industries Limited,6,0.32,6.32,12/1/2025,,,,2081/2082
-208,GCIL,Ghorahi Cement Industry Limited,10,0.53,10.53,11/30/2025,2025-12-12 [Closed],,,2081/2082
-209,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,11/28/2025,2025-12-08 [Closed],,,2081/2082
-210,GRDBL,Green Development Bank Limited,8.04,0.42,8.46,11/27/2025,2026-01-01 [Closed],,,2081/2082
-211,HLI,Himalayan Life Insurance Limited,14,,14,1/19/2025,2025-02-07 [Closed],,,2079/2080
-212,SRLI,Sanima Reliance Life Insurance Limited,18.38,,18.38,9/16/2024,2024-09-27 [Closed],,,2079/2080
-213,PMLI,Prabhu Mahalaxmi Life Insurance Company Limited,10,0.53,10.53,8/25/2024,2024-10-02 [Closed],,,2079/2080
-214,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,14.01,,14.01,7/25/2024,2024-08-08 [Closed],,,2079/2080
-215,NLICL,National Life Insurance Company Limited,4,10,14,7/12/2024,2024-08-08 [Closed],,,2079/2080
-216,NHAEL,Nepal Hydro and Electric Limited,10,10.53,20.53,6/30/2024,,,,2079/2080
-217,CIT,Citizen Investment Trust,14,0.74,14.74,6/14/2024,2024-07-04 [Closed],,,2079/2080
-218,NLIC,Nepal Life Insurance Company Limited,,21.05,21.05,6/2/2024,2024-06-18 [Closed],,,2079/2080
-219,AICL,Aadishakti Investment Company Limited,,10,10,5/30/2024,,,,2079/2080
-220,ILI,IME Life Insurance Company Limited,25,1.32,26.32,5/2/2024,2024-05-27 [Closed],,,2079/2080
-221,NRIC,Nepal Reinsurance Company Limited,4.75,0.25,5,4/16/2024,2024-05-19 [Closed],,,2079/2080
-222,SJLIC,SuryaJyoti Life Insurance Company Limited,10.26,24.74,35,4/3/2024,2024-04-19 [Closed],,,2079/2080
-223,SARBTM,Sarbottam Cement Limited,,15,15,4/2/2024,2024-04-12 [Closed],,,2079/2080
-224,MKJC,Mailung Khola Jal Vidhyut Company Limited,2.22,0.12,2.34,3/21/2024,2024-03-29 [Closed],,,2079/2080
-225,PRIN,Prabhu Insurance Company Limited,4.75,0.25,5,3/4/2024,2024-04-19 [Closed],,,2079/2080
-226,SALICO,Sagarmatha Lumbini Insurance Company Limited,,5,5,2/27/2024,2024-03-26 [Closed],,,2079/2080
-227,SNLI,Sun Nepal Life Insurance Company Limited,23.8,1.25,25.05,2/25/2024,2024-05-09 [Closed],,,2079/2080
-228,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,2/15/2024,2024-03-28 [Closed],,,2079/2080
-229,HRL,Himalayan Reinsurance Limited,4,0.21,4.21,2/9/2024,2024-02-19 [Closed],,,2079/2080
-230,NMFBS,National Laghubitta Bittiya Sanstha Limited,7.5,7.5,15,2/6/2024,2024-03-13 [Closed],,,2079/2080
-231,SPIL,Siddhartha Premier Insurance Limited,,11,11,2/5/2024,2024-02-23 [Closed],,,2079/2080
-232,UMRH,United Idi-Mardi and R.B. Hydropower Limited,5.5,0.29,5.79,2/5/2024,2024-02-16 [Closed],,,2079/2080
-233,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,7,0.37,7.37,1/30/2024,2024-02-25 [Closed],,,2079/2080
-234,ALICL,Asian Life Insurance Company Limited,7.75,0.41,8.16,1/28/2024,2024-02-20 [Closed],,,2079/2080
-235,UAIL,United Ajod Insurance Limited,10.26,0.54,10.8,1/19/2024,2024-02-05 [Closed],,,2079/2080
-236,YETIBL,Yeti Brewery Limited,100,100,200,1/14/2024,,,,2079/2080
-237,NLG,NLG Insurance Company Limited,5.5,0.29,5.79,1/14/2024,2024-02-08 [Closed],,,2079/2080
-238,STC,Salt Trading Corporation Limited,15,0.79,15.79,1/11/2024,2024-03-22 [Closed],,,2079/2080
-239,RNLI,Reliable Nepal Life Insurance Limited,16,0.84,16.84,1/10/2024,2024-01-29 [Closed],,,2079/2080
-240,HEI,Himalayan Everest Insurance Limited,8.63,6.37,15,1/10/2024,2024-01-28 [Closed],,,2079/2080
-241,MEN,Mountain Energy Nepal Limited,15,0.79,15.79,1/8/2024,2024-03-13 [Closed],,,2079/2080
-242,CLI,Citizen Life Insurance Company Limited,5,0.26,5.26,1/2/2024,2024-01-14 [Closed],,,2079/2080
-243,LAXMI,Laxmi Steels Limited,14.25,5.26,19.51,12/26/2023,,,,2079/2080
-244,NMBCAP,NMB Capital Limited,,17,17,12/26/2023,,,,2079/2080
-245,UPCL,Universal Power Company Limited,8.55,0.45,9,12/26/2023,2024-01-03 [Closed],,,2079/2080
-246,NEPSE,Nepal Stock Exchange Limited,,64,64,12/24/2023,,,,2079/2080
-247,KPCL,Kalika Power Company Limited,10,0.53,10.53,12/24/2023,2024-01-03 [Closed],,,2079/2080
-248,RBBL,Rastriya Banijya Bank Limited,,5.5,5.5,12/24/2023,2024-01-03 [Closed],,,2079/2080
-249,RADHI,Radhi Bidyut Company Limited,4.75,0.25,5,12/24/2023,2023-12-31 [Closed],,,2079/2080
-250,SMHL,Super Madi Hydropower Limited,,2,2,12/24/2023,2024-01-02 [Closed],,,2079/2080
-251,CDS,CDS & Clearing Limited,,100,100,12/22/2023,,,,2079/2080
-252,MEDICARE,Medicare Hospital Limited,48.81,14.35,63.16,12/22/2023,2024-01-07 [Closed],,,2079/2080
-253,NTC,Nepal Doorsanchar Company Limited,,40,40,12/22/2023,2024-01-04 [Closed],,,2079/2080
-254,JSML,Jagdamba Spinning Mills Limited,17.46,0.92,18.38,12/22/2023,,,,2079/2080
-255,GCIL,Ghorahi Cement Industry Limited,15,,15,12/22/2023,2024-01-01 [Closed],,,2079/2080
-256,MNBBL,Muktinath Bikas Bank Limited,9.75,0.51,10.26,12/22/2023,2024-01-04 [Closed],,,2079/2080
-257,NPEL,Nepal Power Exchange Limited,,5.26,5.26,12/22/2023,,,,2079/2080
-258,GBBL,Garima Bikas Bank Limited,9.5,0.5,10,12/21/2023,2024-01-02 [Closed],,,2079/2080
-259,SIKLES,Sikles Hydropower Limited,,6,6,12/21/2023,2023-12-29 [Closed],,,2079/2080
-260,HIDCL,Hydroelectricity Investment and Development Company Limited,,5.26,5.26,12/21/2023,2024-01-03 [Closed],,,2079/2080
-261,MLBL,Mahalaxmi Bikas Bank Limited,,6.4,6.4,12/20/2023,2024-01-04 [Closed],,,2079/2080
-262,BHDC,Bindhyabasini Hydropower Development Company Limited,,5.26,5.26,12/20/2023,2024-01-02 [Closed],,,2079/2080
-263,NIMBAC,NIMB Ace Capital Limited,,25,25,12/19/2023,,,,2079/2080
-264,SHIVM,Shivam Cements Limited,14.25,0.75,15,12/19/2023,2024-01-04 [Closed],,,2079/2080
-265,HATHY,Hathway Investment Nepal Limited,10,0.53,10.53,12/19/2023,2023-12-28 [Closed],,,2079/2080
-266,NLO,Nepal Lube Oil Limited,25,5,30,12/18/2023,2023-12-26 [Closed],,,2079/2080
-267,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,14,0.74,14.74,12/18/2023,2024-01-03 [Closed],,,2079/2080
-268,RURU,Ru Ru Jalbidhyut Pariyojana Limited,,10.53,10.53,12/18/2023,2024-01-02 [Closed],,,2079/2080
-269,KSKL,Karja Suchana Kendra Limited,,20,20,12/17/2023,,,,2079/2080
-270,BPCL,Butwal Power Company Limited,,5,5,12/17/2023,2024-01-04 [Closed],,,2079/2080
-271,NRNDFL,N.R.N. Nepal Development Fund Limited,,5,5,12/17/2023,,,,2079/2080
-272,MHL,Mandakini Hydropower Limited,4.75,0.25,5,12/16/2023,2024-01-05 [Closed],,,2079/2080
-273,SSL,Secured Securities Limited,100,5.26,105.26,12/15/2023,,,,2079/2080
-274,LSL,Laxmi Sunrise Bank Limited,7,0.37,7.37,12/13/2023,2024-01-04 [Closed],,,2079/2080
-275,SIFC,Shree Investment Finance Company Limited,,5.05,5.05,12/13/2023,2024-01-05 [Closed],,,2079/2080
-276,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,5,10,15,12/12/2023,2024-01-02 [Closed],,,2079/2080
-277,LBBL,Lumbini Bikas Bank Limited,4,4.5,8.5,12/12/2023,2024-01-02 [Closed],,,2079/2080
-278,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,10,5,15,12/11/2023,2024-01-01 [Closed],,,2079/2080
-279,BGWT,Bhagawati Hydropower Development Company Limited,,10.53,10.53,12/11/2023,2023-12-21 [Closed],,,2079/2080
-280,GILB,Global IME Laghubitta Bittiya Sanstha Limited,,10,10,12/11/2023,2024-01-04 [Closed],,,2079/2080
-281,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,5.42,0.29,5.71,12/11/2023,2024-04-01 [Closed],,,2079/2080
-282,CHCL,Chilime Hydro power Company Limited,10,5,15,12/10/2023,2023-12-24 [Closed],,,2079/2080
-283,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/10/2023,2024-01-01 [Closed],,,2079/2080
-284,ICFC,ICFC Finance Limited,,6.5,6.5,12/10/2023,2023-12-29 [Closed],,,2079/2080
-285,CEL,Century Energy Limited,10,,10,12/5/2023,,,,2079/2080
-286,HDL,Himalayan Distillery Limited,10,15,25,12/4/2023,2023-12-29 [Closed],,,2079/2080
-287,TRH,Taragaon Regency Hotel Limited,4,11,15,12/4/2023,2023-12-28 [Closed],,,2079/2080
-288,KBC,Kosh Bewasthapan Company Limited,,5,5,12/4/2023,,,,2079/2080
-289,NHDL,Nepal Hydro Developer Limited,7,0.37,7.37,12/3/2023,2023-12-11 [Closed],,,2079/2080
-290,MFIL,Manjushree Finance Limited,,5.26,5.26,12/1/2023,2023-12-27 [Closed],,,2079/2080
-291,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,7.5,7.5,15,11/30/2023,2023-12-28 [Closed],,,2079/2080
-292,NICL,Nepal Insurance Company Limited,10,0.53,10.53,11/26/2023,2023-12-14 [Closed],,,2079/2080
-293,NABIL,Nabil Bank Limited,,11,11,11/23/2023,2023-12-15 [Closed],,,2079/2080
-294,PTCNL,Power Transmission Company Nepal Limited,,18,18,11/21/2023,,,,2079/2080
-295,SHL,Soaltee Hotel Limited,5,26.58,31.58,11/20/2023,2023-12-21 [Closed],,,2079/2080
-296,SBI,Nepal SBI Bank Limited,3.75,6.8,10.55,11/20/2023,2023-12-15 [Closed],,,2079/2080
-297,NCHL,Nepal Clearing House Limited,28.5,1.5,30,11/17/2023,,,,2079/2080
-298,CARE,Care Ratings Nepal Limited,,80,80,11/10/2023,,,,2079/2080
-299,NFML,National Fund Management Limited,,4.21,4.21,11/10/2023,,,,2079/2080
-300,BNT,Bottlers Nepal (Terai) Limited,,60,60,11/9/2023,2024-01-05 [Closed],,,2079/2080
-301,MDB,Miteri Development Bank Limited,9.5,0.5,10,11/9/2023,2023-12-14 [Closed],,,2079/2080
-302,SMB,Support Laghubitta Bittiya Sanstha Limited,13,0.68,13.68,11/8/2023,2024-01-01 [Closed],,,2079/2080
-303,ENL,Emerging Nepal Limited,,8.42,8.42,11/8/2023,2023-11-22 [Closed],,,2079/2080
-304,NIFRA,Nepal Infrastructure Bank Limited,,4.21,4.21,11/7/2023,2023-12-22 [Closed],,,2079/2080
-305,BFIINL,Banking Finance and Insurance Institute of Nepal Limited,,14.7,14.7,11/6/2023,,,,2079/2080
-306,GBIME,Global IME Bank Limited,1,8,9,11/5/2023,2023-11-29 [Closed],,,2079/2080
-307,MANDU,Mandu Hydropower Limited,,10,10,11/3/2023,2023-11-20 [Closed],,,2079/2080
-308,SCB,Standard Chartered Bank Nepal Limited,,19,19,10/31/2023,2023-11-23 [Closed],,,2079/2080
-309,AELTD,Aashutosh Energy Limited,7.5,,7.5,10/20/2023,,,,2079/2080
-310,SADBL,Shangrila Development Bank Limited,5,0.26,5.26,10/20/2023,2023-11-27 [Closed],,,2079/2080
-311,CCAIL,Chartered Capital and Investment Limited,4,0.21,4.21,10/20/2023,,,,2079/2080
-312,NEPS,Nepal Electronic Payment Systems Limited,20,1.05,21.05,10/18/2023,,,,2079/2080
-313,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,,15,15,10/18/2023,2023-12-11 [Closed],,,2079/2080
-314,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,12.36,0.65,13.01,10/18/2023,2023-12-08 [Closed],,,2079/2080
-315,SANVI,Sanvi Energy Limited,,5.25,5.25,10/18/2023,,,,2079/2080
-316,UNL,Unilever Nepal Limited,,"1,580.00","1,580.00",10/16/2023,2023-11-28 [Closed],,,2079/2080
-317,NICGF,NIC Asia Growth Fund,,10.5,10.5,10/16/2023,2023-11-08 [Closed],,,2079/2080
-318,NICBF,NIC ASIA Balanced Fund,,10,10,10/16/2023,2023-11-08 [Closed],,,2079/2080
-319,Maruti,Maruti Cements Limited,,10,10,10/16/2023,,,,2079/2080
-320,SBL,Siddhartha Bank Limited,,4.21,4.21,10/12/2023,2023-11-07 [Closed],,,2079/2080
-321,SHINE,Shine Resunga Development Bank Limited,10.5,0.55,11.05,10/11/2023,2023-11-27 [Closed],,,2079/2080
-322,NIIFL,Nepal Infrastructures Investment Fund Limited,,1.05,1.05,10/9/2023,2023-11-07 [Closed],,,2079/2080
-323,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,8.6,0.45,9.05,10/8/2023,2023-11-23 [Closed],,,2079/2080
-324,SHPC,Sanima Mai Hydropower Limited,10,0.53,10.53,10/4/2023,2023-10-11 [Closed],,,2079/2080
-325,GIBF1,Global IME Balanced Fund-I,,5,5,10/3/2023,2023-10-12 [Closed],,,2079/2080
-326,NBF2,Nabil Balanced Fund - 2,,9.6,9.6,9/29/2023,2023-10-13 [Closed],,,2079/2080
-327,RBBMBL,RBB Merchant Banking Limited,,13.16,13.16,9/25/2023,,,,2079/2080
-328,ICRA,ICRA Nepal Limited,,59.1,59.1,9/19/2023,,,,2079/2080
-329,NMB50,NMB 50,,15,15,9/19/2023,2023-09-29 [Closed],,,2079/2080
-330,NMBHF1,NMB Hybrid Fund L- 1,,15,15,9/19/2023,2023-09-29 [Closed],,,2079/2080
-331,OHL,Oriental Hotel Limited,,5.26,5.26,9/19/2023,2023-09-29 [Closed],,,2079/2080
-332,CZBIL,Citizens Bank International Limited,,5.79,5.79,9/17/2023,2023-10-02 [Closed],,,2079/2080
-333,NICA,NIC Asia Bank Limited,29,1.52,30.52,9/15/2023,2023-10-03 [Closed],,,2079/2080
-334,SANIMA,Sanima Bank Limited,9,5.7,14.7,9/15/2023,2023-10-09 [Closed],,,2079/2080
-335,PRABHU,Prabhu Capital Limited,,6.31,6.31,9/15/2023,,,,2079/2080
-336,CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,12,12,9/14/2023,2023-09-25 [Closed],,,2079/2080
-337,EBL,Everest Bank Limited,10,10.53,20.53,9/13/2023,2023-10-03 [Closed],,,2079/2080
-338,PSF,Prabhu Select Fund,,9.5,9.5,9/12/2023,2023-09-29 [Closed],,,2079/2080
-339,SAEF,Sanima Equity Fund,,18,18,9/10/2023,2023-10-01 [Closed],,,2079/2080
-340,SUCL,Sunrise Capital Limited (NCM/NIDC),,30,30,9/6/2023,,,,2079/2080
-341,NIBLPF,NIBL Pragati Fund,,6.8,6.8,9/3/2023,2023-09-19 [Closed],,,2079/2080
-342,MBL,Machhapuchchhre Bank Limited,13.3,0.7,14,8/30/2023,2023-09-25 [Closed],,,2079/2080
-343,CMF2,Citizens Mutual Fund - 2,,8,8,8/27/2023,2023-09-05 [Closed],,,2079/2080
-344,SIGS2,Siddhartha Investment Growth Scheme-2,,6.5,6.5,8/18/2023,2023-08-30 [Closed],,,2079/2080
-345,SEF,Siddhartha Equity Fund,,5,5,8/18/2023,2023-08-30 [Closed],,,2079/2080
-346,KCL,Kumari Capital Limited,,15,15,8/14/2023,,,,2079/2080
-347,SFMF,Sunrise First Mutual Fund,,16,16,8/11/2023,2023-10-01 [Closed],,,2079/2080
-348,KEF,Kumari Equity Fund,,10,10,8/11/2023,2023-09-04 [Closed],,,2079/2080
-349,KDBY,Kumari Dhanabriddhi Yojana,,6,6,8/11/2023,2023-09-04 [Closed],,,2079/2080
-350,NADDF,NIC Asia Dynamic Debt Fund,,10,10,8/5/2023,2023-08-04 [Closed],,,2079/2080
-351,LUK,Laxmi Unnati Kosh,,9.5,9.5,7/30/2023,2023-08-17 [Closed],,,2079/2080
-352,LEMF,Laxmi Equity Fund,,8,8,7/30/2023,2023-08-17 [Closed],,,2079/2080
-353,NIBLSF,NIBL Sahabhagita Fund,,4,4,7/28/2023,2023-07-27 [Closed],,,2079/2080
-354,NICACL,NIC Asia Capital Limited,,46,46,7/26/2023,,,,2079/2080
-355,NHAEL,Nepal Hydro and Electric Limited,,8.42,8.42,6/30/2024,,,,2078/2079
-356,CHDC,CEDB Holdings Limited,11,0.58,11.58,4/23/2024,2024-05-01 [Closed],,,2078/2079
-357,NESDO,Nesdo Sambridha Laghubitta Bittiya Sanstha Limited,,15,15,9/17/2023,2023-10-05 [Closed],,,2078/2079
-358,SAMAJ,Samaj Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,7/26/2023,2023-08-06 [Closed],,,2078/2079
-359,RLFL,Reliance Finance Limited,6.5,0.34,6.84,6/11/2023,2023-07-05 [Closed],,,2078/2079
-360,CIT,Citizen Investment Trust,25,1.32,26.32,5/14/2023,2023-07-04 [Closed],,,2078/2079
-361,NRIC,Nepal Reinsurance Company Limited,4.75,0.25,5,4/30/2023,2023-06-22 [Closed],,,2078/2079
-362,NLICL,National Life Insurance Company Limited,8,6.5,14.5,4/16/2023,2023-05-25 [Closed],,,2078/2079
-363,GRDBL,Green Development Bank Limited,3.8,0.2,4,4/10/2023,2024-03-22 [Closed],,,2078/2079
-364,KSBBL,Kamana Sewa Bikas Bank Limited,4.41,0.23,4.64,4/2/2023,2023-04-28 [Closed],,,2078/2079
-365,SIKLES,Sikles Hydropower Limited,,10.53,10.53,3/14/2023,2023-03-27 [Closed],,,2078/2079
-366,ALICL,Asian Life Insurance Company Limited,8.5,0.45,8.95,3/14/2023,2023-04-21 [Closed],,,2078/2079
-367,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,,14.75,14.75,3/7/2023,2023-04-14 [Closed],,,2078/2079
-368,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,3/5/2023,2023-03-24 [Closed],,,2078/2079
-369,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,15,,15,3/1/2023,2023-04-27 [Closed],,,2078/2079
-370,SMFDB,Summit Laghubitta Bittiya Sanstha Limited,13.56,0.71,14.28,2/28/2023,2023-06-05 [Closed],,,2078/2079
-371,SLBSL,Samudayik Laghubitta Bittiya Sanstha Limited,10,5,15,2/22/2023,2023-06-29 [Closed],,,2078/2079
-372,KLBSL,Kisan Laghubitta Bittiya Sanstha Limited(Former NRN Laghubitta Bittiya Sanstha Limited),7,0.37,7.37,2/22/2023,2023-04-03 [Closed],,,2078/2079
-373,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,14.29,0.71,14.99,2/20/2023,2023-03-31 [Closed],,,2078/2079
-374,CORBL,Corporate Development Bank Limited,5,0.26,5.26,2/14/2023,2023-02-22 [Closed],,,2078/2079
-375,NGPL,Ngadi Group Power Limited,4.75,0.25,5,2/13/2023,2023-02-22 [Closed],,,2078/2079
-376,SADBL,Shangrila Development Bank Limited,8.53,0.45,8.98,2/10/2023,2023-03-12 [Closed],,,2078/2079
-377,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,2/9/2023,2023-03-30 [Closed],,,2078/2079
-378,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,14.29,0.71,15,2/7/2023,2023-03-10 [Closed],,,2078/2079
-379,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,15,3,18,2/5/2023,2023-03-15 [Closed],,,2078/2079
-380,ADLB,Adarsha Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,2/2/2023,2023-02-28 [Closed],,,2078/2079
-381,MKLB,Manakamana Smart Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,1/31/2023,2023-03-15 [Closed],,,2078/2079
-382,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,61.75,3.25,65,1/29/2023,2023-02-16 [Closed],,,2078/2079
-383,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),11,0.58,11.58,1/29/2023,2023-02-26 [Closed],,,2078/2079
-384,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,1/26/2023,2023-03-17 [Closed],,,2078/2079
-385,SABSL,Sabaiko Laghubitta Bittiya Sanstha Limited,18,0.95,18.95,1/26/2023,2023-02-26 [Closed],,,2078/2079
-386,NMFBS,National Laghubitta Bittiya Sanstha Limited,15,,15,1/24/2023,2023-04-17 [Closed],,,2078/2079
-387,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,19,1,20,1/23/2023,2023-03-30 [Closed],,,2078/2079
-388,GILB,Global IME Laghubitta Bittiya Sanstha Limited,12,8,20,1/19/2023,2023-02-28 [Closed],,,2078/2079
-389,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,15,5,20,1/19/2023,2023-03-01 [Closed],,,2078/2079
-390,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,20,,20,1/16/2023,2023-02-14 [Closed],,,2078/2079
-391,NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,19,1,20,1/16/2023,2023-03-29 [Closed],,,2078/2079
-392,SMB,Support Laghubitta Bittiya Sanstha Limited,11,0.58,11.58,1/16/2023,2023-03-05 [Closed],,,2078/2079
-393,UMHL,United Modi Hydropower Limited,7,0.37,7.37,1/16/2023,2023-03-23 [Closed],,,2078/2079
-394,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,1/13/2023,2023-02-17 [Closed],,,2078/2079
-395,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,22,3.26,25.26,1/12/2023,2023-03-09 [Closed],,,2078/2079
-396,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,22,1.16,23.16,1/12/2023,2023-03-14 [Closed],,,2078/2079
-397,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,15,6.05,21.05,1/12/2023,2023-02-22 [Closed],,,2078/2079
-398,STC,Salt Trading Corporation Limited,10,5,15,1/12/2023,2023-03-10 [Closed],,,2078/2079
-399,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,1/12/2023,2023-03-31 [Closed],,,2078/2079
-400,TRH,Taragaon Regency Hotel Limited,,8.42,8.42,1/11/2023,2023-02-01 [Closed],,,2078/2079
-401,HEI,Himalayan Everest Insurance Limited,2.75,0.14,2.89,1/11/2023,2023-03-17 [Closed],,,2078/2079
-402,MLBSL,Mahila Laghubitta Bittiya Sanstha Limited,47.5,2.5,50,1/10/2023,2023-02-17 [Closed],,,2078/2079
-403,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,11.05,21.05,1/10/2023,2023-03-03 [Closed],,,2078/2079
-404,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,1/10/2023,2023-04-12 [Closed],,,2078/2079
-405,ADBL,Agricultural Development Bank Limited,2,11,13,1/10/2023,2023-03-14 [Closed],,,2078/2079
-406,PRIN,Prabhu Insurance Company Limited,6.7,0.35,7.05,1/9/2023,2023-02-24 [Closed],,,2078/2079
-407,JBBL,Jyoti Bikash Bank Limited,3,3.8,6.8,1/8/2023,2023-02-12 [Closed],,,2078/2079
-408,API,Api Power Company Limited,7.5,0.39,7.89,1/6/2023,2023-02-16 [Closed],,,2078/2079
-409,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,19,1,20,1/4/2023,2023-02-14 [Closed],,,2078/2079
-410,PICL,Prudential Insurance Company Limited,3.33,0.18,3.5,1/3/2023,2023-03-17 [Closed],,,2078/2079
-411,NIBPO,Nepal Investment Bank Limited Promoter Share,4,7,11,1/2/2023,2022-12-07 [Closed],,,2078/2079
-412,LGIL,Lumbini General Insurance Limited,6.99,0.37,7.36,12/29/2022,2023-02-10 [Closed],,,2078/2079
-413,AKBSL,Adhikhola Laghubitta Bittiya Sanstha Limited,30,1.58,31.58,12/26/2022,2023-01-17 [Closed],,,2078/2079
-414,NCHL,Nepal Clearing House Limited,38,2,40,12/23/2022,,,,2078/2079
-415,CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,30,1.58,31.58,12/23/2022,2023-01-03 [Closed],,,2078/2079
-416,SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,19,1,20,12/23/2022,2023-01-04 [Closed],,,2078/2079
-417,BPCL,Butwal Power Company Limited,5,7.5,12.5,12/23/2022,2023-01-02 [Closed],,,2078/2079
-418,NEPSE,Nepal Stock Exchange Limited,,100,100,12/22/2022,,,,2078/2079
-419,CDS,CDS & Clearing Limited,,100,100,12/22/2022,,,,2078/2079
-420,NTC,Nepal Doorsanchar Company Limited,,40,40,12/22/2022,2023-01-02 [Closed],,,2078/2079
-421,NLBBL,Nerude Laghubitta Bittiya Sanstha Limited,22,1.16,23.16,12/22/2022,2023-01-31 [Closed],,,2078/2079
-422,MMFDB,Mirmire Laghubitta Bittiya Sanstha Limited,23,,23,12/22/2022,2023-01-04 [Closed],,,2078/2079
-423,KPCL,Kalika Power Company Limited,15,0.79,15.79,12/22/2022,2023-01-01 [Closed],,,2078/2079
-424,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,10,10,20,12/21/2022,2023-01-06 [Closed],,,2078/2079
-425,SIC,Sagarmatha Insurance Company Limited,12.4,0.66,13.06,12/21/2022,2023-02-10 [Closed],,,2078/2079
-426,GMFIL,Guheswori Merchant Banking & Finance Limited,6.5,0.34,6.84,12/21/2022,2023-02-03 [Closed],,,2078/2079
-427,RADHI,Radhi Bidyut Company Limited,4.75,0.25,5,12/21/2022,2022-12-28 [Closed],,,2078/2079
-428,CFCL,Central Finance Limited,,5,5,12/21/2022,2023-01-01 [Closed],,,2078/2079
-429,HBL,Himalayan Bank Limited,8,11.11,19.11,12/20/2022,2023-01-02 [Closed],,,2078/2079
-430,CBL,Civil Bank Limited,5,0.26,5.26,12/20/2022,2023-01-03 [Closed],,,2078/2079
-431,PFL,Pokhara Finance Limited,4,0.21,4.21,12/20/2022,2023-01-03 [Closed],,,2078/2079
-432,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,25,5,30,12/19/2022,2023-01-01 [Closed],,,2078/2079
-433,MNBBL,Muktinath Bikas Bank Limited,13.5,0.71,14.21,12/18/2022,2023-01-04 [Closed],,,2078/2079
-434,MLBL,Mahalaxmi Bikas Bank Limited,4,6.47,10.47,12/18/2022,2023-01-02 [Closed],,,2078/2079
-435,SICL,Shikhar Insurance Company Limited,16,0.84,16.84,12/16/2022,2023-01-31 [Closed],,,2078/2079
-436,NBL,Nepal Bank Limited,2,10,12,12/16/2022,2022-12-29 [Closed],,,2078/2079
-437,SIFC,Shree Investment Finance Company Limited,2.4,5.2,7.6,12/16/2022,2023-01-03 [Closed],,,2078/2079
-438,BHDC,Bindhyabasini Hydropower Development Company Limited,5,0.03,5.03,12/16/2022,2022-12-28 [Closed],,,2078/2079
-439,MHL,Mandakini Hydropower Limited,,5,5,12/16/2022,2023-01-05 [Closed],,,2078/2079
-440,SHIVM,Shivam Cements Limited,,10.53,10.53,12/15/2022,2023-01-04 [Closed],,,2078/2079
-441,PCBL,Prime Commercial Bank Limited,4,4.95,8.95,12/15/2022,2022-12-29 [Closed],,,2078/2079
-442,HIDCL,Hydroelectricity Investment and Development Company Limited,5,0.26,5.26,12/15/2022,2022-12-29 [Closed],,,2078/2079
-443,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,4,0.21,4.21,12/14/2022,2023-01-04 [Closed],,,2078/2079
-444,NABIL,Nabil Bank Limited,18.5,11.5,30,12/12/2022,2023-01-02 [Closed],,,2078/2079
-445,PPCL,Panchthar Power Company Limited,,7,7,12/9/2022,2022-12-22 [Closed],,,2078/2079
-446,CHCL,Chilime Hydro power Company Limited,7.5,7.5,15,12/7/2022,2022-12-18 [Closed],,,2078/2079
-447,SBL,Siddhartha Bank Limited,12.5,0.66,13.16,12/7/2022,2022-12-28 [Closed],,,2078/2079
-448,RMDC,RMDC Laghubitta Bittiya Sanstha Limited,26,1.37,27.37,12/6/2022,2023-03-15 [Closed],,,2078/2079
-449,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,26,1.37,27.37,12/6/2022,2023-03-12 [Closed],,,2078/2079
-450,NMB,NMB Bank Limited,,8.25,8.25,12/6/2022,2022-12-26 [Closed],,,2078/2079
-451,NIL,Neco Insurance Limited,15,0.79,15.79,12/5/2022,2023-01-17 [Closed],,,2078/2079
-452,MDB,Miteri Development Bank Limited,12.35,0.65,13,12/5/2022,2022-12-29 [Closed],,,2078/2079
-453,NLG,NLG Insurance Company Limited,10,0.53,10.53,12/4/2022,2023-03-27 [Closed],,,2078/2079
-454,NRN,NRN Infrastructure and Development Limited,,5.26,5.26,12/4/2022,2022-12-20 [Closed],,,2078/2079
-455,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,19,1,20,12/2/2022,2023-01-01 [Closed],,,2078/2079
-456,AHPC,Arun Valley Hydropower Development Company Limited,8,0.42,8.42,12/2/2022,2023-02-01 [Closed],,,2078/2079
-457,ICFC,ICFC Finance Limited,5,5,10,12/1/2022,2023-01-03 [Closed],,,2078/2079
-458,CCBL,Century Commercial Bank Limited,4.75,0.25,5,12/1/2022,2022-12-19 [Closed],,,2078/2079
-459,LBBL,Lumbini Bikas Bank Limited,3,9,12,11/29/2022,2022-12-28 [Closed],,,2078/2079
-460,SBI,Nepal SBI Bank Limited,3,7.53,10.53,11/29/2022,2022-12-28 [Closed],,,2078/2079
-461,NHDL,Nepal Hydro Developer Limited,5,0.03,5.03,11/28/2022,2022-12-26 [Closed],,,2078/2079
-462,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,8,3,11,11/27/2022,2022-12-30 [Closed],,,2078/2079
-463,HDL,Himalayan Distillery Limited,60,10,70,11/25/2022,2023-01-04 [Closed],,,2078/2079
-464,SHINE,Shine Resunga Development Bank Limited,13.3,0.7,14,11/24/2022,2022-12-27 [Closed],,,2078/2079
-465,UMRH,United Idi-Mardi and R.B. Hydropower Limited,,10.53,10.53,11/24/2022,2022-12-02 [Closed],,,2078/2079
-466,NEPS,Nepal Electronic Payment Systems Limited,,10,10,11/23/2022,,,,2078/2079
-467,RIDI,Ridi Power Company Limited,40,2.1,42.1,11/22/2022,2023-02-01 [Closed],,,2078/2079
-468,IGIL,IME General Insurance Limited,6,0.32,6.32,11/22/2022,2023-01-11 [Closed],,,2078/2079
-469,PRVU,Prabhu Bank Limited,6.5,1.5,8,11/18/2022,2022-12-16 [Closed],,,2078/2079
-470,PIC,Premier Insurance Company (Nepal) Limited,14.25,0.75,15,11/16/2022,2023-01-06 [Closed],,,2078/2079
-471,NIB,Nepal Investment Bank Limited,4,7,11,11/16/2022,2022-12-07 [Closed],,,2078/2079
-472,MEN,Mountain Energy Nepal Limited,,10.53,10.53,11/16/2022,2022-12-13 [Closed],,,2078/2079
-473,SIL,Siddhartha Insurance Limited,9,0.47,9.47,11/16/2022,2023-01-02 [Closed],,,2078/2079
-474,MEGA,Mega Bank Nepal Limited,4,3.79,7.79,11/16/2022,2022-12-09 [Closed],,,2078/2079
-475,UIC,United Insurance Company (Nepal) Limited,5,0.26,5.26,11/13/2022,2023-01-01 [Closed],,,2078/2079
-476,GBBL,Garima Bikas Bank Limited,13,1.5,14.5,11/11/2022,2022-12-23 [Closed],,,2078/2079
-477,MCML,Mega Capital Markets Limited,,24.5,24.5,11/10/2022,,,,2078/2079
-478,CARE,Care Ratings Nepal Limited,21.05,,21.05,11/8/2022,,,,2078/2079
-479,NSDCL,Nagarik Stock Dealer Company Ltd.,6.85,,6.85,11/8/2022,,,,2078/2079
-480,EBL,Everest Bank Limited,13,7.68,20.68,11/6/2022,2022-11-29 [Closed],,,2078/2079
-481,JALPA,Jalpa Samudayik Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,11/6/2022,2023-06-06 [Closed],,,2078/2079
-482,UNL,Unilever Nepal Limited,,"1,215.00","1,215.00",11/3/2022,2022-11-20 [Closed],,,2078/2079
-483,SCB,Standard Chartered Bank Nepal Limited,,16.51,16.51,10/31/2022,2022-11-23 [Closed],,,2078/2079
-484,GBIME,Global IME Bank Limited,3,10.6,13.6,10/29/2022,2022-11-23 [Closed],,,2078/2079
-485,SANIMA,Sanima Bank Limited,10,0.98,10.98,10/23/2022,2022-12-05 [Closed],,,2078/2079
-486,LAXMICAP,Laxmi Capital Market Limited,7,7,14,10/22/2022,,,,2078/2079
-487,SHL,Soaltee Hotel Limited,5,21.32,26.32,10/19/2022,2022-12-22 [Closed],,,2078/2079
-488,BOKL,Bank of Kathmandu Limited,6,14.95,20.95,10/16/2022,2022-11-25 [Closed],,,2078/2079
-489,NICGF,NIC Asia Growth Fund,,13,13,10/16/2022,2022-11-01 [Closed],,,2078/2079
-490,NICBF,NIC ASIA Balanced Fund,,13,13,10/16/2022,2022-11-01 [Closed],,,2078/2079
-491,NCCB,Nepal Credit and Commerce Bank Limited,3.37,7.63,11,10/16/2022,2022-11-01 [Closed],,,2078/2079
-492,NADDF,NIC Asia Dynamic Debt Fund,,6,6,10/16/2022,2022-11-01 [Closed],,,2078/2079
-493,NIBLACE,NIBL Ace Capital Limited,,20,20,10/14/2022,,,,2078/2079
-494,SUCL,Sunrise Capital Limited (NCM/NIDC),,25,25,10/13/2022,,,,2078/2079
-495,NMBCAP,NMB Capital Limited,,21.05,21.05,10/12/2022,,,,2078/2079
-496,NBF2,Nabil Balanced Fund - 2,,7,7,10/12/2022,2022-11-04 [Closed],,,2078/2079
-497,NEF,Nabil Equity Fund,,5,5,10/12/2022,2022-11-04 [Closed],,,2078/2079
-498,KBL,Kumari Bank Limited,,12.5,12.5,9/30/2022,2022-10-31 [Closed],,,2078/2079
-499,BOKCML,BOK Capital Market Limited,,5.79,5.79,9/28/2022,,,,2078/2079
-500,RBBMBL,RBB Merchant Banking Limited,,7.5,7.5,9/27/2022,,,,2078/2079
-501,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,0.53,10.53,9/25/2022,2022-10-13 [Closed],,,2078/2079
-502,BNT,Bottlers Nepal (Terai) Limited,,60,60,9/24/2022,2023-01-04 [Closed],,,2078/2079
-503,BNL,Bottlers Nepal Limited (Balaju),,20,20,9/24/2022,2023-01-04 [Closed],,,2078/2079
-504,HATHY,Hathway Investment Nepal Limited,,10,10,9/23/2022,,,,2078/2079
-505,NIFRA,Nepal Infrastructure Bank Limited,,4.21,4.21,9/23/2022,2022-11-17 [Closed],,,2078/2079
-506,SIDCL,Siddhartha Capital Limited,,25,25,9/22/2022,,,,2078/2079
-507,CZBIL,Citizens Bank International Limited,,9,9,9/22/2022,2022-10-14 [Closed],,,2078/2079
-508,NLO,Nepal Lube Oil Limited,25,5,30,9/21/2022,2022-09-30 [Closed],,,2078/2079
-509,AKPL,Arun Kabeli Power Limited,10,0.53,10.53,9/20/2022,2022-11-04 [Closed],,,2078/2079
-510,SANCAP,Sanima Capital Limited,,15.79,15.79,9/14/2022,,,,2078/2079
-511,SAEF,Sanima Equity Fund,,22,22,9/13/2022,2022-09-25 [Closed],,,2078/2079
-512,SHPC,Sanima Mai Hydropower Limited,,5.26,5.26,9/6/2022,2022-09-28 [Closed],,,2078/2079
-513,SFMF,Sunrise First Mutual Fund,,12,12,8/31/2022,2022-09-14 [Closed],,,2078/2079
-514,NIBLSF,NIBL Sahabhagita Fund,,7.2,7.2,8/26/2022,2022-08-25 [Closed],,,2078/2079
-515,NIBLPF,NIBL Pragati Fund,,4.2,4.2,8/25/2022,2022-09-14 [Closed],,,2078/2079
-516,KCL,Kumari Capital Limited,,5,5,8/14/2022,,,,2078/2079
-517,SIGS2,Siddhartha Investment Growth Scheme-2,,10,10,8/11/2022,2022-08-23 [Closed],,,2078/2079
-518,SEF,Siddhartha Equity Fund,,9,9,8/11/2022,2022-08-23 [Closed],,,2078/2079
-519,NMBHF1,NMB Hybrid Fund L- 1,,21.05,21.05,8/5/2022,2022-08-16 [Closed],,,2078/2079
-520,NMB50,NMB 50,,21.05,21.05,8/5/2022,2022-08-16 [Closed],,,2078/2079
-521,NICACL,NIC Asia Capital Limited,,55,55,8/2/2022,,,,2078/2079
-522,LUK,Laxmi Unnati Kosh,,5,5,8/2/2022,2022-08-23 [Closed],,,2078/2079
-523,LEMF,Laxmi Equity Fund,,5,5,8/2/2022,2022-08-23 [Closed],,,2078/2079
-524,NICL,Nepal Insurance Company Limited,8,0.42,8.42,,2022-12-23 [Closed],,,2078/2079
-525,PLI,Prabhu Life Insurance Limited,9.8,0.52,10.32,5/17/2023,2023-05-26 [Closed],,,2077/2078
-526,GLICL,Gurans Life Insurance Company Limited,13.27,,13.27,3/26/2023,2023-04-06 [Closed],,,2077/2078
-527,ULI,Union Life Insurance Company Limited,8.97,,8.97,12/28/2022,2023-01-30 [Closed],,,2077/2078
-528,PLIC,Prime Life Insurance Company Limited,13,0.68,13.68,10/20/2022,2022-12-23 [Closed],,,2077/2078
-529,NLIC,Nepal Life Insurance Company Limited,,15.79,15.79,9/16/2022,2022-11-04 [Closed],,,2077/2078
-530,NLICL,National Life Insurance Company Limited,15,0.79,15.79,9/13/2022,2022-11-24 [Closed],,,2077/2078
-531,ALICL,Asian Life Insurance Company Limited,14.5,0.76,15.26,8/7/2022,2022-09-20 [Closed],,,2077/2078
-532,CIT,Citizen Investment Trust,30,1.58,31.58,6/25/2022,2022-08-10 [Closed],,,2077/2078
-533,LGIL,Lumbini General Insurance Limited,9.52,0.48,10,6/23/2022,2022-06-29 [Closed],,,2077/2078
-534,LGIL,Lumbini General Insurance Limited,9.5,0.5,10,6/23/2022,2022-06-29 [Closed],,,2077/2078
-535,NRIC,Nepal Reinsurance Company Limited,5,0.26,5.26,6/19/2022,2022-09-04 [Closed],,,2077/2078
-536,EDBL,Excel Development Bank Limited,8.5,0.45,8.95,6/14/2022,2022-07-12 [Closed],,,2077/2078
-537,WNLB,Wean Nepal Laghubitta Bittiya Sanstha Limited,9.33,0.5,9.83,3/28/2022,2022-06-01 [Closed],,,2077/2078
-538,NICL,Nepal Insurance Company Limited,11,0.58,11.58,3/22/2022,2022-05-31 [Closed],,,2077/2078
-539,NTC,Nepal Doorsanchar Company Limited,20,20,40,3/15/2022,2022-03-25 [Closed],,,2077/2078
-540,STC,Salt Trading Corporation Limited,10,0.5,10.5,3/13/2022,2022-03-29 [Closed],,,2077/2078
-541,SIC,Sagarmatha Insurance Company Limited,20,1.05,21.05,2/25/2022,2022-04-29 [Closed],,,2077/2078
-542,NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,19,1,20,2/23/2022,2022-04-06 [Closed],,,2077/2078
-543,EIC,Everest Insurance Company Limited,6,0.32,6.32,2/23/2022,2022-04-25 [Closed],,,2077/2078
-544,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,70,3.68,73.68,2/20/2022,2022-03-26 [Closed],,,2077/2078
-545,IGIL,IME General Insurance Limited,7,0.37,7.37,2/17/2022,2022-04-08 [Closed],,,2077/2078
-546,NHPC,National Hydro Power Company Limited,18.53,0.98,19.5,2/14/2022,2022-02-25 [Closed],,,2077/2078
-547,ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,21,,21,2/9/2022,2022-03-31 [Closed],,,2077/2078
-548,PICL,Prudential Insurance Company Limited,7,0.37,7.37,2/8/2022,2022-04-07 [Closed],,,2077/2078
-549,SIL,Siddhartha Insurance Limited,15,0.79,15.79,2/3/2022,2022-03-31 [Closed],,,2077/2078
-550,NLG,NLG Insurance Company Limited,10,0.53,10.53,1/28/2022,2022-03-20 [Closed],,,2077/2078
-551,KLBSL,Kisan Laghubitta Bittiya Sanstha Limited(Former NRN Laghubitta Bittiya Sanstha Limited),20,,20,1/17/2022,2022-06-03 [Closed],,,2077/2078
-552,NIL,Neco Insurance Limited,15,0.79,15.79,1/17/2022,2022-03-15 [Closed],,,2077/2078
-553,PIC,Premier Insurance Company (Nepal) Limited,14.25,0.75,15,1/14/2022,2022-01-19 [Closed],,,2077/2078
-554,PRIN,Prabhu Insurance Company Limited,11,0.58,11.58,1/14/2022,2022-03-31 [Closed],,,2077/2078
-555,JFL,Janaki Finance Company Limited,15,0.79,15.79,1/11/2022,2022-02-07 [Closed],,,2077/2078
-556,GBBL,Garima Bikas Bank Limited,16,,16,1/6/2022,2022-03-18 [Closed],,,2077/2078
-557,HGI,Himalayan General Insurance Company Limited,6.65,0.35,7,1/6/2022,2022-02-28 [Closed],,,2077/2078
-558,KPCL,Kalika Power Company Limited,15,0.79,15.79,12/24/2021,2022-01-03 [Closed],,,2077/2078
-559,NEPSE,Nepal Stock Exchange Limited,66.67,100,166.67,12/23/2021,2022-01-02 [Closed],,,2077/2078
-560,RBBL,Rastriya Banijya Bank Limited,30,3,33,12/23/2021,2022-01-03 [Closed],,,2077/2078
-561,HDL,Himalayan Distillery Limited,75,25,100,12/22/2021,2021-12-31 [Closed],,,2077/2078
-562,CBL,Civil Bank Limited,5,0.26,5.26,12/21/2021,2022-01-04 [Closed],,,2077/2078
-563,RLFL,Reliance Finance Limited,15,0.79,15.79,12/20/2021,2022-01-04 [Closed],,,2077/2078
-564,NRN,NRN Infrastructure and Development Limited,5,0.26,5.26,12/20/2021,2021-12-30 [Closed],,,2077/2078
-565,SMFDB,Summit Laghubitta Bittiya Sanstha Limited,25.29,,25.29,12/17/2021,2021-12-30 [Closed],,,2077/2078
-566,ADBL,Agricultural Development Bank Limited,20,1.05,21.05,12/17/2021,2021-12-31 [Closed],,,2077/2078
-567,PFL,Pokhara Finance Limited,8.08,0.43,8.5,12/17/2021,2022-01-05 [Closed],,,2077/2078
-568,NHDL,Nepal Hydro Developer Limited,7,0.37,7.37,12/17/2021,2021-12-28 [Closed],,,2077/2078
-569,PROFL,Progressive Finance Limited,6,0.32,6.32,12/17/2021,2022-01-03 [Closed],,,2077/2078
-570,CCBL,Century Commercial Bank Limited,5.75,0.3,6.05,12/17/2021,2022-01-03 [Closed],,,2077/2078
-571,CFCL,Central Finance Limited,7.7,3.3,11,12/16/2021,2022-01-02 [Closed],,,2077/2078
-572,BPCL,Butwal Power Company Limited,10,10,20,12/15/2021,2021-12-26 [Closed],,,2077/2078
-573,MPFL,Multipurpose Finance Company Limited,13,0.68,13.68,12/15/2021,2022-01-05 [Closed],,,2077/2078
-574,AKBSL,Adhikhola Laghubitta Bittiya Sanstha Limited,19,1,20,12/13/2021,2022-01-02 [Closed],,,2077/2078
-575,GFCL,Goodwill Finance Company Limited,9.1,3.9,13,12/13/2021,2021-12-31 [Closed],,,2077/2078
-576,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,12/12/2021,2022-01-03 [Closed],,,2077/2078
-577,MFIL,Manjushree Finance Limited,40,6,46,12/10/2021,2021-12-30 [Closed],,,2077/2078
-578,CHCL,Chilime Hydro power Company Limited,7.5,7.5,15,12/10/2021,2021-12-30 [Closed],,,2077/2078
-579,MDB,Miteri Development Bank Limited,13.3,0.7,14,12/9/2021,2021-12-29 [Closed],,,2077/2078
-580,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,35,7,42,12/8/2021,2021-12-31 [Closed],,,2077/2078
-581,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,12/6/2021,2022-01-05 [Closed],,,2077/2078
-582,GMFIL,Guheswori Merchant Banking & Finance Limited,10,0.53,10.53,12/2/2021,2022-01-06 [Closed],,,2077/2078
-583,RMDC,RMDC Laghubitta Bittiya Sanstha Limited,20,5,25,12/1/2021,2022-01-02 [Closed],,,2077/2078
-584,SIFC,Shree Investment Finance Company Limited,7.7,3.3,11,12/1/2021,2022-01-06 [Closed],,,2077/2078
-585,NCCB,Nepal Credit and Commerce Bank Limited,8,0.42,8.42,12/1/2021,2021-12-27 [Closed],,,2077/2078
-586,MLBL,Mahalaxmi Bikas Bank Limited,20,1.05,21.05,11/29/2021,2021-12-28 [Closed],,,2077/2078
-587,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,29.5,1.55,31.05,11/26/2021,2021-12-28 [Closed],,,2077/2078
-588,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,11/25/2021,2021-12-20 [Closed],,,2077/2078
-589,JBBL,Jyoti Bikash Bank Limited,11,4.5,15.5,11/25/2021,2021-12-24 [Closed],,,2077/2078
-590,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,13,,13,11/25/2021,2022-01-05 [Closed],,,2077/2078
-591,SBI,Nepal SBI Bank Limited,3.5,1.81,5.31,11/24/2021,2021-12-22 [Closed],,,2077/2078
-592,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,27.7,1.46,29.16,11/21/2021,2021-12-30 [Closed],,,2077/2078
-593,NMFBS,National Laghubitta Bittiya Sanstha Limited,40,5,45,11/18/2021,2022-01-11 [Closed],,,2077/2078
-594,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,27,3,30,11/18/2021,2021-12-22 [Closed],,,2077/2078
-595,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,20.03,1.05,21.09,11/16/2021,2021-12-27 [Closed],,,2077/2078
-596,WOMI,Womi Laghubitta Bittiya Sanstha Limited,20,,20,11/12/2021,2021-12-16 [Closed],,,2077/2078
-597,SLBS,Suryodaya Laghubitta Bittiya Sanstha Limited,20,,20,11/11/2021,2021-12-16 [Closed],,,2077/2078
-598,PRVU,Prabhu Bank Limited,12,0.63,12.63,11/11/2021,2021-12-19 [Closed],,,2077/2078
-599,LBL,Laxmi Bank Limited,8,3.5,11.5,11/11/2021,2021-12-10 [Closed],,,2077/2078
-600,PCBL,Prime Commercial Bank Limited,16,0.63,16.63,11/9/2021,2021-12-08 [Closed],,,2077/2078
-601,MEGA,Mega Bank Nepal Limited,10,2.07,12.07,11/9/2021,2021-11-30 [Closed],,,2077/2078
-602,SRBL,Sunrise Bank Limited,6.65,0.35,7,11/9/2021,2021-12-19 [Closed],,,2077/2078
-603,NABIL,Nabil Bank Limited,33.6,4.4,38,11/3/2021,2021-12-31 [Closed],,,2077/2078
-604,MKLB,Manakamana Smart Laghubitta Bittiya Sanstha Limited,17,,17,11/2/2021,2021-12-19 [Closed],,,2077/2078
-605,HIDCL,Hydroelectricity Investment and Development Company Limited,8,0.42,8.42,11/2/2021,2021-12-20 [Closed],,,2077/2078
-606,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,20,5,25,11/1/2021,2021-12-10 [Closed],,,2077/2078
-607,SHINE,Shine Resunga Development Bank Limited,10.93,0.57,11.5,11/1/2021,2021-12-03 [Closed],,,2077/2078
-608,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,26,,26,10/31/2021,2021-12-27 [Closed],,,2077/2078
-609,MNBBL,Muktinath Bikas Bank Limited,17.58,0.93,18.5,10/31/2021,2021-12-01 [Closed],,,2077/2078
-610,NMB,NMB Bank Limited,12.5,3.3,15.8,10/31/2021,2021-12-22 [Closed],,,2077/2078
-611,USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,30,,30,10/29/2021,2021-12-29 [Closed],,,2077/2078
-612,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,21.5,1.13,22.63,10/29/2021,2021-12-24 [Closed],,,2077/2078
-613,EBL,Everest Bank Limited,6,4.32,10.32,10/29/2021,2021-12-03 [Closed],,,2077/2078
-614,NADEP,NADEP Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,10/28/2021,2022-01-17 [Closed],,,2077/2078
-615,GMFBS,Ganapati Laghubitta Bittiya Sanstha Limited,19,1,20,10/28/2021,2021-12-22 [Closed],,,2077/2078
-616,BOKL,Bank of Kathmandu Limited,10,4,14,10/26/2021,2021-11-26 [Closed],,,2077/2078
-617,LBBL,Lumbini Bikas Bank Limited,13,0.68,13.68,10/26/2021,2021-12-13 [Closed],,,2077/2078
-618,NBL,Nepal Bank Limited,14,3,17,10/25/2021,2021-12-07 [Closed],,,2077/2078
-619,SBL,Siddhartha Bank Limited,14.25,0.75,15,10/25/2021,2022-01-02 [Closed],,,2077/2078
-620,SMB,Support Laghubitta Bittiya Sanstha Limited,30,1.58,31.58,10/24/2021,2021-12-16 [Closed],,,2077/2078
-621,ICFC,ICFC Finance Limited,10,4,14,10/17/2021,2021-12-09 [Closed],,,2077/2078
-622,GIMES1,Global IME Samunnat Scheme 1,,100,100,10/11/2021,2021-12-08 [Closed],,,2077/2078
-623,NLBBL,Nerude Laghubitta Bittiya Sanstha Limited,21.49,1.13,22.62,10/11/2021,2021-12-12 [Closed],,,2077/2078
-624,GBIME,Global IME Bank Limited,10,3.5,13.5,10/11/2021,2021-11-29 [Closed],,,2077/2078
-625,RRHP,Rairang Hydropower Development Company Limited.,,12.6,12.6,10/11/2021,2021-10-21 [Closed],,,2077/2078
-626,MLBSL,Mahila Laghubitta Bittiya Sanstha Limited,47.5,2.5,50,10/10/2021,2021-12-02 [Closed],,,2077/2078
-627,SHIVM,Shivam Cements Limited,,29,29,10/10/2021,2021-10-25 [Closed],,,2077/2078
-628,NBB,Nepal Bangladesh Bank Limited,12,3.5,15.5,10/10/2021,2021-11-01 [Closed],,,2077/2078
-629,HBL,Himalayan Bank Limited,21.38,4.62,26,10/8/2021,2021-12-26 [Closed],,,2077/2078
-630,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,19,6,25,10/8/2021,2021-12-21 [Closed],,,2077/2078
-631,MBL,Machhapuchchhre Bank Limited,13.3,0.7,14,10/8/2021,2021-10-24 [Closed],,,2077/2078
-632,SABSL,Sabaiko Laghubitta Bittiya Sanstha Limited,31.05,1.63,32.68,10/6/2021,2021-12-03 [Closed],,,2077/2078
-633,GILB,Global IME Laghubitta Bittiya Sanstha Limited,28,,28,10/6/2021,2021-11-30 [Closed],,,2077/2078
-634,SADBL,Shangrila Development Bank Limited,10,0.53,10.53,10/6/2021,2021-10-22 [Closed],,,2077/2078
-635,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,10/5/2021,2021-11-25 [Closed],,,2077/2078
-636,SCB,Standard Chartered Bank Nepal Limited,10,3.06,13.06,10/5/2021,2021-11-26 [Closed],,,2077/2078
-637,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,,5.41,5.41,10/5/2021,2021-11-09 [Closed],,,2077/2078
-638,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,10/4/2021,2021-10-29 [Closed],,,2077/2078
-639,NIB,Nepal Investment Bank Limited,12.61,3.39,16,10/4/2021,2021-11-22 [Closed],,,2077/2078
-640,NIBPO,Nepal Investment Bank Limited Promoter Share,12.61,3.39,16,10/4/2021,2021-11-22 [Closed],,,2077/2078
-641,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,32.3,1.7,34,10/3/2021,2021-12-09 [Closed],,,2077/2078
-642,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,20,7.37,27.37,10/3/2021,2021-11-16 [Closed],,,2077/2078
-643,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,10/3/2021,2021-11-16 [Closed],,,2077/2078
-644,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),19,1,20,9/30/2021,2021-10-31 [Closed],,,2077/2078
-645,RHPC,Ridi Hydropower Development Company Limited,,12.6,12.6,9/30/2021,2021-10-19 [Closed],,,2077/2078
-646,KBL,Kumari Bank Limited,6,2.67,8.67,9/28/2021,2021-10-25 [Closed],,,2077/2078
-647,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,16.91,0.89,17.8,9/27/2021,2021-10-25 [Closed],,,2077/2078
-648,CZBIL,Citizens Bank International Limited,12.91,3.09,16,9/26/2021,2021-10-08 [Closed],,,2077/2078
-649,KSBBL,Kamana Sewa Bikas Bank Limited,18.5,0.97,19.47,9/24/2021,2021-10-27 [Closed],,,2077/2078
-650,SANIMA,Sanima Bank Limited,17,0.89,17.89,9/23/2021,2021-10-24 [Closed],,,2077/2078
-651,NIFRA,Nepal Infrastructure Bank Limited,8,0.42,8.42,9/21/2021,2021-11-25 [Closed],,,2077/2078
-652,AHPC,Arun Valley Hydropower Development Company Limited,10,0.53,10.53,9/16/2021,2021-09-27 [Closed],,,2077/2078
-653,NLO,Nepal Lube Oil Limited,30,5,35,9/12/2021,2021-09-21 [Closed],,,2077/2078
-654,SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,9/10/2021,2021-10-20 [Closed],,,2077/2078
-655,SHPC,Sanima Mai Hydropower Limited,10,0.53,10.53,9/10/2021,2021-10-04 [Closed],,,2077/2078
-656,NEF,Nabil Equity Fund,,40,40,9/8/2021,2021-09-27 [Closed],,,2077/2078
-657,NBF2,Nabil Balanced Fund - 2,,35,35,9/8/2021,2021-09-27 [Closed],,,2077/2078
-658,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,25,,25,9/8/2021,2021-10-29 [Closed],,,2077/2078
-659,UNL,Unilever Nepal Limited,,650,650,9/7/2021,2021-10-11 [Closed],,,2077/2078
-660,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,9/5/2021,2021-11-21 [Closed],,,2077/2078
-661,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,9/2/2021,2021-09-28 [Closed],,,2077/2078
-662,SAEF,Sanima Equity Fund,,33,33,9/1/2021,2021-09-17 [Closed],,,2077/2078
-663,SLCF,Sanima Large Cap Fund,,4,4,9/1/2021,2021-09-17 [Closed],,,2077/2078
-664,CMF1,Citizens Mutual Fund-1,,40,40,8/18/2021,2021-09-09 [Closed],,,2077/2078
-665,CMF2,Citizens Mutual Fund - 2,,40,40,8/18/2021,2021-09-09 [Closed],,,2077/2078
-666,AKPL,Arun Kabeli Power Limited,17,0.89,17.89,8/18/2021,2021-08-31 [Closed],,,2077/2078
-667,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,0.53,10.53,8/18/2021,2021-09-23 [Closed],,,2077/2078
-668,NMB50,NMB 50,,30,30,8/17/2021,2021-09-03 [Closed],,,2077/2078
-669,NMBHF1,NMB Hybrid Fund L- 1,,20,20,8/17/2021,2021-09-03 [Closed],,,2077/2078
-670,API,Api Power Company Limited,10.5,0.55,11.05,8/17/2021,2021-09-03 [Closed],,,2077/2078
-671,SFMF,Sunrise First Mutual Fund,,50,50,8/16/2021,2021-09-01 [Closed],,,2077/2078
-672,NGPL,Ngadi Group Power Limited,20,1.05,21.05,8/15/2021,2021-09-03 [Closed],,,2077/2078
-673,MMFDB,Mirmire Laghubitta Bittiya Sanstha Limited,20,,20,8/15/2021,2022-01-03 [Closed],,,2077/2078
-674,SPDL,Synergy Power Development Limited,10,0.53,10.53,8/9/2021,2021-08-20 [Closed],,,2077/2078
-675,SEF,Siddhartha Equity Fund,,30,30,8/6/2021,2021-08-16 [Closed],,,2077/2078
-676,SIGS2,Siddhartha Investment Growth Scheme-2,,30,30,8/6/2021,2021-08-16 [Closed],,,2077/2078
-677,KEF,Kumari Equity Fund,,5,5,8/2/2021,2021-08-09 [Closed],,,2077/2078
-678,NICGF,NIC Asia Growth Fund,,30,30,8/1/2021,2021-09-12 [Closed],,,2077/2078
-679,NICBF,NIC ASIA Balanced Fund,,30,30,8/1/2021,2021-09-12 [Closed],,,2077/2078
-680,NADDF,NIC Asia Dynamic Debt Fund,,10,10,8/1/2021,2021-08-12 [Closed],,,2077/2078
-681,NIBLPF,NIBL Pragati Fund,,50,50,7/30/2021,2021-08-13 [Closed],,,2077/2078
-682,NIBLSF,NIBL Sahabhagita Fund,,50,50,7/30/2021,2021-07-29 [Closed],,,2077/2078
-683,NIBSF1,NIBL Samriddhi Fund 1,,35,35,7/30/2021,2021-08-13 [Closed],,,2077/2078
-684,LEMF,Laxmi Equity Fund,,35,35,7/22/2021,2021-07-30 [Closed],,,2077/2078
-685,LUK,Laxmi Unnati Kosh,,25,25,7/20/2021,2021-07-28 [Closed],,,2077/2078
-686,GBIMEL,Global IME Capital Limited,70,30,100,,,,,2077/2078
-687,HATHY,Hathway Investment Nepal Limited,25,30,55,,,,,2077/2078
-688,ICRA,ICRA Nepal Limited,20,31.32,51.32,,,,,2077/2078
-689,NICACL,NIC Asia Capital Limited,,48,48,,,,,2077/2078
-690,PRABHU,Prabhu Capital Limited,28.39,17.61,46,,,,,2077/2078
-691,SIDCL,Siddhartha Capital Limited,,40,40,,,,,2077/2078
-692,SUCL,Sunrise Capital Limited (NCM/NIDC),,40,40,,,,,2077/2078
-693,CDS,CDS & Clearing Limited,,40,40,,,,,2077/2078
-694,NABILINV,Nabil Investment Banking Limited,35,1.84,36.84,,,,,2077/2078
-695,NMBCAP,NMB Capital Limited,,30,30,,,,,2077/2078
-696,NIBLACE,NIBL Ace Capital Limited,,26,26,,,,,2077/2078
-697,SANCAP,Sanima Capital Limited,,25,25,,,,,2077/2078
-698,CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,25,25,,,,,2077/2078
-699,NBCL,Nepal Bangladesh Capital Limited,,19,19,,,,,2077/2078
-700,MuktinathCap,Muktinath Capital Limited,,18,18,,,,,2077/2078
-701,BOKCML,BOK Capital Market Limited,,18,18,,,,,2077/2078
-702,MCML,Mega Capital Markets Limited,,16,16,,,,,2077/2078
-703,GCL,Garima Capital Limited,,15.65,15.65,,,,,2077/2078
-704,MCL,Machhapuchchhre Capital Limited,7,6.4,13.4,,,,,2077/2078
-705,RBBMBL,RBB Merchant Banking Limited,,10,10,,,,,2077/2078
-706,CCML,Century Capital Markets Limited,,6.25,6.25,,,,,2077/2078
-707,SLI,Sanima Life Insurance Company Limited,4.2,0.22,4.42,4/13/2022,2022-06-22 [Closed],,,2076/2077
-708,NLIC,Nepal Life Insurance Company Limited,14,0.74,14.74,2/6/2022,2022-03-21 [Closed],,,2076/2077
-709,NLICL,National Life Insurance Company Limited,19,1,20,1/27/2022,2022-03-06 [Closed],,,2076/2077
-710,LICN,Life Insurance Corporation Nepal Limited,20,1.05,21.05,12/24/2021,2022-02-07 [Closed],,,2076/2077
-711,RLI,Reliance Life Insurance Limited,,5.26,5.26,12/5/2021,2021-12-12 [Closed],,,2076/2077
-712,ALICL,Asian Life Insurance Company Limited,25,2,27,11/17/2021,2022-01-26 [Closed],,,2076/2077
-713,JLI,Jyoti Life Insurance Company Limited,10,0.53,10.53,11/1/2021,2022-02-07 [Closed],,,2076/2077
-714,SLICL,Surya Life Insurance Company Limited,12.7,0.67,13.37,10/31/2021,2021-12-24 [Closed],,,2076/2077
-715,PLIC,Prime Life Insurance Company Limited,15,0.87,15.87,9/26/2021,2021-11-26 [Closed],,,2076/2077
-716,RURU,Ru Ru Jalbidhyut Pariyojana Limited,,10.53,10.53,8/18/2021,2021-09-23 [Closed],,,2076/2077
-717,NRIC,Nepal Reinsurance Company Limited,16.5,2.5,19,6/22/2021,2021-12-29 [Closed],,,2076/2077
-718,NAGRO,Nepal Agro Laghubitta Bittiya Sanstha Limited,14,,14,6/14/2021,2021-06-22 [Closed],,,2076/2077
-719,NLG,NLG Insurance Company Limited,10,0.53,10.53,6/1/2021,2021-07-29 [Closed],,,2076/2077
-720,NIL,Neco Insurance Limited,15.5,0.82,16.32,5/24/2021,2021-07-02 [Closed],,,2076/2077
-721,SIC,Sagarmatha Insurance Company Limited,11,0.58,11.58,5/19/2021,2021-07-01 [Closed],,,2076/2077
-722,RADHI,Radhi Bidyut Company Limited,36.5,,36.5,5/17/2021,2021-06-29 [Closed],,,2076/2077
-723,LGIL,Lumbini General Insurance Limited,5,5,10,4/16/2021,2021-05-28 [Closed],,,2076/2077
-724,EDBL,Excel Development Bank Limited,12,0.63,12.63,4/9/2021,2021-09-17 [Closed],,,2076/2077
-725,STC,Salt Trading Corporation Limited,20,5,25,4/5/2021,2021-10-19 [Closed],,,2076/2077
-726,CIT,Citizen Investment Trust,9,8.89,17.89,4/4/2021,2021-06-22 [Closed],,,2076/2077
-727,SIL,Siddhartha Insurance Limited,12,3.79,15.79,3/25/2021,2021-05-28 [Closed],,,2076/2077
-728,SLBS,Suryodaya Laghubitta Bittiya Sanstha Limited,15.35,0.81,16.15,3/15/2021,2021-04-01 [Closed],,,2076/2077
-729,USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,17.81,,17.81,3/9/2021,2021-03-31 [Closed],,,2076/2077
-730,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,12,0.63,12.63,3/9/2021,2021-03-30 [Closed],,,2076/2077
-731,NHDL,Nepal Hydro Developer Limited,15,0.79,15.79,3/7/2021,2021-03-16 [Closed],,,2076/2077
-732,RLFL,Reliance Finance Limited,10,0.53,10.53,3/5/2021,2021-04-23 [Closed],,,2076/2077
-733,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,10,,10,3/5/2021,2021-04-04 [Closed],,,2076/2077
-734,EIC,Everest Insurance Company Limited,8,0.42,8.42,3/5/2021,2021-05-12 [Closed],,,2076/2077
-735,NTC,Nepal Doorsanchar Company Limited,,40,40,3/3/2021,2021-03-12 [Closed],,,2076/2077
-736,SADBL,Shangrila Development Bank Limited,5,0.26,5.26,2/28/2021,2021-03-23 [Closed],,,2076/2077
-737,ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,8.85,,8.85,2/24/2021,2021-03-31 [Closed],,,2076/2077
-738,NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,8.12,0.43,8.55,2/24/2021,2021-04-01 [Closed],,,2076/2077
-739,IGIL,IME General Insurance Limited,7,0.37,7.37,2/17/2021,2021-04-15 [Closed],,,2076/2077
-740,HGI,Himalayan General Insurance Company Limited,3,3.75,6.75,2/16/2021,2021-05-27 [Closed],,,2076/2077
-741,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,2/14/2021,2021-03-23 [Closed],,,2076/2077
-742,PRIN,Prabhu Insurance Company Limited,10,0.53,10.53,2/14/2021,2021-05-09 [Closed],,,2076/2077
-743,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,15,5,20,2/11/2021,2021-03-23 [Closed],,,2076/2077
-744,PICL,Prudential Insurance Company Limited,8,0.42,8.42,2/8/2021,2021-05-02 [Closed],,,2076/2077
-745,MLBL,Mahalaxmi Bikas Bank Limited,8.8,0.46,9.26,2/3/2021,2021-03-16 [Closed],,,2076/2077
-746,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,49.4,2.6,52,2/2/2021,2021-05-06 [Closed],,,2076/2077
-747,SABSL,Sabaiko Laghubitta Bittiya Sanstha Limited,10.5,0.55,11.05,1/31/2021,2021-03-12 [Closed],,,2076/2077
-748,NICL,Nepal Insurance Company Limited,8,2,10,1/22/2021,2021-03-30 [Closed],,,2076/2077
-749,MSMBS,Mahila Sahayatra Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,1/21/2021,2021-03-14 [Closed],,,2076/2077
-750,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,1/18/2021,2021-02-12 [Closed],,,2076/2077
-751,GRDBL,Green Development Bank Limited,3.8,0.2,4,1/13/2021,2021-03-30 [Closed],,,2076/2077
-752,PIC,Premier Insurance Company (Nepal) Limited,,11.05,11.05,1/12/2021,2021-03-24 [Closed],,,2076/2077
-753,CBL,Civil Bank Limited,8,0.42,8.42,1/12/2021,2021-02-05 [Closed],,,2076/2077
-754,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),3.5,0.18,3.68,1/12/2021,2021-03-04 [Closed],,,2076/2077
-755,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,13,0.68,13.68,1/10/2021,2021-02-23 [Closed],,,2076/2077
-756,NLBBL,Nerude Laghubitta Bittiya Sanstha Limited,8,0.42,8.42,1/10/2021,2021-02-19 [Closed],,,2076/2077
-757,TRH,Taragaon Regency Hotel Limited,,10,10,1/8/2021,2021-02-12 [Closed],,,2076/2077
-758,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,25,6.58,31.58,1/7/2021,2021-02-17 [Closed],,,2076/2077
-759,NIBPO,Nepal Investment Bank Limited Promoter Share,13,5.5,18.5,1/7/2021,2021-01-06 [Closed],,,2076/2077
-760,GMFBS,Ganapati Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,1/7/2021,2021-02-26 [Closed],,,2076/2077
-761,SICL,Shikhar Insurance Company Limited,27.77,1.46,29.23,1/5/2021,2021-03-10 [Closed],,,2076/2077
-762,NMFBS,National Laghubitta Bittiya Sanstha Limited,21,6,27,1/4/2021,2021-02-26 [Closed],,,2076/2077
-763,NRN,NRN Infrastructure and Development Limited,2.85,0.15,3,1/1/2021,2021-01-25 [Closed],,,2076/2077
-764,CFCL,Central Finance Limited,7,3,10,12/28/2020,2021-01-25 [Closed],,,2076/2077
-765,GBBL,Garima Bikas Bank Limited,13.5,0.71,14.21,12/27/2020,2021-01-25 [Closed],,,2076/2077
-766,SFFIL,Srijana Finance Limited,13.59,0.68,14.27,12/24/2020,2021-03-14 [Closed],,,2076/2077
-767,NEPSE,Nepal Stock Exchange Limited,20,30,50,12/23/2020,2021-01-02 [Closed],,,2076/2077
-768,NABIL,Nabil Bank Limited,33.5,1.76,35.26,12/22/2020,2020-12-30 [Closed],,,2076/2077
-769,NGPL,Ngadi Group Power Limited,10,0.53,10.53,12/22/2020,2020-12-30 [Closed],,,2076/2077
-770,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,19,1,20,12/21/2020,2021-01-01 [Closed],,,2076/2077
-771,NMB,NMB Bank Limited,13,3.2,16.2,12/21/2020,2020-12-31 [Closed],,,2076/2077
-772,PCBL,Prime Commercial Bank Limited,15,,15,12/21/2020,2021-01-04 [Closed],,,2076/2077
-773,BPCL,Butwal Power Company Limited,10,15,25,12/20/2020,2021-01-01 [Closed],,,2076/2077
-774,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,15,8.16,23.16,12/20/2020,2021-01-01 [Closed],,,2076/2077
-775,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,19.01,1,20.01,12/20/2020,2021-03-12 [Closed],,,2076/2077
-776,NIB,Nepal Investment Bank Limited,13,5.5,18.5,12/20/2020,2021-01-06 [Closed],,,2076/2077
-777,SHINE,Shine Resunga Development Bank Limited,13,,13,12/20/2020,2020-12-31 [Closed],,,2076/2077
-778,GFCL,Goodwill Finance Company Limited,8.4,3.6,12,12/20/2020,2021-01-01 [Closed],,,2076/2077
-779,NCCB,Nepal Credit and Commerce Bank Limited,10.27,0.54,10.81,12/20/2020,2021-01-05 [Closed],,,2076/2077
-780,PFL,Pokhara Finance Limited,5,0.26,5.26,12/20/2020,2021-01-01 [Closed],,,2076/2077
-781,KSBBL,Kamana Sewa Bikas Bank Limited,4.4,0.23,4.63,12/20/2020,2020-12-31 [Closed],,,2076/2077
-782,HDL,Himalayan Distillery Limited,50,50,100,12/18/2020,2021-01-01 [Closed],,,2076/2077
-783,JBBL,Jyoti Bikash Bank Limited,10,,10,12/18/2020,2021-01-13 [Closed],,,2076/2077
-784,NBL,Nepal Bank Limited,12,4,16,12/17/2020,2020-12-31 [Closed],,,2076/2077
-785,MEGA,Mega Bank Nepal Limited,10,3.05,13.05,12/17/2020,2021-01-01 [Closed],,,2076/2077
-786,TMDBL,Tinau Mission Development Bank Limited,6,,6,12/17/2020,2021-01-15 [Closed],,,2076/2077
-787,CHL,Chhyangdi Hydropower Company Limited,5,0.26,5.26,12/16/2020,2021-01-01 [Closed],,,2076/2077
-788,SPDL,Synergy Power Development Limited,4.75,0.25,5,12/16/2020,2020-12-27 [Closed],,,2076/2077
-789,SPARS,Sparsha Laghubitta Bittiya Sanstha Limited,19.5,1.03,20.53,12/15/2020,2020-12-30 [Closed],,,2076/2077
-790,LBL,Laxmi Bank Limited,9,2.5,11.5,12/15/2020,2021-01-01 [Closed],,,2076/2077
-791,GILB,Global IME Laghubitta Bittiya Sanstha Limited,27.47,1.45,28.92,12/14/2020,2020-12-30 [Closed],,,2076/2077
-792,ADBL,Agricultural Development Bank Limited,15,0.79,15.79,12/14/2020,2020-12-30 [Closed],,,2076/2077
-793,CCBL,Century Commercial Bank Limited,5.25,2.25,7.5,12/14/2020,2020-12-31 [Closed],,,2076/2077
-794,BARUN,Barun Hydropower Company Limited,5,0.26,5.26,12/14/2020,2020-12-31 [Closed],,,2076/2077
-795,SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,18,0.95,20,12/13/2020,2020-12-31 [Closed],,,2076/2077
-796,GMFIL,Guheswori Merchant Banking & Finance Limited,8,3.4,11.4,12/10/2020,2021-01-05 [Closed],,,2076/2077
-797,UMHL,United Modi Hydropower Limited,,5.26,5.26,12/10/2020,2020-12-20 [Closed],,,2076/2077
-798,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,12/8/2020,2020-12-31 [Closed],,,2076/2077
-799,LBBL,Lumbini Bikas Bank Limited,7,3,10,12/8/2020,2020-12-29 [Closed],,,2076/2077
-800,MNBBL,Muktinath Bikas Bank Limited,11.25,4.26,15.51,12/7/2020,2020-12-28 [Closed],,,2076/2077
-801,ICFC,ICFC Finance Limited,10.5,4.5,15,12/7/2020,2021-01-03 [Closed],,,2076/2077
-802,PRVU,Prabhu Bank Limited,10,0.53,10.52,12/7/2020,2020-12-25 [Closed],,,2076/2077
-803,MFIL,Manjushree Finance Limited,18,5.5,23.5,12/6/2020,2020-12-30 [Closed],,,2076/2077
-804,MDB,Miteri Development Bank Limited,15,0.79,15.79,12/6/2020,2020-12-29 [Closed],,,2076/2077
-805,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/6/2020,2021-01-22 [Closed],,,2076/2077
-806,SBL,Siddhartha Bank Limited,12,3,15,12/6/2020,2021-01-12 [Closed],,,2076/2077
-807,SIFC,Shree Investment Finance Company Limited,7.37,3.16,10.53,12/4/2020,2020-12-30 [Closed],,,2076/2077
-808,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,22,7,29,12/3/2020,2020-12-30 [Closed],,,2076/2077
-809,WOMI,Womi Laghubitta Bittiya Sanstha Limited,30,,30,12/2/2020,2020-12-30 [Closed],,,2076/2077
-810,CHCL,Chilime Hydro power Company Limited,10,10,20,12/1/2020,2020-12-14 [Closed],,,2076/2077
-811,SHPC,Sanima Mai Hydropower Limited,10,5,15,12/1/2020,2020-12-28 [Closed],,,2076/2077
-812,NBB,Nepal Bangladesh Bank Limited,6,2.42,8.42,12/1/2020,2020-12-25 [Closed],,,2076/2077
-813,HBL,Himalayan Bank Limited,14,6,20,11/30/2020,2020-12-29 [Closed],,,2076/2077
-814,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,12.39,0.65,13.04,11/29/2020,2021-02-27 [Closed],,,2076/2077
-815,AHPC,Arun Valley Hydropower Development Company Limited,5,0.26,5.26,11/29/2020,2020-12-11 [Closed],,,2076/2077
-816,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,19,1,20,11/25/2020,2020-12-29 [Closed],,,2076/2077
-817,SRBL,Sunrise Bank Limited,5.8,2.48,8.28,11/23/2020,2020-12-22 [Closed],,,2076/2077
-818,SBI,Nepal SBI Bank Limited,6,3.47,9.47,11/20/2020,2020-12-30 [Closed],,,2076/2077
-819,RHPC,Ridi Hydropower Development Company Limited,5,0.26,5.26,11/20/2020,2020-11-30 [Closed],,,2076/2077
-820,AKPL,Arun Kabeli Power Limited,5.71,0.29,6,11/19/2020,2020-11-27 [Closed],,,2076/2077
-821,MMFDB,Mirmire Laghubitta Bittiya Sanstha Limited,9.2,0.48,9.68,11/12/2020,2021-03-21 [Closed],,,2076/2077
-822,EBL,Everest Bank Limited,5,5.53,10.53,11/5/2020,2020-12-25 [Closed],,,2076/2077
-823,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,16.94,0.89,17.83,11/4/2020,2021-01-01 [Closed],,,2076/2077
-824,RMDC,RMDC Laghubitta Bittiya Sanstha Limited,15,5,20,11/2/2020,2020-11-23 [Closed],,,2076/2077
-825,API,Api Power Company Limited,9,,9,11/1/2020,2020-11-16 [Closed],,,2076/2077
-826,SCB,Standard Chartered Bank Nepal Limited,7,4.84,11.84,10/30/2020,2020-12-24 [Closed],,,2076/2077
-827,GBIME,Global IME Bank Limited,14,2,16,10/28/2020,2020-12-30 [Closed],,,2076/2077
-828,KBL,Kumari Bank Limited,10.85,3.15,14,10/22/2020,2020-11-30 [Closed],,,2076/2077
-829,NICA,NIC Asia Bank Limited,19,1,20,10/21/2020,2020-11-25 [Closed],,,2076/2077
-830,CZBIL,Citizens Bank International Limited,8,3,11,10/19/2020,2020-11-26 [Closed],,,2076/2077
-831,SHIVM,Shivam Cements Limited,,24.21,24.21,10/15/2020,2020-10-29 [Closed],,,2076/2077
-832,SANIMA,Sanima Bank Limited,10,3.6,13.6,10/14/2020,2020-11-02 [Closed],,,2076/2077
-833,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,9,3.63,12.63,10/11/2020,2020-12-25 [Closed],,,2076/2077
-834,SAEF,Sanima Equity Fund,,7,7,10/4/2020,2020-10-30 [Closed],,,2076/2077
-835,BOKL,Bank of Kathmandu Limited,13,3,16,10/1/2020,2020-11-13 [Closed],,,2076/2077
-836,NLO,Nepal Lube Oil Limited,,10,10,9/30/2020,2020-10-08 [Closed],,,2076/2077
-837,UNL,Unilever Nepal Limited,,100,100,9/27/2020,2020-11-12 [Closed],,,2076/2077
-838,NMBHF1,NMB Hybrid Fund L- 1,,8,8,9/21/2020,2020-10-02 [Closed],,,2076/2077
-839,NMB50,NMB 50,,5,5,9/21/2020,2020-10-02 [Closed],,,2076/2077
-840,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,9/17/2020,2020-12-27 [Closed],,,2076/2077
-841,MBL,Machhapuchchhre Bank Limited,7.03,3.37,10.4,9/17/2020,2020-10-08 [Closed],,,2076/2077
-842,CMF1,Citizens Mutual Fund-1,,15,15,9/15/2020,2020-10-01 [Closed],,,2076/2077
-843,CMF2,Citizens Mutual Fund - 2,,10,10,9/15/2020,2020-10-01 [Closed],,,2076/2077
-844,SFMF,Sunrise First Mutual Fund,,7,7,9/13/2020,2020-09-27 [Closed],,,2076/2077
-845,GIMES1,Global IME Samunnat Scheme 1,,4,4,8/31/2020,2020-09-25 [Closed],,,2076/2077
-846,LEMF,Laxmi Equity Fund,,4.25,4.25,8/30/2020,2020-09-08 [Closed],,,2076/2077
-847,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,9.5,4.18,13.68,8/27/2020,2020-11-20 [Closed],,,2076/2077
-848,NBF2,Nabil Balanced Fund - 2,,9,9,8/27/2020,2020-09-10 [Closed],,,2076/2077
-849,NEF,Nabil Equity Fund,,6,6,8/27/2020,2020-09-10 [Closed],,,2076/2077
-850,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,20,6.32,26.32,8/23/2020,2020-12-20 [Closed],,,2076/2077
-851,NIBLSF,NIBL Sahabhagita Fund,,8.25,8.25,8/19/2020,2020-08-07 [Closed],,,2076/2077
-852,NIBSF1,NIBL Samriddhi Fund 1,,12,12,8/14/2020,2020-08-21 [Closed],,,2076/2077
-853,NICGF,NIC Asia Growth Fund,,12,12,8/11/2020,2020-09-10 [Closed],,,2076/2077
-854,NICBF,NIC ASIA Balanced Fund,,8,8,8/11/2020,2020-09-10 [Closed],,,2076/2077
-855,SEF,Siddhartha Equity Fund,,7.5,7.5,8/9/2020,2020-08-16 [Closed],,,2076/2077
-856,SIGS2,Siddhartha Investment Growth Scheme-2,,5,5,8/9/2020,2020-08-16 [Closed],,,2076/2077
-857,ICRA,ICRA Nepal Limited,150,51.5,201.5,,,,,2076/2077
-858,NIBLACE,NIBL Ace Capital Limited,,22.22,22.22,,,,,2076/2077
-859,CARE,Care Ratings Nepal Limited,,21.05,21.05,,,,,2076/2077
-860,NMBCAP,NMB Capital Limited,,21.05,21.05,,,,,2076/2077
-861,NABILINV,Nabil Investment Banking Limited,,20,20,,,,,2076/2077
-862,NOCL,Nepal Oil Corporation Limited,,20,20,,,,,2076/2077
-863,NICACL,NIC Asia Capital Limited,,18,18,,,,,2076/2077
-864,CDS,CDS & Clearing Limited,,15,15,,,,,2076/2077
-865,SANCAP,Sanima Capital Limited,,8.5,8.5,,,,,2076/2077
-866,GLICL,Gurans Life Insurance Company Limited,7.44,0.39,7.83,,2022-10-12 [Closed],,,2076/2077
-867,MCML,Mega Capital Markets Limited,,7,7,,,,,2076/2077
-868,GBIMEL,Global IME Capital Limited,,6.5,6.5,,,,,2076/2077
-869,MCL,Machhapuchchhre Capital Limited,,6.4,6.4,,,,,2076/2077
-870,SHBL,Sahara Bikas Bank Limited,5.05,0.27,5.32,,,,,2076/2077
-871,BOKCML,BOK Capital Market Limited,,4.5,4.5,,,,,2076/2077
-872,RBBL,Rastriya Banijya Bank Limited,2,2.5,4.5,,,,,2076/2077
-873,KCL,Kumari Capital Limited,,4,4,,,,,2076/2077
-874,CCML,Century Capital Markets Limited,,4,4,,,,,2076/2077
-875,NBCL,Nepal Bangladesh Capital Limited,,2,2,,,,,2076/2077
+2,RFPL,River Falls Power Limited,10,0.53,10.53,12/21/2026,,,,2082/2083
+3,SHEL,Singati Hydro Energy Limited,5,0.25,5.25,12/21/2026,,,,2082/2083
+4,UNHPL,Union Hydro Holdings Company Limited,4.5,,4.5,12/21/2026,2026-12-29,,,2082/2083
+5,SYPNL,SY Panel Nepal Limited,8,0.42,8.42,12/20/2026,2027-01-02,,,2082/2083
+6,LBBL,Lumbini Bikas Bank Limited,4,6,10,12/18/2026,,,,2082/2083
+7,EDBL,Excel Development Bank Limited,,8.5,8.5,12/17/2026,,,,2082/2083
+8,MEPDL,Mount Everest Power Development Limited,,7,7,12/17/2026,2026-12-31,,,2082/2083
+9,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/16/2026,,,,2082/2083
+10,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,12/16/2026,,,,2082/2083
+11,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,,3.15,3.15,12/16/2026,,,,2082/2083
+12,KHSL,Kailash Helicopter Services Limited,15.44,9.56,25,12/16/2026,,,,2082/2083
+13,NGPL,Ngadi Group Power Limited,4.75,0.25,5,12/16/2026,2026-12-24,,,2082/2083
+14,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/15/2026,2026-12-28,,,2082/2083
+15,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,7,5,12,12/14/2026,,,,2082/2083
+16,CHCL,Chilime Hydro power Company Limited,5,0.26,5.26,12/14/2026,,,,2082/2083
+17,PCBL,Prime Commercial Bank Limited,4,0.21,4.21,12/14/2026,,,,2082/2083
+18,BNT,Bottlers Nepal (Terai) Limited,,200,200,12/11/2026,2026-12-25,,,2082/2083
+19,MPFL,Multipurpose Finance Company Limited,,6.5,6.5,12/10/2026,,,,2082/2083
+20,SHIVM,Shivam Cements Limited,12,0.63,12.63,12/9/2026,2026-12-22,,,2082/2083
+21,GVL,Green Ventures Limited,20,1.05,21.05,12/8/2026,2026-12-15 [Closed],,,2082/2083
+22,SIFC,Shree Investment Finance Company Limited,,4,4,12/8/2026,,,,2082/2083
+23,HDL,Himalayan Distillery Limited,20,5,25,12/7/2026,2027-01-05,,,2082/2083
+24,BPCL,Butwal Power Company Limited,,9,9,12/7/2026,2026-12-21 [Closed],,,2082/2083
+25,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,12/7/2026,,,,2082/2083
+26,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,0.53,10.53,12/2/2026,2026-12-29,,,2082/2083
+27,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,5,15,11/30/2026,2026-12-22,,,2082/2083
+28,BGWT,Bhagawati Hydropower Development Company Limited,12,0.63,12.63,11/29/2026,2026-12-11 [Closed],,,2082/2083
+29,NMBCAP,NMB Capital Limited,,20,20,11/27/2026,,,,2082/2083
+30,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,11/27/2026,2026-12-28,,,2082/2083
+31,MNBBL,Muktinath Bikas Bank Limited,,7.25,7.25,11/27/2026,,,,2082/2083
+32,SHL,Soaltee Hotel Limited,20,16.84,36.84,11/24/2026,2026-12-16 [Closed],,,2082/2083
+33,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,11/23/2026,2026-12-18 [Closed],,,2082/2083
+34,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,11/23/2026,2026-12-31,,,2082/2083
+35,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,11/20/2026,2026-12-21 [Closed],,,2082/2083
+36,SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,4,0.21,4.21,11/19/2026,2027-01-06,,,2082/2083
+37,SONA,Sonapur Minerals and Oil Limited,,5.26,5.26,11/18/2026,2026-11-26 [Closed],,,2082/2083
+38,SARBTM,Sarbottam Cement Limited,6,15,21,11/17/2026,2026-12-04 [Closed],,,2082/2083
+39,SHPC,Sanima Mai Hydropower Limited,10,5,15,11/17/2026,2026-12-16 [Closed],,,2082/2083
+40,NHDL,Nepal Hydro Developer Limited,10,0.53,10.53,11/17/2026,2026-12-22,,,2082/2083
+41,SMH,Supermai Hydropower Limited,14,4.42,18.42,11/13/2026,,,,2082/2083
+42,SBI,Nepal SBI Bank Limited,3.4,4.85,8.25,11/13/2026,2026-12-03 [Closed],,,2082/2083
+43,MLBL,Mahalaxmi Bikas Bank Limited,3.7,3.78,7.48,11/6/2026,2026-12-14 [Closed],,,2082/2083
+44,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,11.96,13.04,25,11/5/2026,2026-12-08 [Closed],,,2082/2083
+45,API,Api Power Company Limited,5,0.26,5.26,11/5/2026,2026-11-24 [Closed],,,2082/2083
+46,UNL,Unilever Nepal Limited,,"1,540.00","1,540.00",11/2/2026,2026-11-25 [Closed],,,2082/2083
+47,MAKAR,Makar Jitumaya Suri Hydropower Company Limited,13,0.68,13.68,11/2/2026,2026-12-17 [Closed],,,2082/2083
+48,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,,9.4,9.4,11/2/2026,2026-12-04 [Closed],,,2082/2083
+49,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),4.75,0.25,5,11/2/2026,2026-12-09 [Closed],,,2082/2083
+50,LSL,Laxmi Sunrise Bank Limited,5,0.26,5.26,10/29/2026,2026-11-30 [Closed],,,2082/2083
+51,SCB,Standard Chartered Bank Nepal Limited,,16,16,10/27/2026,2026-11-26 [Closed],,,2082/2083
+52,MEDICARE,Medicare Hospital Limited,,31.58,31.58,10/17/2026,2026-10-25 [Closed],,,2082/2083
+53,VLUCL,Vision Lumbini Urja Company Limited,,3.68,3.68,10/17/2026,2026-11-02 [Closed],,,2082/2083
+54,MFILPNP,8.75% MFIL Perpetual Non-Cumulative Preference Share,,8.75,8.75,10/16/2026,2026-10-28 [Closed],,,2082/2083
+55,NIMBAC,NIMB Ace Capital Limited,,20,20,10/14/2026,,,,2082/2083
+56,HBLCL,Himalayan Capital Limited,,15,15,10/14/2026,,,,2082/2083
+57,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,,11.05,11.05,10/14/2026,2026-12-01 [Closed],,,2082/2083
+58,SUL,Samyukta Urja Limited,,7.5,7.5,10/14/2026,,,,2082/2083
+59,BHDC,Bindhyabasini Hydropower Development Company Limited,5,0.26,5.26,10/14/2026,2026-10-27 [Closed],,,2082/2083
+60,MEN,Mountain Energy Nepal Limited,20,1.05,21.05,10/13/2026,2026-10-27 [Closed],,,2082/2083
+61,KBC,Kosh Bewasthapan Company Limited,,10.5,10.5,10/13/2026,,,,2082/2083
+62,BARUN,Barun Hydropower Company Limited,4.75,0.25,5,10/13/2026,2026-10-28 [Closed],,,2082/2083
+63,MFIL,Manjushree Finance Limited,5,15,20,10/9/2026,2026-10-28 [Closed],,,2082/2083
+64,KBSH,Kutheli Bukhari Small Hydropower Limited,18,0.95,18.95,10/8/2026,2026-12-09 [Closed],,,2082/2083
+65,NMBPNP,8.25% NMB Perpetual Non cumulative Preference Share 2081/82,,8.25,8.25,10/8/2026,2026-11-27 [Closed],,,2082/2083
+66,NMB,NMB Bank Limited,,7,7,10/8/2026,2026-11-27 [Closed],,,2082/2083
+67,SIKLES,Sikles Hydropower Limited,12.71,0.67,13.38,10/6/2026,2026-12-04 [Closed],,,2082/2083
+68,RLEL,Ridge Line Energy Limited,,10.53,10.53,10/1/2026,2026-10-09 [Closed],,,2082/2083
+69,GILB,Global IME Laghubitta Bittiya Sanstha Limited,6,3.5,9.5,9/29/2026,2026-11-27 [Closed],,,2082/2083
+70,NCHL,Nepal Clearing House Limited,15,0.79,15.79,9/28/2026,,,,2082/2083
+71,MDB,Miteri Development Bank Limited,5,6,11,9/28/2026,2026-12-02 [Closed],,,2082/2083
+72,TAMOR,Sanima Middle Tamor Hydropower Limited,,5.26,5.26,9/24/2026,2026-10-05 [Closed],,,2082/2083
+73,CPPL,Champawati Hydropower Limited,4,16,20,9/23/2026,,,,2082/2083
+74,MSHL,Mid Solu Hydropower Company Limited,15,0.79,15.79,9/22/2026,2026-12-29,,,2082/2083
+75,CBILSL,Citizens Share Broker Limited,,4.65,4.65,9/21/2026,2026-09-29 [Closed],,,2082/2083
+76,NSML,NIMB Stock Markets Limited (former Mega Stock Markets Limited),,3.75,3.75,9/21/2026,,,,2082/2083
+77,SHEPCL,Super Hewa Power Company Limited,,3.16,3.16,9/21/2026,,,,2082/2083
+78,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,9/18/2026,2026-10-14 [Closed],,,2082/2083
+79,RMF2,RBB Mutual Fund 2,,6,6,9/18/2026,2026-09-28 [Closed],,,2082/2083
+80,RMF1,RBB Mutual Fund 1,,2.75,2.75,9/18/2026,2026-09-28 [Closed],,,2082/2083
+81,SBL,Siddhartha Bank Limited,10,10,20,9/17/2026,2026-10-02 [Closed],,,2082/2083
+82,BHCL,Bikash Hydropower Company Limited,10,0.53,10.53,9/17/2026,2026-10-05 [Closed],,,2082/2083
+83,SBLPNP,SBL 8.25% Perpetual Non cumulative Preference Share,,8.25,8.25,9/17/2026,2026-10-02 [Closed],,,2082/2083
+84,ICRA,ICRA Nepal Limited,,62.5,62.5,9/16/2026,,,,2082/2083
+85,CZBIL,Citizens Bank International Limited,3.8,0.2,4,9/16/2026,2026-10-05 [Closed],,,2082/2083
+86,KBL,Kumari Bank Limited,,2.11,2.11,9/16/2026,2026-10-05 [Closed],,,2082/2083
+87,RSML,Reliance Spinning Mills Limited,,30,30,9/15/2026,2026-09-30 [Closed],,,2082/2083
+88,SNORL,Snow Rivers Limited,10,0.53,10.53,9/15/2026,2026-09-24 [Closed],,,2082/2083
+89,NLO,Nepal Lube Oil Limited,15,6.05,21.05,9/14/2026,2026-09-21 [Closed],,,2082/2083
+90,SHINE,Shine Resunga Development Bank Limited,6,10,16,9/14/2026,2026-09-29 [Closed],,,2082/2083
+91,SAPIL,Sarvottam Paints Industries Limited,10,0.53,10.53,9/14/2026,2026-09-29 [Closed],,,2082/2083
+92,MBLPNP,8.25% Machhapuchchhre Perpetual Non-cumulative Preference Share,,8.25,8.25,9/14/2026,2026-09-28 [Closed],,,2082/2083
+93,AHPC,Arun Valley Hydropower Development Company Limited,5,0.26,5.26,9/14/2026,2026-09-29 [Closed],,,2082/2083
+94,TEAM,Team Ventures Limited,3,2,5,9/14/2026,,,,2082/2083
+95,CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,13,13,9/13/2026,2026-09-24 [Closed],,,2082/2083
+96,C30MF,Citizens Super 30 Mutual Fund,,5.25,5.25,9/13/2026,2026-09-24 [Closed],,,2082/2083
+97,SIDCL,Siddhartha Capital Limited,,30,30,9/11/2026,,,,2082/2083
+98,ASICL,Asian Concreto Limited,,7.5,7.5,9/11/2026,,,,2082/2083
+99,MBL,Machhapuchchhre Bank Limited,3,3,6,9/11/2026,2026-09-28 [Closed],,,2082/2083
+100,UMRH,United Idi-Mardi and R.B. Hydropower Limited,5,0.26,5.26,9/11/2026,2026-12-02 [Closed],,,2082/2083
+101,GBIMEL,Global IME Capital Limited,15,10,25,9/9/2026,,,,2082/2083
+102,NABILINV,Nabil Investment Banking Limited,10,11.05,21.05,9/9/2026,2026-09-24 [Closed],,,2082/2083
+103,IME,IME Limited,,20,20,9/9/2026,,,,2082/2083
+104,KDL,Kalinchowk Darshan Limited,8.5,0.45,8.95,9/9/2026,2026-09-25 [Closed],,,2082/2083
+105,NABILPNP,8% Nabil Perpetual Non cumulative Preference Share,,8,8,9/9/2026,,,,2082/2083
+106,GBBL,Garima Bikas Bank Limited,10,10,20,9/7/2026,2026-09-30 [Closed],,,2082/2083
+107,NABIL,Nabil Bank Limited,5,10.8,15.8,9/7/2026,2026-09-30 [Closed],,,2082/2083
+108,GIBF1,Global IME Balanced Fund-I,,12,12,9/7/2026,2026-09-28 [Closed],,,2082/2083
+109,NBF2,Nabil Balanced Fund - 2,,3.5,3.5,9/4/2026,2026-09-23 [Closed],,,2082/2083
+110,NBF3,Nabil Balanced Fund III,,2.5,2.5,9/4/2026,2026-09-23 [Closed],,,2082/2083
+111,H8020,Himalayan 80-20,,15,15,9/3/2026,2026-09-22 [Closed],,,2082/2083
+112,MuktinathCap,Muktinath Capital Limited,,5,5,9/3/2026,,,,2082/2083
+113,DIVINE,Divine Healthcare Limited,1.25,0.07,1.32,9/3/2026,2026-09-11 [Closed],,,2082/2083
+114,GBIME,Global IME Bank Limited,4,6,10,9/2/2026,2026-09-21 [Closed],,,2082/2083
+115,ICFC,ICFC Finance Limited,,10.53,10.53,9/1/2026,2026-09-21 [Closed],,,2082/2083
+116,NIFRA,Nepal Infrastructure Bank Limited,,5.26,5.26,8/31/2026,2026-09-30 [Closed],,,2082/2083
+117,MNMF1,Muktinath Mutual Fund 1,,2.2,2.2,8/31/2026,2026-09-09 [Closed],,,2082/2083
+118,SANIMA,Sanima Bank Limited,,10,10,8/30/2026,2026-09-17 [Closed],,,2082/2083
+119,HSLTD,Hotel Sarathi Limited,13,2.79,15.79,8/27/2026,,,,2082/2083
+120,EBL,Everest Bank Limited,5,10,15,8/27/2026,2026-09-17 [Closed],,,2082/2083
+121,SMHL,Super Madi Hydropower Limited,15,0.79,15.79,8/25/2026,2026-09-08 [Closed],,,2082/2083
+122,HHEL,Hilton Hydro Energy Limited,,20,20,8/24/2026,2026-09-04 [Closed],,,2082/2083
+123,VHPL,Venture Hire Purchase Limited,,15,15,8/24/2026,,,,2082/2083
+124,PSF,Prabhu Select Fund,,12,12,8/24/2026,2026-09-10 [Closed],,,2082/2083
+125,PRSF,Prabhu Smart Fund,,12,12,8/24/2026,2026-09-10 [Closed],,,2082/2083
+126,SAGF,Sanima Growth Fund,,5,5,8/24/2026,2026-09-03 [Closed],,,2082/2083
+127,SFEF,Sunrise Focused Equity Fund,,4.5,4.5,8/24/2026,2026-09-03 [Closed],,,2082/2083
+128,AELTD,Aashutosh Energy Limited,,18.95,18.95,8/22/2026,2026-09-04 [Closed],,,2082/2083
+129,KHCL,Kabeli Hydropower Company Limited,,16.32,16.32,8/22/2026,2026-09-04 [Closed],,,2082/2083
+130,SADBL,Shangrila Development Bank Limited,4,6.53,10.53,8/18/2026,2026-09-24 [Closed],,,2082/2083
+131,SIGS3,Siddhartha Investment Growth Scheme 3,,10,10,8/18/2026,2026-08-31 [Closed],,,2082/2083
+132,SIGS2,Siddhartha Investment Growth Scheme-2,,8,8,8/18/2026,2026-08-31 [Closed],,,2082/2083
+133,NSIF2,NMB Sulav Investment Fund - II,,10,10,8/17/2026,2026-08-24 [Closed],,,2082/2083
+134,MCL,Machhapuchchhre Capital Limited,,7,7,8/17/2026,,,,2082/2083
+135,NMBHF2,NMB Hybrid Fund L-II,,4.5,4.5,8/17/2026,2026-08-24 [Closed],,,2082/2083
+136,NMB50,NMB 50,,3.15,3.15,8/17/2026,2026-08-24 [Closed],,,2082/2083
+137,MANDU,Mandu Hydropower Limited,,12,12,8/13/2026,2026-08-21 [Closed],,,2082/2083
+138,RSY,Reliable Samriddhi Yojana,,8.42,8.42,8/13/2026,2026-08-26 [Closed],,,2082/2083
+139,NICACL,NIC Asia Capital Limited,,50,50,8/12/2026,,,,2082/2083
+140,SHLTD,Shivam Holdings Limited,,2.5,2.5,8/8/2026,,,,2082/2083
+141,KSBBL,Kamana Sewa Bikas Bank Limited,,15,15,8/7/2026,2026-09-03 [Closed],,,2082/2083
+142,KDBY,Kumari Dhanabriddhi Yojana,,10,10,8/7/2026,2026-08-20 [Closed],,,2082/2083
+143,KEF,Kumari Equity Fund,,10,10,8/7/2026,2026-08-20 [Closed],,,2082/2083
+144,NMBSBF,NMB Saral Bachat Fund - E,,5.25,5.25,8/7/2026,2026-08-06 [Closed],,,2082/2083
+145,KSLY,Kumari Sunaulo Lagani Yojana,,4.7,4.7,8/7/2026,2026-08-06 [Closed],,,2082/2083
+146,KSY,Kumari Sabal Yojana,,2.9,2.9,8/7/2026,2026-08-20 [Closed],,,2082/2083
+147,NORVIC,Norvic International Hospital and Medical College Limited,20,22.11,42.11,8/6/2026,2026-08-16 [Closed],,,2082/2083
+148,MBLEF,MBL Equity Fund,,8,8,8/6/2026,2026-08-18 [Closed],,,2082/2083
+149,SAPSU,Sapsu Kalika Hydropower Company Limited,,5,5,8/3/2026,,,,2082/2083
+150,SSIS,Siddhartha Systematic Investment Scheme,,3,3,7/26/2026,2026-07-24 [Closed],,,2082/2083
+151,RKDHL,R.K.D Holdings Limited,,5,5,6/19/2026,,,,2081/2082
+152,UAIL,United Ajod Insurance Limited,4.29,0.23,4.51,6/19/2026,2026-07-03 [Closed],,,2081/2082
+153,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,3/26/2026,2026-04-09 [Closed],,,2081/2082
+154,CIGL,Chandragiri Investment Group Limited,,4,4,3/22/2026,,,,2081/2082
+155,PHLTD,Professional Holdings Limited,2.63,50,52.63,3/19/2026,,,,2081/2082
+156,UNIGLOBE,Uniglobe Higher Secondary School Kathmandu Limited,0.26,5,5.26,3/19/2026,,,,2081/2082
+157,SGIC,Sanima GIC Insurance Limited,5,0.26,5.26,3/15/2026,2026-05-06 [Closed],,,2081/2082
+158,PRIN,Prabhu Insurance Company Limited,8.7,0.46,9.16,3/3/2026,2026-04-09 [Closed],,,2081/2082
+159,UMHL,United Modi Hydropower Limited,7,0.37,7.37,2/22/2026,2026-04-17 [Closed],,,2081/2082
+160,STC,Salt Trading Corporation Limited,9.5,0.5,10,2/12/2026,2026-05-27 [Closed],,,2081/2082
+161,SUMERU,Sumeru Polymers Limited,9,0.02,9.02,1/30/2026,2026-02-05 [Closed],,,2081/2082
+162,HIGHLAND,Highland Distillery Limited,25,1.32,25.32,1/21/2026,,,,2081/2082
+163,NIL,Neco Insurance Limited,3,12.79,13.79,1/16/2026,2026-02-08 [Closed],,,2081/2082
+164,ALICL,Asian Life Insurance Company Limited,5,5.53,10.53,1/14/2026,2026-02-12 [Closed],,,2081/2082
+165,HEI,Himalayan Everest Insurance Limited,,8,8,12/28/2025,2026-01-05 [Closed],,,2081/2082
+166,NTC,Nepal Doorsanchar Company Limited,,30,30,12/24/2025,2026-01-04 [Closed],,,2081/2082
+167,CHCL,Chilime Hydro power Company Limited,8,4,12,12/24/2025,2026-01-01 [Closed],,,2081/2082
+168,UHEWA,Upper Hewakhola Hydropower Company Limited,15,0.79,15.79,12/23/2025,2026-01-01 [Closed],,,2081/2082
+169,NHAEL,Nepal Hydro and Electric Limited,10,0.53,10.53,12/23/2025,,,,2081/2082
+170,NLG,NLG Insurance Company Limited,4,3.37,7.37,12/23/2025,2026-01-06 [Closed],,,2081/2082
+171,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,12/23/2025,2026-01-02 [Closed],,,2081/2082
+172,CIT,Citizen Investment Trust,5,8,13,12/22/2025,2026-01-05 [Closed],,,2081/2082
+173,KPCL,Kalika Power Company Limited,7,0.37,7.37,12/22/2025,2026-01-02 [Closed],,,2081/2082
+174,LICN,Life Insurance Corporation Nepal Limited,,21.05,21.05,12/21/2025,2026-01-01 [Closed],,,2081/2082
+175,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/21/2025,2025-12-31 [Closed],,,2081/2082
+176,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/21/2025,2026-01-02 [Closed],,,2081/2082
+177,CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,12.76,0.67,13.43,12/21/2025,,,,2081/2082
+178,SJLIC,SuryaJyoti Life Insurance Company Limited,,13,13,12/21/2025,2026-01-02 [Closed],,,2081/2082
+179,RNLI,Reliable Nepal Life Insurance Limited,,12,12,12/21/2025,2026-01-05 [Closed],,,2081/2082
+180,SPDL,Synergy Power Development Limited,10,0.53,10.53,12/21/2025,2025-12-29 [Closed],,,2081/2082
+181,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,12/21/2025,2026-01-05 [Closed],,,2081/2082
+182,SMB,Support Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,12/21/2025,2025-12-31 [Closed],,,2081/2082
+183,CDS,CDS & Clearing Limited,,100,100,12/19/2025,,,,2081/2082
+184,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,5.79,15.79,12/19/2025,2025-12-28 [Closed],,,2081/2082
+185,SALICO,Sagarmatha Lumbini Insurance Company Limited,,15,15,12/19/2025,2026-01-04 [Closed],,,2081/2082
+186,BFIINL,Banking Finance and Insurance Institute of Nepal Limited,,14.74,14.74,12/19/2025,,,,2081/2082
+187,PCBL,Prime Commercial Bank Limited,8,0.42,8.42,12/19/2025,2026-01-05 [Closed],,,2081/2082
+188,BPCL,Butwal Power Company Limited,,6,6,12/19/2025,2025-12-30 [Closed],,,2081/2082
+189,SNLI,Sun Nepal Life Insurance Company Limited,5,15.26,20.26,12/18/2025,2025-12-29 [Closed],,,2081/2082
+190,NLICL,National Life Insurance Company Limited,4,8.5,12.5,12/18/2025,2026-01-01 [Closed],,,2081/2082
+191,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,5,7,12,12/18/2025,2026-01-01 [Closed],,,2081/2082
+192,PMLI,Prabhu Mahalaxmi Life Insurance Company Limited,4,4.42,8.42,12/18/2025,2026-01-05 [Closed],,,2081/2082
+193,NICL,Nepal Insurance Company Limited,,6.32,6.32,12/18/2025,2025-12-29 [Closed],,,2081/2082
+194,NMFBS,National Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/17/2025,2026-01-06 [Closed],,,2081/2082
+195,SICL,Shikhar Insurance Company Limited,6,0.32,6.32,12/17/2025,2025-12-29 [Closed],,,2081/2082
+196,SRLI,Sanima Reliance Life Insurance Limited,,10.18,10.18,12/16/2025,2025-12-26 [Closed],,,2081/2082
+197,CGH,Chandragiri Hills Limited,5,0.26,5.26,12/16/2025,2025-12-26 [Closed],,,2081/2082
+198,ENL,Emerging Nepal Limited,,5.26,5.26,12/15/2025,2026-01-01 [Closed],,,2081/2082
+199,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,14,0.74,14.74,12/14/2025,2026-01-05 [Closed],,,2081/2082
+200,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,5,0.26,5.26,12/14/2025,2026-01-02 [Closed],,,2081/2082
+201,HIDCL,Hydroelectricity Investment and Development Company Limited,1.5,2,3.5,12/14/2025,2025-12-23 [Closed],,,2081/2082
+202,SPIL,Siddhartha Premier Insurance Limited,,25,25,12/12/2025,2026-01-02 [Closed],,,2081/2082
+203,ILI,IME Life Insurance Company Limited,,10.53,10.53,12/12/2025,2025-12-26 [Closed],,,2081/2082
+204,NLIC,Nepal Life Insurance Company Limited,5,16.05,21.05,12/11/2025,2025-12-22 [Closed],,,2081/2082
+205,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,5,15,12/11/2025,2025-12-31 [Closed],,,2081/2082
+206,IGI,IGI Prudential Insurance Limited,,5,5,12/11/2025,2025-12-31 [Closed],,,2081/2082
+207,SEEL,Seed Energy Limited,,3.16,3.16,12/11/2025,,,,2081/2082
+208,CLI,Citizen Life Insurance Company Limited,,20,20,12/10/2025,2025-12-23 [Closed],,,2081/2082
+209,TRH,Taragaon Regency Hotel Limited,,5,5,12/9/2025,2025-12-22 [Closed],,,2081/2082
+210,BIGIL,Business Interest Group of Industries Limited,6,0.32,6.32,12/1/2025,,,,2081/2082
+211,GCIL,Ghorahi Cement Industry Limited,10,0.53,10.53,11/30/2025,2025-12-12 [Closed],,,2081/2082
+212,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,9.5,0.5,10,11/28/2025,2025-12-08 [Closed],,,2081/2082
+213,GRDBL,Green Development Bank Limited,8.04,0.42,8.46,11/27/2025,2026-01-01 [Closed],,,2081/2082
+214,HLI,Himalayan Life Insurance Limited,14,,14,1/19/2025,2025-02-07 [Closed],,,2079/2080
+215,SRLI,Sanima Reliance Life Insurance Limited,18.38,,18.38,9/16/2024,2024-09-27 [Closed],,,2079/2080
+216,PMLI,Prabhu Mahalaxmi Life Insurance Company Limited,10,0.53,10.53,8/25/2024,2024-10-02 [Closed],,,2079/2080
+217,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,14.01,,14.01,7/25/2024,2024-08-08 [Closed],,,2079/2080
+218,NLICL,National Life Insurance Company Limited,4,10,14,7/12/2024,2024-08-08 [Closed],,,2079/2080
+219,NHAEL,Nepal Hydro and Electric Limited,10,10.53,20.53,6/30/2024,,,,2079/2080
+220,CIT,Citizen Investment Trust,14,0.74,14.74,6/14/2024,2024-07-04 [Closed],,,2079/2080
+221,NLIC,Nepal Life Insurance Company Limited,,21.05,21.05,6/2/2024,2024-06-18 [Closed],,,2079/2080
+222,AICL,Aadishakti Investment Company Limited,,10,10,5/30/2024,,,,2079/2080
+223,ILI,IME Life Insurance Company Limited,25,1.32,26.32,5/2/2024,2024-05-27 [Closed],,,2079/2080
+224,NRIC,Nepal Reinsurance Company Limited,4.75,0.25,5,4/16/2024,2024-05-19 [Closed],,,2079/2080
+225,SJLIC,SuryaJyoti Life Insurance Company Limited,10.26,24.74,35,4/3/2024,2024-04-19 [Closed],,,2079/2080
+226,SARBTM,Sarbottam Cement Limited,,15,15,4/2/2024,2024-04-12 [Closed],,,2079/2080
+227,MKJC,Mailung Khola Jal Vidhyut Company Limited,2.22,0.12,2.34,3/21/2024,2024-03-29 [Closed],,,2079/2080
+228,PRIN,Prabhu Insurance Company Limited,4.75,0.25,5,3/4/2024,2024-04-19 [Closed],,,2079/2080
+229,SALICO,Sagarmatha Lumbini Insurance Company Limited,,5,5,2/27/2024,2024-03-26 [Closed],,,2079/2080
+230,SNLI,Sun Nepal Life Insurance Company Limited,23.8,1.25,25.05,2/25/2024,2024-05-09 [Closed],,,2079/2080
+231,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,2/15/2024,2024-03-28 [Closed],,,2079/2080
+232,HRL,Himalayan Reinsurance Limited,4,0.21,4.21,2/9/2024,2024-02-19 [Closed],,,2079/2080
+233,NMFBS,National Laghubitta Bittiya Sanstha Limited,7.5,7.5,15,2/6/2024,2024-03-13 [Closed],,,2079/2080
+234,SPIL,Siddhartha Premier Insurance Limited,,11,11,2/5/2024,2024-02-23 [Closed],,,2079/2080
+235,UMRH,United Idi-Mardi and R.B. Hydropower Limited,5.5,0.29,5.79,2/5/2024,2024-02-16 [Closed],,,2079/2080
+236,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,7,0.37,7.37,1/30/2024,2024-02-25 [Closed],,,2079/2080
+237,ALICL,Asian Life Insurance Company Limited,7.75,0.41,8.16,1/28/2024,2024-02-20 [Closed],,,2079/2080
+238,UAIL,United Ajod Insurance Limited,10.26,0.54,10.8,1/19/2024,2024-02-05 [Closed],,,2079/2080
+239,YETIBL,Yeti Brewery Limited,100,100,200,1/14/2024,,,,2079/2080
+240,NLG,NLG Insurance Company Limited,5.5,0.29,5.79,1/14/2024,2024-02-08 [Closed],,,2079/2080
+241,STC,Salt Trading Corporation Limited,15,0.79,15.79,1/11/2024,2024-03-22 [Closed],,,2079/2080
+242,RNLI,Reliable Nepal Life Insurance Limited,16,0.84,16.84,1/10/2024,2024-01-29 [Closed],,,2079/2080
+243,HEI,Himalayan Everest Insurance Limited,8.63,6.37,15,1/10/2024,2024-01-28 [Closed],,,2079/2080
+244,MEN,Mountain Energy Nepal Limited,15,0.79,15.79,1/8/2024,2024-03-13 [Closed],,,2079/2080
+245,CLI,Citizen Life Insurance Company Limited,5,0.26,5.26,1/2/2024,2024-01-14 [Closed],,,2079/2080
+246,LAXMI,Laxmi Steels Limited,14.25,5.26,19.51,12/26/2023,,,,2079/2080
+247,NMBCAP,NMB Capital Limited,,17,17,12/26/2023,,,,2079/2080
+248,UPCL,Universal Power Company Limited,8.55,0.45,9,12/26/2023,2024-01-03 [Closed],,,2079/2080
+249,NEPSE,Nepal Stock Exchange Limited,,64,64,12/24/2023,,,,2079/2080
+250,KPCL,Kalika Power Company Limited,10,0.53,10.53,12/24/2023,2024-01-03 [Closed],,,2079/2080
+251,RBBL,Rastriya Banijya Bank Limited,,5.5,5.5,12/24/2023,2024-01-03 [Closed],,,2079/2080
+252,RADHI,Radhi Bidyut Company Limited,4.75,0.25,5,12/24/2023,2023-12-31 [Closed],,,2079/2080
+253,SMHL,Super Madi Hydropower Limited,,2,2,12/24/2023,2024-01-02 [Closed],,,2079/2080
+254,CDS,CDS & Clearing Limited,,100,100,12/22/2023,,,,2079/2080
+255,MEDICARE,Medicare Hospital Limited,48.81,14.35,63.16,12/22/2023,2024-01-07 [Closed],,,2079/2080
+256,NTC,Nepal Doorsanchar Company Limited,,40,40,12/22/2023,2024-01-04 [Closed],,,2079/2080
+257,JSML,Jagdamba Spinning Mills Limited,17.46,0.92,18.38,12/22/2023,,,,2079/2080
+258,GCIL,Ghorahi Cement Industry Limited,15,,15,12/22/2023,2024-01-01 [Closed],,,2079/2080
+259,MNBBL,Muktinath Bikas Bank Limited,9.75,0.51,10.26,12/22/2023,2024-01-04 [Closed],,,2079/2080
+260,NPEL,Nepal Power Exchange Limited,,5.26,5.26,12/22/2023,,,,2079/2080
+261,GBBL,Garima Bikas Bank Limited,9.5,0.5,10,12/21/2023,2024-01-02 [Closed],,,2079/2080
+262,SIKLES,Sikles Hydropower Limited,,6,6,12/21/2023,2023-12-29 [Closed],,,2079/2080
+263,HIDCL,Hydroelectricity Investment and Development Company Limited,,5.26,5.26,12/21/2023,2024-01-03 [Closed],,,2079/2080
+264,MLBL,Mahalaxmi Bikas Bank Limited,,6.4,6.4,12/20/2023,2024-01-04 [Closed],,,2079/2080
+265,BHDC,Bindhyabasini Hydropower Development Company Limited,,5.26,5.26,12/20/2023,2024-01-02 [Closed],,,2079/2080
+266,NIMBAC,NIMB Ace Capital Limited,,25,25,12/19/2023,,,,2079/2080
+267,SHIVM,Shivam Cements Limited,14.25,0.75,15,12/19/2023,2024-01-04 [Closed],,,2079/2080
+268,HATHY,Hathway Investment Nepal Limited,10,0.53,10.53,12/19/2023,2023-12-28 [Closed],,,2079/2080
+269,NLO,Nepal Lube Oil Limited,25,5,30,12/18/2023,2023-12-26 [Closed],,,2079/2080
+270,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,14,0.74,14.74,12/18/2023,2024-01-03 [Closed],,,2079/2080
+271,RURU,Ru Ru Jalbidhyut Pariyojana Limited,,10.53,10.53,12/18/2023,2024-01-02 [Closed],,,2079/2080
+272,KSKL,Karja Suchana Kendra Limited,,20,20,12/17/2023,,,,2079/2080
+273,BPCL,Butwal Power Company Limited,,5,5,12/17/2023,2024-01-04 [Closed],,,2079/2080
+274,NRNDFL,N.R.N. Nepal Development Fund Limited,,5,5,12/17/2023,,,,2079/2080
+275,MHL,Mandakini Hydropower Limited,4.75,0.25,5,12/16/2023,2024-01-05 [Closed],,,2079/2080
+276,SSL,Secured Securities Limited,100,5.26,105.26,12/15/2023,,,,2079/2080
+277,LSL,Laxmi Sunrise Bank Limited,7,0.37,7.37,12/13/2023,2024-01-04 [Closed],,,2079/2080
+278,SIFC,Shree Investment Finance Company Limited,,5.05,5.05,12/13/2023,2024-01-05 [Closed],,,2079/2080
+279,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,5,10,15,12/12/2023,2024-01-02 [Closed],,,2079/2080
+280,LBBL,Lumbini Bikas Bank Limited,4,4.5,8.5,12/12/2023,2024-01-02 [Closed],,,2079/2080
+281,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,10,5,15,12/11/2023,2024-01-01 [Closed],,,2079/2080
+282,BGWT,Bhagawati Hydropower Development Company Limited,,10.53,10.53,12/11/2023,2023-12-21 [Closed],,,2079/2080
+283,GILB,Global IME Laghubitta Bittiya Sanstha Limited,,10,10,12/11/2023,2024-01-04 [Closed],,,2079/2080
+284,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,5.42,0.29,5.71,12/11/2023,2024-04-01 [Closed],,,2079/2080
+285,CHCL,Chilime Hydro power Company Limited,10,5,15,12/10/2023,2023-12-24 [Closed],,,2079/2080
+286,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/10/2023,2024-01-01 [Closed],,,2079/2080
+287,ICFC,ICFC Finance Limited,,6.5,6.5,12/10/2023,2023-12-29 [Closed],,,2079/2080
+288,CEL,Century Energy Limited,10,,10,12/5/2023,,,,2079/2080
+289,HDL,Himalayan Distillery Limited,10,15,25,12/4/2023,2023-12-29 [Closed],,,2079/2080
+290,TRH,Taragaon Regency Hotel Limited,4,11,15,12/4/2023,2023-12-28 [Closed],,,2079/2080
+291,KBC,Kosh Bewasthapan Company Limited,,5,5,12/4/2023,,,,2079/2080
+292,NHDL,Nepal Hydro Developer Limited,7,0.37,7.37,12/3/2023,2023-12-11 [Closed],,,2079/2080
+293,MFIL,Manjushree Finance Limited,,5.26,5.26,12/1/2023,2023-12-27 [Closed],,,2079/2080
+294,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,7.5,7.5,15,11/30/2023,2023-12-28 [Closed],,,2079/2080
+295,NICL,Nepal Insurance Company Limited,10,0.53,10.53,11/26/2023,2023-12-14 [Closed],,,2079/2080
+296,NABIL,Nabil Bank Limited,,11,11,11/23/2023,2023-12-15 [Closed],,,2079/2080
+297,PTCNL,Power Transmission Company Nepal Limited,,18,18,11/21/2023,,,,2079/2080
+298,SHL,Soaltee Hotel Limited,5,26.58,31.58,11/20/2023,2023-12-21 [Closed],,,2079/2080
+299,SBI,Nepal SBI Bank Limited,3.75,6.8,10.55,11/20/2023,2023-12-15 [Closed],,,2079/2080
+300,NCHL,Nepal Clearing House Limited,28.5,1.5,30,11/17/2023,,,,2079/2080
+301,CARE,Care Ratings Nepal Limited,,80,80,11/10/2023,,,,2079/2080
+302,NFML,National Fund Management Limited,,4.21,4.21,11/10/2023,,,,2079/2080
+303,BNT,Bottlers Nepal (Terai) Limited,,60,60,11/9/2023,2024-01-05 [Closed],,,2079/2080
+304,MDB,Miteri Development Bank Limited,9.5,0.5,10,11/9/2023,2023-12-14 [Closed],,,2079/2080
+305,SMB,Support Laghubitta Bittiya Sanstha Limited,13,0.68,13.68,11/8/2023,2024-01-01 [Closed],,,2079/2080
+306,ENL,Emerging Nepal Limited,,8.42,8.42,11/8/2023,2023-11-22 [Closed],,,2079/2080
+307,NIFRA,Nepal Infrastructure Bank Limited,,4.21,4.21,11/7/2023,2023-12-22 [Closed],,,2079/2080
+308,BFIINL,Banking Finance and Insurance Institute of Nepal Limited,,14.7,14.7,11/6/2023,,,,2079/2080
+309,GBIME,Global IME Bank Limited,1,8,9,11/5/2023,2023-11-29 [Closed],,,2079/2080
+310,MANDU,Mandu Hydropower Limited,,10,10,11/3/2023,2023-11-20 [Closed],,,2079/2080
+311,SCB,Standard Chartered Bank Nepal Limited,,19,19,10/31/2023,2023-11-23 [Closed],,,2079/2080
+312,AELTD,Aashutosh Energy Limited,7.5,,7.5,10/20/2023,,,,2079/2080
+313,SADBL,Shangrila Development Bank Limited,5,0.26,5.26,10/20/2023,2023-11-27 [Closed],,,2079/2080
+314,CCAIL,Chartered Capital and Investment Limited,4,0.21,4.21,10/20/2023,,,,2079/2080
+315,NEPS,Nepal Electronic Payment Systems Limited,20,1.05,21.05,10/18/2023,,,,2079/2080
+316,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,,15,15,10/18/2023,2023-12-11 [Closed],,,2079/2080
+317,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,12.36,0.65,13.01,10/18/2023,2023-12-08 [Closed],,,2079/2080
+318,SANVI,Sanvi Energy Limited,,5.25,5.25,10/18/2023,,,,2079/2080
+319,UNL,Unilever Nepal Limited,,"1,580.00","1,580.00",10/16/2023,2023-11-28 [Closed],,,2079/2080
+320,NICGF,NIC Asia Growth Fund,,10.5,10.5,10/16/2023,2023-11-08 [Closed],,,2079/2080
+321,NICBF,NIC ASIA Balanced Fund,,10,10,10/16/2023,2023-11-08 [Closed],,,2079/2080
+322,Maruti,Maruti Cements Limited,,10,10,10/16/2023,,,,2079/2080
+323,SBL,Siddhartha Bank Limited,,4.21,4.21,10/12/2023,2023-11-07 [Closed],,,2079/2080
+324,SHINE,Shine Resunga Development Bank Limited,10.5,0.55,11.05,10/11/2023,2023-11-27 [Closed],,,2079/2080
+325,NIIFL,Nepal Infrastructures Investment Fund Limited,,1.05,1.05,10/9/2023,2023-11-07 [Closed],,,2079/2080
+326,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,8.6,0.45,9.05,10/8/2023,2023-11-23 [Closed],,,2079/2080
+327,SHPC,Sanima Mai Hydropower Limited,10,0.53,10.53,10/4/2023,2023-10-11 [Closed],,,2079/2080
+328,GIBF1,Global IME Balanced Fund-I,,5,5,10/3/2023,2023-10-12 [Closed],,,2079/2080
+329,NBF2,Nabil Balanced Fund - 2,,9.6,9.6,9/29/2023,2023-10-13 [Closed],,,2079/2080
+330,RBBMBL,RBB Merchant Banking Limited,,13.16,13.16,9/25/2023,,,,2079/2080
+331,ICRA,ICRA Nepal Limited,,59.1,59.1,9/19/2023,,,,2079/2080
+332,NMB50,NMB 50,,15,15,9/19/2023,2023-09-29 [Closed],,,2079/2080
+333,NMBHF1,NMB Hybrid Fund L- 1,,15,15,9/19/2023,2023-09-29 [Closed],,,2079/2080
+334,OHL,Oriental Hotel Limited,,5.26,5.26,9/19/2023,2023-09-29 [Closed],,,2079/2080
+335,CZBIL,Citizens Bank International Limited,,5.79,5.79,9/17/2023,2023-10-02 [Closed],,,2079/2080
+336,NICA,NIC Asia Bank Limited,29,1.52,30.52,9/15/2023,2023-10-03 [Closed],,,2079/2080
+337,SANIMA,Sanima Bank Limited,9,5.7,14.7,9/15/2023,2023-10-09 [Closed],,,2079/2080
+338,PRABHU,Prabhu Capital Limited,,6.31,6.31,9/15/2023,,,,2079/2080
+339,CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,12,12,9/14/2023,2023-09-25 [Closed],,,2079/2080
+340,EBL,Everest Bank Limited,10,10.53,20.53,9/13/2023,2023-10-03 [Closed],,,2079/2080
+341,PSF,Prabhu Select Fund,,9.5,9.5,9/12/2023,2023-09-29 [Closed],,,2079/2080
+342,SAEF,Sanima Equity Fund,,18,18,9/10/2023,2023-10-01 [Closed],,,2079/2080
+343,SUCL,Sunrise Capital Limited (NCM/NIDC),,30,30,9/6/2023,,,,2079/2080
+344,NIBLPF,NIBL Pragati Fund,,6.8,6.8,9/3/2023,2023-09-19 [Closed],,,2079/2080
+345,MBL,Machhapuchchhre Bank Limited,13.3,0.7,14,8/30/2023,2023-09-25 [Closed],,,2079/2080
+346,CMF2,Citizens Mutual Fund - 2,,8,8,8/27/2023,2023-09-05 [Closed],,,2079/2080
+347,SIGS2,Siddhartha Investment Growth Scheme-2,,6.5,6.5,8/18/2023,2023-08-30 [Closed],,,2079/2080
+348,SEF,Siddhartha Equity Fund,,5,5,8/18/2023,2023-08-30 [Closed],,,2079/2080
+349,KCL,Kumari Capital Limited,,15,15,8/14/2023,,,,2079/2080
+350,SFMF,Sunrise First Mutual Fund,,16,16,8/11/2023,2023-10-01 [Closed],,,2079/2080
+351,KEF,Kumari Equity Fund,,10,10,8/11/2023,2023-09-04 [Closed],,,2079/2080
+352,KDBY,Kumari Dhanabriddhi Yojana,,6,6,8/11/2023,2023-09-04 [Closed],,,2079/2080
+353,NADDF,NIC Asia Dynamic Debt Fund,,10,10,8/5/2023,2023-08-04 [Closed],,,2079/2080
+354,LUK,Laxmi Unnati Kosh,,9.5,9.5,7/30/2023,2023-08-17 [Closed],,,2079/2080
+355,LEMF,Laxmi Equity Fund,,8,8,7/30/2023,2023-08-17 [Closed],,,2079/2080
+356,NIBLSF,NIBL Sahabhagita Fund,,4,4,7/28/2023,2023-07-27 [Closed],,,2079/2080
+357,NICACL,NIC Asia Capital Limited,,46,46,7/26/2023,,,,2079/2080
+358,NHAEL,Nepal Hydro and Electric Limited,,8.42,8.42,6/30/2024,,,,2078/2079
+359,CHDC,CEDB Holdings Limited,11,0.58,11.58,4/23/2024,2024-05-01 [Closed],,,2078/2079
+360,NESDO,Nesdo Sambridha Laghubitta Bittiya Sanstha Limited,,15,15,9/17/2023,2023-10-05 [Closed],,,2078/2079
+361,SAMAJ,Samaj Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,7/26/2023,2023-08-06 [Closed],,,2078/2079
+362,RLFL,Reliance Finance Limited,6.5,0.34,6.84,6/11/2023,2023-07-05 [Closed],,,2078/2079
+363,CIT,Citizen Investment Trust,25,1.32,26.32,5/14/2023,2023-07-04 [Closed],,,2078/2079
+364,NRIC,Nepal Reinsurance Company Limited,4.75,0.25,5,4/30/2023,2023-06-22 [Closed],,,2078/2079
+365,NLICL,National Life Insurance Company Limited,8,6.5,14.5,4/16/2023,2023-05-25 [Closed],,,2078/2079
+366,GRDBL,Green Development Bank Limited,3.8,0.2,4,4/10/2023,2024-03-22 [Closed],,,2078/2079
+367,KSBBL,Kamana Sewa Bikas Bank Limited,4.41,0.23,4.64,4/2/2023,2023-04-28 [Closed],,,2078/2079
+368,SIKLES,Sikles Hydropower Limited,,10.53,10.53,3/14/2023,2023-03-27 [Closed],,,2078/2079
+369,ALICL,Asian Life Insurance Company Limited,8.5,0.45,8.95,3/14/2023,2023-04-21 [Closed],,,2078/2079
+370,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,,14.75,14.75,3/7/2023,2023-04-14 [Closed],,,2078/2079
+371,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,3/5/2023,2023-03-24 [Closed],,,2078/2079
+372,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,15,,15,3/1/2023,2023-04-27 [Closed],,,2078/2079
+373,SMFDB,Summit Laghubitta Bittiya Sanstha Limited,13.56,0.71,14.28,2/28/2023,2023-06-05 [Closed],,,2078/2079
+374,SLBSL,Samudayik Laghubitta Bittiya Sanstha Limited,10,5,15,2/22/2023,2023-06-29 [Closed],,,2078/2079
+375,KLBSL,Kisan Laghubitta Bittiya Sanstha Limited(Former NRN Laghubitta Bittiya Sanstha Limited),7,0.37,7.37,2/22/2023,2023-04-03 [Closed],,,2078/2079
+376,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,14.29,0.71,14.99,2/20/2023,2023-03-31 [Closed],,,2078/2079
+377,CORBL,Corporate Development Bank Limited,5,0.26,5.26,2/14/2023,2023-02-22 [Closed],,,2078/2079
+378,NGPL,Ngadi Group Power Limited,4.75,0.25,5,2/13/2023,2023-02-22 [Closed],,,2078/2079
+379,SADBL,Shangrila Development Bank Limited,8.53,0.45,8.98,2/10/2023,2023-03-12 [Closed],,,2078/2079
+380,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,2/9/2023,2023-03-30 [Closed],,,2078/2079
+381,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,14.29,0.71,15,2/7/2023,2023-03-10 [Closed],,,2078/2079
+382,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,15,3,18,2/5/2023,2023-03-15 [Closed],,,2078/2079
+383,ADLB,Adarsha Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,2/2/2023,2023-02-28 [Closed],,,2078/2079
+384,MKLB,Manakamana Smart Laghubitta Bittiya Sanstha Limited,4.75,0.25,5,1/31/2023,2023-03-15 [Closed],,,2078/2079
+385,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,61.75,3.25,65,1/29/2023,2023-02-16 [Closed],,,2078/2079
+386,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),11,0.58,11.58,1/29/2023,2023-02-26 [Closed],,,2078/2079
+387,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,1/26/2023,2023-03-17 [Closed],,,2078/2079
+388,SABSL,Sabaiko Laghubitta Bittiya Sanstha Limited,18,0.95,18.95,1/26/2023,2023-02-26 [Closed],,,2078/2079
+389,NMFBS,National Laghubitta Bittiya Sanstha Limited,15,,15,1/24/2023,2023-04-17 [Closed],,,2078/2079
+390,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,19,1,20,1/23/2023,2023-03-30 [Closed],,,2078/2079
+391,GILB,Global IME Laghubitta Bittiya Sanstha Limited,12,8,20,1/19/2023,2023-02-28 [Closed],,,2078/2079
+392,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,15,5,20,1/19/2023,2023-03-01 [Closed],,,2078/2079
+393,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,20,,20,1/16/2023,2023-02-14 [Closed],,,2078/2079
+394,NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,19,1,20,1/16/2023,2023-03-29 [Closed],,,2078/2079
+395,SMB,Support Laghubitta Bittiya Sanstha Limited,11,0.58,11.58,1/16/2023,2023-03-05 [Closed],,,2078/2079
+396,UMHL,United Modi Hydropower Limited,7,0.37,7.37,1/16/2023,2023-03-23 [Closed],,,2078/2079
+397,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,1/13/2023,2023-02-17 [Closed],,,2078/2079
+398,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,22,3.26,25.26,1/12/2023,2023-03-09 [Closed],,,2078/2079
+399,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,22,1.16,23.16,1/12/2023,2023-03-14 [Closed],,,2078/2079
+400,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,15,6.05,21.05,1/12/2023,2023-02-22 [Closed],,,2078/2079
+401,STC,Salt Trading Corporation Limited,10,5,15,1/12/2023,2023-03-10 [Closed],,,2078/2079
+402,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,1/12/2023,2023-03-31 [Closed],,,2078/2079
+403,TRH,Taragaon Regency Hotel Limited,,8.42,8.42,1/11/2023,2023-02-01 [Closed],,,2078/2079
+404,HEI,Himalayan Everest Insurance Limited,2.75,0.14,2.89,1/11/2023,2023-03-17 [Closed],,,2078/2079
+405,MLBSL,Mahila Laghubitta Bittiya Sanstha Limited,47.5,2.5,50,1/10/2023,2023-02-17 [Closed],,,2078/2079
+406,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10,11.05,21.05,1/10/2023,2023-03-03 [Closed],,,2078/2079
+407,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,1/10/2023,2023-04-12 [Closed],,,2078/2079
+408,ADBL,Agricultural Development Bank Limited,2,11,13,1/10/2023,2023-03-14 [Closed],,,2078/2079
+409,PRIN,Prabhu Insurance Company Limited,6.7,0.35,7.05,1/9/2023,2023-02-24 [Closed],,,2078/2079
+410,JBBL,Jyoti Bikash Bank Limited,3,3.8,6.8,1/8/2023,2023-02-12 [Closed],,,2078/2079
+411,API,Api Power Company Limited,7.5,0.39,7.89,1/6/2023,2023-02-16 [Closed],,,2078/2079
+412,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,19,1,20,1/4/2023,2023-02-14 [Closed],,,2078/2079
+413,PICL,Prudential Insurance Company Limited,3.33,0.18,3.5,1/3/2023,2023-03-17 [Closed],,,2078/2079
+414,NIBPO,Nepal Investment Bank Limited Promoter Share,4,7,11,1/2/2023,2022-12-07 [Closed],,,2078/2079
+415,LGIL,Lumbini General Insurance Limited,6.99,0.37,7.36,12/29/2022,2023-02-10 [Closed],,,2078/2079
+416,AKBSL,Adhikhola Laghubitta Bittiya Sanstha Limited,30,1.58,31.58,12/26/2022,2023-01-17 [Closed],,,2078/2079
+417,NCHL,Nepal Clearing House Limited,38,2,40,12/23/2022,,,,2078/2079
+418,CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,30,1.58,31.58,12/23/2022,2023-01-03 [Closed],,,2078/2079
+419,SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,19,1,20,12/23/2022,2023-01-04 [Closed],,,2078/2079
+420,BPCL,Butwal Power Company Limited,5,7.5,12.5,12/23/2022,2023-01-02 [Closed],,,2078/2079
+421,NEPSE,Nepal Stock Exchange Limited,,100,100,12/22/2022,,,,2078/2079
+422,CDS,CDS & Clearing Limited,,100,100,12/22/2022,,,,2078/2079
+423,NTC,Nepal Doorsanchar Company Limited,,40,40,12/22/2022,2023-01-02 [Closed],,,2078/2079
+424,NLBBL,Nerude Laghubitta Bittiya Sanstha Limited,22,1.16,23.16,12/22/2022,2023-01-31 [Closed],,,2078/2079
+425,MMFDB,Mirmire Laghubitta Bittiya Sanstha Limited,23,,23,12/22/2022,2023-01-04 [Closed],,,2078/2079
+426,KPCL,Kalika Power Company Limited,15,0.79,15.79,12/22/2022,2023-01-01 [Closed],,,2078/2079
+427,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,10,10,20,12/21/2022,2023-01-06 [Closed],,,2078/2079
+428,SIC,Sagarmatha Insurance Company Limited,12.4,0.66,13.06,12/21/2022,2023-02-10 [Closed],,,2078/2079
+429,GMFIL,Guheswori Merchant Banking & Finance Limited,6.5,0.34,6.84,12/21/2022,2023-02-03 [Closed],,,2078/2079
+430,RADHI,Radhi Bidyut Company Limited,4.75,0.25,5,12/21/2022,2022-12-28 [Closed],,,2078/2079
+431,CFCL,Central Finance Limited,,5,5,12/21/2022,2023-01-01 [Closed],,,2078/2079
+432,HBL,Himalayan Bank Limited,8,11.11,19.11,12/20/2022,2023-01-02 [Closed],,,2078/2079
+433,CBL,Civil Bank Limited,5,0.26,5.26,12/20/2022,2023-01-03 [Closed],,,2078/2079
+434,PFL,Pokhara Finance Limited,4,0.21,4.21,12/20/2022,2023-01-03 [Closed],,,2078/2079
+435,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,25,5,30,12/19/2022,2023-01-01 [Closed],,,2078/2079
+436,MNBBL,Muktinath Bikas Bank Limited,13.5,0.71,14.21,12/18/2022,2023-01-04 [Closed],,,2078/2079
+437,MLBL,Mahalaxmi Bikas Bank Limited,4,6.47,10.47,12/18/2022,2023-01-02 [Closed],,,2078/2079
+438,SICL,Shikhar Insurance Company Limited,16,0.84,16.84,12/16/2022,2023-01-31 [Closed],,,2078/2079
+439,NBL,Nepal Bank Limited,2,10,12,12/16/2022,2022-12-29 [Closed],,,2078/2079
+440,SIFC,Shree Investment Finance Company Limited,2.4,5.2,7.6,12/16/2022,2023-01-03 [Closed],,,2078/2079
+441,BHDC,Bindhyabasini Hydropower Development Company Limited,5,0.03,5.03,12/16/2022,2022-12-28 [Closed],,,2078/2079
+442,MHL,Mandakini Hydropower Limited,,5,5,12/16/2022,2023-01-05 [Closed],,,2078/2079
+443,SHIVM,Shivam Cements Limited,,10.53,10.53,12/15/2022,2023-01-04 [Closed],,,2078/2079
+444,PCBL,Prime Commercial Bank Limited,4,4.95,8.95,12/15/2022,2022-12-29 [Closed],,,2078/2079
+445,HIDCL,Hydroelectricity Investment and Development Company Limited,5,0.26,5.26,12/15/2022,2022-12-29 [Closed],,,2078/2079
+446,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,4,0.21,4.21,12/14/2022,2023-01-04 [Closed],,,2078/2079
+447,NABIL,Nabil Bank Limited,18.5,11.5,30,12/12/2022,2023-01-02 [Closed],,,2078/2079
+448,PPCL,Panchthar Power Company Limited,,7,7,12/9/2022,2022-12-22 [Closed],,,2078/2079
+449,CHCL,Chilime Hydro power Company Limited,7.5,7.5,15,12/7/2022,2022-12-18 [Closed],,,2078/2079
+450,SBL,Siddhartha Bank Limited,12.5,0.66,13.16,12/7/2022,2022-12-28 [Closed],,,2078/2079
+451,RMDC,RMDC Laghubitta Bittiya Sanstha Limited,26,1.37,27.37,12/6/2022,2023-03-15 [Closed],,,2078/2079
+452,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,26,1.37,27.37,12/6/2022,2023-03-12 [Closed],,,2078/2079
+453,NMB,NMB Bank Limited,,8.25,8.25,12/6/2022,2022-12-26 [Closed],,,2078/2079
+454,NIL,Neco Insurance Limited,15,0.79,15.79,12/5/2022,2023-01-17 [Closed],,,2078/2079
+455,MDB,Miteri Development Bank Limited,12.35,0.65,13,12/5/2022,2022-12-29 [Closed],,,2078/2079
+456,NLG,NLG Insurance Company Limited,10,0.53,10.53,12/4/2022,2023-03-27 [Closed],,,2078/2079
+457,NRN,NRN Infrastructure and Development Limited,,5.26,5.26,12/4/2022,2022-12-20 [Closed],,,2078/2079
+458,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,19,1,20,12/2/2022,2023-01-01 [Closed],,,2078/2079
+459,AHPC,Arun Valley Hydropower Development Company Limited,8,0.42,8.42,12/2/2022,2023-02-01 [Closed],,,2078/2079
+460,ICFC,ICFC Finance Limited,5,5,10,12/1/2022,2023-01-03 [Closed],,,2078/2079
+461,CCBL,Century Commercial Bank Limited,4.75,0.25,5,12/1/2022,2022-12-19 [Closed],,,2078/2079
+462,LBBL,Lumbini Bikas Bank Limited,3,9,12,11/29/2022,2022-12-28 [Closed],,,2078/2079
+463,SBI,Nepal SBI Bank Limited,3,7.53,10.53,11/29/2022,2022-12-28 [Closed],,,2078/2079
+464,NHDL,Nepal Hydro Developer Limited,5,0.03,5.03,11/28/2022,2022-12-26 [Closed],,,2078/2079
+465,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,8,3,11,11/27/2022,2022-12-30 [Closed],,,2078/2079
+466,HDL,Himalayan Distillery Limited,60,10,70,11/25/2022,2023-01-04 [Closed],,,2078/2079
+467,SHINE,Shine Resunga Development Bank Limited,13.3,0.7,14,11/24/2022,2022-12-27 [Closed],,,2078/2079
+468,UMRH,United Idi-Mardi and R.B. Hydropower Limited,,10.53,10.53,11/24/2022,2022-12-02 [Closed],,,2078/2079
+469,NEPS,Nepal Electronic Payment Systems Limited,,10,10,11/23/2022,,,,2078/2079
+470,RIDI,Ridi Power Company Limited,40,2.1,42.1,11/22/2022,2023-02-01 [Closed],,,2078/2079
+471,IGIL,IME General Insurance Limited,6,0.32,6.32,11/22/2022,2023-01-11 [Closed],,,2078/2079
+472,PRVU,Prabhu Bank Limited,6.5,1.5,8,11/18/2022,2022-12-16 [Closed],,,2078/2079
+473,PIC,Premier Insurance Company (Nepal) Limited,14.25,0.75,15,11/16/2022,2023-01-06 [Closed],,,2078/2079
+474,NIB,Nepal Investment Bank Limited,4,7,11,11/16/2022,2022-12-07 [Closed],,,2078/2079
+475,MEN,Mountain Energy Nepal Limited,,10.53,10.53,11/16/2022,2022-12-13 [Closed],,,2078/2079
+476,SIL,Siddhartha Insurance Limited,9,0.47,9.47,11/16/2022,2023-01-02 [Closed],,,2078/2079
+477,MEGA,Mega Bank Nepal Limited,4,3.79,7.79,11/16/2022,2022-12-09 [Closed],,,2078/2079
+478,UIC,United Insurance Company (Nepal) Limited,5,0.26,5.26,11/13/2022,2023-01-01 [Closed],,,2078/2079
+479,GBBL,Garima Bikas Bank Limited,13,1.5,14.5,11/11/2022,2022-12-23 [Closed],,,2078/2079
+480,MCML,Mega Capital Markets Limited,,24.5,24.5,11/10/2022,,,,2078/2079
+481,CARE,Care Ratings Nepal Limited,21.05,,21.05,11/8/2022,,,,2078/2079
+482,NSDCL,Nagarik Stock Dealer Company Ltd.,6.85,,6.85,11/8/2022,,,,2078/2079
+483,EBL,Everest Bank Limited,13,7.68,20.68,11/6/2022,2022-11-29 [Closed],,,2078/2079
+484,JALPA,Jalpa Samudayik Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,11/6/2022,2023-06-06 [Closed],,,2078/2079
+485,UNL,Unilever Nepal Limited,,"1,215.00","1,215.00",11/3/2022,2022-11-20 [Closed],,,2078/2079
+486,SCB,Standard Chartered Bank Nepal Limited,,16.51,16.51,10/31/2022,2022-11-23 [Closed],,,2078/2079
+487,GBIME,Global IME Bank Limited,3,10.6,13.6,10/29/2022,2022-11-23 [Closed],,,2078/2079
+488,SANIMA,Sanima Bank Limited,10,0.98,10.98,10/23/2022,2022-12-05 [Closed],,,2078/2079
+489,LAXMICAP,Laxmi Capital Market Limited,7,7,14,10/22/2022,,,,2078/2079
+490,SHL,Soaltee Hotel Limited,5,21.32,26.32,10/19/2022,2022-12-22 [Closed],,,2078/2079
+491,BOKL,Bank of Kathmandu Limited,6,14.95,20.95,10/16/2022,2022-11-25 [Closed],,,2078/2079
+492,NICGF,NIC Asia Growth Fund,,13,13,10/16/2022,2022-11-01 [Closed],,,2078/2079
+493,NICBF,NIC ASIA Balanced Fund,,13,13,10/16/2022,2022-11-01 [Closed],,,2078/2079
+494,NCCB,Nepal Credit and Commerce Bank Limited,3.37,7.63,11,10/16/2022,2022-11-01 [Closed],,,2078/2079
+495,NADDF,NIC Asia Dynamic Debt Fund,,6,6,10/16/2022,2022-11-01 [Closed],,,2078/2079
+496,NIBLACE,NIBL Ace Capital Limited,,20,20,10/14/2022,,,,2078/2079
+497,SUCL,Sunrise Capital Limited (NCM/NIDC),,25,25,10/13/2022,,,,2078/2079
+498,NMBCAP,NMB Capital Limited,,21.05,21.05,10/12/2022,,,,2078/2079
+499,NBF2,Nabil Balanced Fund - 2,,7,7,10/12/2022,2022-11-04 [Closed],,,2078/2079
+500,NEF,Nabil Equity Fund,,5,5,10/12/2022,2022-11-04 [Closed],,,2078/2079
+501,KBL,Kumari Bank Limited,,12.5,12.5,9/30/2022,2022-10-31 [Closed],,,2078/2079
+502,BOKCML,BOK Capital Market Limited,,5.79,5.79,9/28/2022,,,,2078/2079
+503,RBBMBL,RBB Merchant Banking Limited,,7.5,7.5,9/27/2022,,,,2078/2079
+504,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,0.53,10.53,9/25/2022,2022-10-13 [Closed],,,2078/2079
+505,BNT,Bottlers Nepal (Terai) Limited,,60,60,9/24/2022,2023-01-04 [Closed],,,2078/2079
+506,BNL,Bottlers Nepal Limited (Balaju),,20,20,9/24/2022,2023-01-04 [Closed],,,2078/2079
+507,HATHY,Hathway Investment Nepal Limited,,10,10,9/23/2022,,,,2078/2079
+508,NIFRA,Nepal Infrastructure Bank Limited,,4.21,4.21,9/23/2022,2022-11-17 [Closed],,,2078/2079
+509,SIDCL,Siddhartha Capital Limited,,25,25,9/22/2022,,,,2078/2079
+510,CZBIL,Citizens Bank International Limited,,9,9,9/22/2022,2022-10-14 [Closed],,,2078/2079
+511,NLO,Nepal Lube Oil Limited,25,5,30,9/21/2022,2022-09-30 [Closed],,,2078/2079
+512,AKPL,Arun Kabeli Power Limited,10,0.53,10.53,9/20/2022,2022-11-04 [Closed],,,2078/2079
+513,SANCAP,Sanima Capital Limited,,15.79,15.79,9/14/2022,,,,2078/2079
+514,SAEF,Sanima Equity Fund,,22,22,9/13/2022,2022-09-25 [Closed],,,2078/2079
+515,SHPC,Sanima Mai Hydropower Limited,,5.26,5.26,9/6/2022,2022-09-28 [Closed],,,2078/2079
+516,SFMF,Sunrise First Mutual Fund,,12,12,8/31/2022,2022-09-14 [Closed],,,2078/2079
+517,NIBLSF,NIBL Sahabhagita Fund,,7.2,7.2,8/26/2022,2022-08-25 [Closed],,,2078/2079
+518,NIBLPF,NIBL Pragati Fund,,4.2,4.2,8/25/2022,2022-09-14 [Closed],,,2078/2079
+519,KCL,Kumari Capital Limited,,5,5,8/14/2022,,,,2078/2079
+520,SIGS2,Siddhartha Investment Growth Scheme-2,,10,10,8/11/2022,2022-08-23 [Closed],,,2078/2079
+521,SEF,Siddhartha Equity Fund,,9,9,8/11/2022,2022-08-23 [Closed],,,2078/2079
+522,NMBHF1,NMB Hybrid Fund L- 1,,21.05,21.05,8/5/2022,2022-08-16 [Closed],,,2078/2079
+523,NMB50,NMB 50,,21.05,21.05,8/5/2022,2022-08-16 [Closed],,,2078/2079
+524,NICACL,NIC Asia Capital Limited,,55,55,8/2/2022,,,,2078/2079
+525,LUK,Laxmi Unnati Kosh,,5,5,8/2/2022,2022-08-23 [Closed],,,2078/2079
+526,LEMF,Laxmi Equity Fund,,5,5,8/2/2022,2022-08-23 [Closed],,,2078/2079
+527,NICL,Nepal Insurance Company Limited,8,0.42,8.42,,2022-12-23 [Closed],,,2078/2079
+528,PLI,Prabhu Life Insurance Limited,9.8,0.52,10.32,5/17/2023,2023-05-26 [Closed],,,2077/2078
+529,GLICL,Gurans Life Insurance Company Limited,13.27,,13.27,3/26/2023,2023-04-06 [Closed],,,2077/2078
+530,ULI,Union Life Insurance Company Limited,8.97,,8.97,12/28/2022,2023-01-30 [Closed],,,2077/2078
+531,PLIC,Prime Life Insurance Company Limited,13,0.68,13.68,10/20/2022,2022-12-23 [Closed],,,2077/2078
+532,NLIC,Nepal Life Insurance Company Limited,,15.79,15.79,9/16/2022,2022-11-04 [Closed],,,2077/2078
+533,NLICL,National Life Insurance Company Limited,15,0.79,15.79,9/13/2022,2022-11-24 [Closed],,,2077/2078
+534,ALICL,Asian Life Insurance Company Limited,14.5,0.76,15.26,8/7/2022,2022-09-20 [Closed],,,2077/2078
+535,CIT,Citizen Investment Trust,30,1.58,31.58,6/25/2022,2022-08-10 [Closed],,,2077/2078
+536,LGIL,Lumbini General Insurance Limited,9.52,0.48,10,6/23/2022,2022-06-29 [Closed],,,2077/2078
+537,LGIL,Lumbini General Insurance Limited,9.5,0.5,10,6/23/2022,2022-06-29 [Closed],,,2077/2078
+538,NRIC,Nepal Reinsurance Company Limited,5,0.26,5.26,6/19/2022,2022-09-04 [Closed],,,2077/2078
+539,EDBL,Excel Development Bank Limited,8.5,0.45,8.95,6/14/2022,2022-07-12 [Closed],,,2077/2078
+540,WNLB,Wean Nepal Laghubitta Bittiya Sanstha Limited,9.33,0.5,9.83,3/28/2022,2022-06-01 [Closed],,,2077/2078
+541,NICL,Nepal Insurance Company Limited,11,0.58,11.58,3/22/2022,2022-05-31 [Closed],,,2077/2078
+542,NTC,Nepal Doorsanchar Company Limited,20,20,40,3/15/2022,2022-03-25 [Closed],,,2077/2078
+543,STC,Salt Trading Corporation Limited,10,0.5,10.5,3/13/2022,2022-03-29 [Closed],,,2077/2078
+544,SIC,Sagarmatha Insurance Company Limited,20,1.05,21.05,2/25/2022,2022-04-29 [Closed],,,2077/2078
+545,NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,19,1,20,2/23/2022,2022-04-06 [Closed],,,2077/2078
+546,EIC,Everest Insurance Company Limited,6,0.32,6.32,2/23/2022,2022-04-25 [Closed],,,2077/2078
+547,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,70,3.68,73.68,2/20/2022,2022-03-26 [Closed],,,2077/2078
+548,IGIL,IME General Insurance Limited,7,0.37,7.37,2/17/2022,2022-04-08 [Closed],,,2077/2078
+549,NHPC,National Hydro Power Company Limited,18.53,0.98,19.5,2/14/2022,2022-02-25 [Closed],,,2077/2078
+550,ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,21,,21,2/9/2022,2022-03-31 [Closed],,,2077/2078
+551,PICL,Prudential Insurance Company Limited,7,0.37,7.37,2/8/2022,2022-04-07 [Closed],,,2077/2078
+552,SIL,Siddhartha Insurance Limited,15,0.79,15.79,2/3/2022,2022-03-31 [Closed],,,2077/2078
+553,NLG,NLG Insurance Company Limited,10,0.53,10.53,1/28/2022,2022-03-20 [Closed],,,2077/2078
+554,KLBSL,Kisan Laghubitta Bittiya Sanstha Limited(Former NRN Laghubitta Bittiya Sanstha Limited),20,,20,1/17/2022,2022-06-03 [Closed],,,2077/2078
+555,NIL,Neco Insurance Limited,15,0.79,15.79,1/17/2022,2022-03-15 [Closed],,,2077/2078
+556,PIC,Premier Insurance Company (Nepal) Limited,14.25,0.75,15,1/14/2022,2022-01-19 [Closed],,,2077/2078
+557,PRIN,Prabhu Insurance Company Limited,11,0.58,11.58,1/14/2022,2022-03-31 [Closed],,,2077/2078
+558,JFL,Janaki Finance Company Limited,15,0.79,15.79,1/11/2022,2022-02-07 [Closed],,,2077/2078
+559,GBBL,Garima Bikas Bank Limited,16,,16,1/6/2022,2022-03-18 [Closed],,,2077/2078
+560,HGI,Himalayan General Insurance Company Limited,6.65,0.35,7,1/6/2022,2022-02-28 [Closed],,,2077/2078
+561,KPCL,Kalika Power Company Limited,15,0.79,15.79,12/24/2021,2022-01-03 [Closed],,,2077/2078
+562,NEPSE,Nepal Stock Exchange Limited,66.67,100,166.67,12/23/2021,2022-01-02 [Closed],,,2077/2078
+563,RBBL,Rastriya Banijya Bank Limited,30,3,33,12/23/2021,2022-01-03 [Closed],,,2077/2078
+564,HDL,Himalayan Distillery Limited,75,25,100,12/22/2021,2021-12-31 [Closed],,,2077/2078
+565,CBL,Civil Bank Limited,5,0.26,5.26,12/21/2021,2022-01-04 [Closed],,,2077/2078
+566,RLFL,Reliance Finance Limited,15,0.79,15.79,12/20/2021,2022-01-04 [Closed],,,2077/2078
+567,NRN,NRN Infrastructure and Development Limited,5,0.26,5.26,12/20/2021,2021-12-30 [Closed],,,2077/2078
+568,SMFDB,Summit Laghubitta Bittiya Sanstha Limited,25.29,,25.29,12/17/2021,2021-12-30 [Closed],,,2077/2078
+569,ADBL,Agricultural Development Bank Limited,20,1.05,21.05,12/17/2021,2021-12-31 [Closed],,,2077/2078
+570,PFL,Pokhara Finance Limited,8.08,0.43,8.5,12/17/2021,2022-01-05 [Closed],,,2077/2078
+571,NHDL,Nepal Hydro Developer Limited,7,0.37,7.37,12/17/2021,2021-12-28 [Closed],,,2077/2078
+572,PROFL,Progressive Finance Limited,6,0.32,6.32,12/17/2021,2022-01-03 [Closed],,,2077/2078
+573,CCBL,Century Commercial Bank Limited,5.75,0.3,6.05,12/17/2021,2022-01-03 [Closed],,,2077/2078
+574,CFCL,Central Finance Limited,7.7,3.3,11,12/16/2021,2022-01-02 [Closed],,,2077/2078
+575,BPCL,Butwal Power Company Limited,10,10,20,12/15/2021,2021-12-26 [Closed],,,2077/2078
+576,MPFL,Multipurpose Finance Company Limited,13,0.68,13.68,12/15/2021,2022-01-05 [Closed],,,2077/2078
+577,AKBSL,Adhikhola Laghubitta Bittiya Sanstha Limited,19,1,20,12/13/2021,2022-01-02 [Closed],,,2077/2078
+578,GFCL,Goodwill Finance Company Limited,9.1,3.9,13,12/13/2021,2021-12-31 [Closed],,,2077/2078
+579,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,12/12/2021,2022-01-03 [Closed],,,2077/2078
+580,MFIL,Manjushree Finance Limited,40,6,46,12/10/2021,2021-12-30 [Closed],,,2077/2078
+581,CHCL,Chilime Hydro power Company Limited,7.5,7.5,15,12/10/2021,2021-12-30 [Closed],,,2077/2078
+582,MDB,Miteri Development Bank Limited,13.3,0.7,14,12/9/2021,2021-12-29 [Closed],,,2077/2078
+583,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,35,7,42,12/8/2021,2021-12-31 [Closed],,,2077/2078
+584,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,12/6/2021,2022-01-05 [Closed],,,2077/2078
+585,GMFIL,Guheswori Merchant Banking & Finance Limited,10,0.53,10.53,12/2/2021,2022-01-06 [Closed],,,2077/2078
+586,RMDC,RMDC Laghubitta Bittiya Sanstha Limited,20,5,25,12/1/2021,2022-01-02 [Closed],,,2077/2078
+587,SIFC,Shree Investment Finance Company Limited,7.7,3.3,11,12/1/2021,2022-01-06 [Closed],,,2077/2078
+588,NCCB,Nepal Credit and Commerce Bank Limited,8,0.42,8.42,12/1/2021,2021-12-27 [Closed],,,2077/2078
+589,MLBL,Mahalaxmi Bikas Bank Limited,20,1.05,21.05,11/29/2021,2021-12-28 [Closed],,,2077/2078
+590,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,29.5,1.55,31.05,11/26/2021,2021-12-28 [Closed],,,2077/2078
+591,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,11/25/2021,2021-12-20 [Closed],,,2077/2078
+592,JBBL,Jyoti Bikash Bank Limited,11,4.5,15.5,11/25/2021,2021-12-24 [Closed],,,2077/2078
+593,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,13,,13,11/25/2021,2022-01-05 [Closed],,,2077/2078
+594,SBI,Nepal SBI Bank Limited,3.5,1.81,5.31,11/24/2021,2021-12-22 [Closed],,,2077/2078
+595,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,27.7,1.46,29.16,11/21/2021,2021-12-30 [Closed],,,2077/2078
+596,NMFBS,National Laghubitta Bittiya Sanstha Limited,40,5,45,11/18/2021,2022-01-11 [Closed],,,2077/2078
+597,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,27,3,30,11/18/2021,2021-12-22 [Closed],,,2077/2078
+598,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,20.03,1.05,21.09,11/16/2021,2021-12-27 [Closed],,,2077/2078
+599,WOMI,Womi Laghubitta Bittiya Sanstha Limited,20,,20,11/12/2021,2021-12-16 [Closed],,,2077/2078
+600,SLBS,Suryodaya Laghubitta Bittiya Sanstha Limited,20,,20,11/11/2021,2021-12-16 [Closed],,,2077/2078
+601,PRVU,Prabhu Bank Limited,12,0.63,12.63,11/11/2021,2021-12-19 [Closed],,,2077/2078
+602,LBL,Laxmi Bank Limited,8,3.5,11.5,11/11/2021,2021-12-10 [Closed],,,2077/2078
+603,PCBL,Prime Commercial Bank Limited,16,0.63,16.63,11/9/2021,2021-12-08 [Closed],,,2077/2078
+604,MEGA,Mega Bank Nepal Limited,10,2.07,12.07,11/9/2021,2021-11-30 [Closed],,,2077/2078
+605,SRBL,Sunrise Bank Limited,6.65,0.35,7,11/9/2021,2021-12-19 [Closed],,,2077/2078
+606,NABIL,Nabil Bank Limited,33.6,4.4,38,11/3/2021,2021-12-31 [Closed],,,2077/2078
+607,MKLB,Manakamana Smart Laghubitta Bittiya Sanstha Limited,17,,17,11/2/2021,2021-12-19 [Closed],,,2077/2078
+608,HIDCL,Hydroelectricity Investment and Development Company Limited,8,0.42,8.42,11/2/2021,2021-12-20 [Closed],,,2077/2078
+609,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,20,5,25,11/1/2021,2021-12-10 [Closed],,,2077/2078
+610,SHINE,Shine Resunga Development Bank Limited,10.93,0.57,11.5,11/1/2021,2021-12-03 [Closed],,,2077/2078
+611,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,26,,26,10/31/2021,2021-12-27 [Closed],,,2077/2078
+612,MNBBL,Muktinath Bikas Bank Limited,17.58,0.93,18.5,10/31/2021,2021-12-01 [Closed],,,2077/2078
+613,NMB,NMB Bank Limited,12.5,3.3,15.8,10/31/2021,2021-12-22 [Closed],,,2077/2078
+614,USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,30,,30,10/29/2021,2021-12-29 [Closed],,,2077/2078
+615,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,21.5,1.13,22.63,10/29/2021,2021-12-24 [Closed],,,2077/2078
+616,EBL,Everest Bank Limited,6,4.32,10.32,10/29/2021,2021-12-03 [Closed],,,2077/2078
+617,NADEP,NADEP Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,10/28/2021,2022-01-17 [Closed],,,2077/2078
+618,GMFBS,Ganapati Laghubitta Bittiya Sanstha Limited,19,1,20,10/28/2021,2021-12-22 [Closed],,,2077/2078
+619,BOKL,Bank of Kathmandu Limited,10,4,14,10/26/2021,2021-11-26 [Closed],,,2077/2078
+620,LBBL,Lumbini Bikas Bank Limited,13,0.68,13.68,10/26/2021,2021-12-13 [Closed],,,2077/2078
+621,NBL,Nepal Bank Limited,14,3,17,10/25/2021,2021-12-07 [Closed],,,2077/2078
+622,SBL,Siddhartha Bank Limited,14.25,0.75,15,10/25/2021,2022-01-02 [Closed],,,2077/2078
+623,SMB,Support Laghubitta Bittiya Sanstha Limited,30,1.58,31.58,10/24/2021,2021-12-16 [Closed],,,2077/2078
+624,ICFC,ICFC Finance Limited,10,4,14,10/17/2021,2021-12-09 [Closed],,,2077/2078
+625,GIMES1,Global IME Samunnat Scheme 1,,100,100,10/11/2021,2021-12-08 [Closed],,,2077/2078
+626,NLBBL,Nerude Laghubitta Bittiya Sanstha Limited,21.49,1.13,22.62,10/11/2021,2021-12-12 [Closed],,,2077/2078
+627,GBIME,Global IME Bank Limited,10,3.5,13.5,10/11/2021,2021-11-29 [Closed],,,2077/2078
+628,RRHP,Rairang Hydropower Development Company Limited.,,12.6,12.6,10/11/2021,2021-10-21 [Closed],,,2077/2078
+629,MLBSL,Mahila Laghubitta Bittiya Sanstha Limited,47.5,2.5,50,10/10/2021,2021-12-02 [Closed],,,2077/2078
+630,SHIVM,Shivam Cements Limited,,29,29,10/10/2021,2021-10-25 [Closed],,,2077/2078
+631,NBB,Nepal Bangladesh Bank Limited,12,3.5,15.5,10/10/2021,2021-11-01 [Closed],,,2077/2078
+632,HBL,Himalayan Bank Limited,21.38,4.62,26,10/8/2021,2021-12-26 [Closed],,,2077/2078
+633,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,19,6,25,10/8/2021,2021-12-21 [Closed],,,2077/2078
+634,MBL,Machhapuchchhre Bank Limited,13.3,0.7,14,10/8/2021,2021-10-24 [Closed],,,2077/2078
+635,SABSL,Sabaiko Laghubitta Bittiya Sanstha Limited,31.05,1.63,32.68,10/6/2021,2021-12-03 [Closed],,,2077/2078
+636,GILB,Global IME Laghubitta Bittiya Sanstha Limited,28,,28,10/6/2021,2021-11-30 [Closed],,,2077/2078
+637,SADBL,Shangrila Development Bank Limited,10,0.53,10.53,10/6/2021,2021-10-22 [Closed],,,2077/2078
+638,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,10/5/2021,2021-11-25 [Closed],,,2077/2078
+639,SCB,Standard Chartered Bank Nepal Limited,10,3.06,13.06,10/5/2021,2021-11-26 [Closed],,,2077/2078
+640,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,,5.41,5.41,10/5/2021,2021-11-09 [Closed],,,2077/2078
+641,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,10/4/2021,2021-10-29 [Closed],,,2077/2078
+642,NIB,Nepal Investment Bank Limited,12.61,3.39,16,10/4/2021,2021-11-22 [Closed],,,2077/2078
+643,NIBPO,Nepal Investment Bank Limited Promoter Share,12.61,3.39,16,10/4/2021,2021-11-22 [Closed],,,2077/2078
+644,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,32.3,1.7,34,10/3/2021,2021-12-09 [Closed],,,2077/2078
+645,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,20,7.37,27.37,10/3/2021,2021-11-16 [Closed],,,2077/2078
+646,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,10/3/2021,2021-11-16 [Closed],,,2077/2078
+647,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),19,1,20,9/30/2021,2021-10-31 [Closed],,,2077/2078
+648,RHPC,Ridi Hydropower Development Company Limited,,12.6,12.6,9/30/2021,2021-10-19 [Closed],,,2077/2078
+649,KBL,Kumari Bank Limited,6,2.67,8.67,9/28/2021,2021-10-25 [Closed],,,2077/2078
+650,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,16.91,0.89,17.8,9/27/2021,2021-10-25 [Closed],,,2077/2078
+651,CZBIL,Citizens Bank International Limited,12.91,3.09,16,9/26/2021,2021-10-08 [Closed],,,2077/2078
+652,KSBBL,Kamana Sewa Bikas Bank Limited,18.5,0.97,19.47,9/24/2021,2021-10-27 [Closed],,,2077/2078
+653,SANIMA,Sanima Bank Limited,17,0.89,17.89,9/23/2021,2021-10-24 [Closed],,,2077/2078
+654,NIFRA,Nepal Infrastructure Bank Limited,8,0.42,8.42,9/21/2021,2021-11-25 [Closed],,,2077/2078
+655,AHPC,Arun Valley Hydropower Development Company Limited,10,0.53,10.53,9/16/2021,2021-09-27 [Closed],,,2077/2078
+656,NLO,Nepal Lube Oil Limited,30,5,35,9/12/2021,2021-09-21 [Closed],,,2077/2078
+657,SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,9/10/2021,2021-10-20 [Closed],,,2077/2078
+658,SHPC,Sanima Mai Hydropower Limited,10,0.53,10.53,9/10/2021,2021-10-04 [Closed],,,2077/2078
+659,NEF,Nabil Equity Fund,,40,40,9/8/2021,2021-09-27 [Closed],,,2077/2078
+660,NBF2,Nabil Balanced Fund - 2,,35,35,9/8/2021,2021-09-27 [Closed],,,2077/2078
+661,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,25,,25,9/8/2021,2021-10-29 [Closed],,,2077/2078
+662,UNL,Unilever Nepal Limited,,650,650,9/7/2021,2021-10-11 [Closed],,,2077/2078
+663,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,9/5/2021,2021-11-21 [Closed],,,2077/2078
+664,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,9/2/2021,2021-09-28 [Closed],,,2077/2078
+665,SAEF,Sanima Equity Fund,,33,33,9/1/2021,2021-09-17 [Closed],,,2077/2078
+666,SLCF,Sanima Large Cap Fund,,4,4,9/1/2021,2021-09-17 [Closed],,,2077/2078
+667,CMF1,Citizens Mutual Fund-1,,40,40,8/18/2021,2021-09-09 [Closed],,,2077/2078
+668,CMF2,Citizens Mutual Fund - 2,,40,40,8/18/2021,2021-09-09 [Closed],,,2077/2078
+669,AKPL,Arun Kabeli Power Limited,17,0.89,17.89,8/18/2021,2021-08-31 [Closed],,,2077/2078
+670,RURU,Ru Ru Jalbidhyut Pariyojana Limited,10,0.53,10.53,8/18/2021,2021-09-23 [Closed],,,2077/2078
+671,NMB50,NMB 50,,30,30,8/17/2021,2021-09-03 [Closed],,,2077/2078
+672,NMBHF1,NMB Hybrid Fund L- 1,,20,20,8/17/2021,2021-09-03 [Closed],,,2077/2078
+673,API,Api Power Company Limited,10.5,0.55,11.05,8/17/2021,2021-09-03 [Closed],,,2077/2078
+674,SFMF,Sunrise First Mutual Fund,,50,50,8/16/2021,2021-09-01 [Closed],,,2077/2078
+675,NGPL,Ngadi Group Power Limited,20,1.05,21.05,8/15/2021,2021-09-03 [Closed],,,2077/2078
+676,MMFDB,Mirmire Laghubitta Bittiya Sanstha Limited,20,,20,8/15/2021,2022-01-03 [Closed],,,2077/2078
+677,SPDL,Synergy Power Development Limited,10,0.53,10.53,8/9/2021,2021-08-20 [Closed],,,2077/2078
+678,SEF,Siddhartha Equity Fund,,30,30,8/6/2021,2021-08-16 [Closed],,,2077/2078
+679,SIGS2,Siddhartha Investment Growth Scheme-2,,30,30,8/6/2021,2021-08-16 [Closed],,,2077/2078
+680,KEF,Kumari Equity Fund,,5,5,8/2/2021,2021-08-09 [Closed],,,2077/2078
+681,NICGF,NIC Asia Growth Fund,,30,30,8/1/2021,2021-09-12 [Closed],,,2077/2078
+682,NICBF,NIC ASIA Balanced Fund,,30,30,8/1/2021,2021-09-12 [Closed],,,2077/2078
+683,NADDF,NIC Asia Dynamic Debt Fund,,10,10,8/1/2021,2021-08-12 [Closed],,,2077/2078
+684,NIBLPF,NIBL Pragati Fund,,50,50,7/30/2021,2021-08-13 [Closed],,,2077/2078
+685,NIBLSF,NIBL Sahabhagita Fund,,50,50,7/30/2021,2021-07-29 [Closed],,,2077/2078
+686,NIBSF1,NIBL Samriddhi Fund 1,,35,35,7/30/2021,2021-08-13 [Closed],,,2077/2078
+687,LEMF,Laxmi Equity Fund,,35,35,7/22/2021,2021-07-30 [Closed],,,2077/2078
+688,LUK,Laxmi Unnati Kosh,,25,25,7/20/2021,2021-07-28 [Closed],,,2077/2078
+689,GBIMEL,Global IME Capital Limited,70,30,100,,,,,2077/2078
+690,HATHY,Hathway Investment Nepal Limited,25,30,55,,,,,2077/2078
+691,ICRA,ICRA Nepal Limited,20,31.32,51.32,,,,,2077/2078
+692,NICACL,NIC Asia Capital Limited,,48,48,,,,,2077/2078
+693,PRABHU,Prabhu Capital Limited,28.39,17.61,46,,,,,2077/2078
+694,SIDCL,Siddhartha Capital Limited,,40,40,,,,,2077/2078
+695,SUCL,Sunrise Capital Limited (NCM/NIDC),,40,40,,,,,2077/2078
+696,CDS,CDS & Clearing Limited,,40,40,,,,,2077/2078
+697,NABILINV,Nabil Investment Banking Limited,35,1.84,36.84,,,,,2077/2078
+698,NMBCAP,NMB Capital Limited,,30,30,,,,,2077/2078
+699,NIBLACE,NIBL Ace Capital Limited,,26,26,,,,,2077/2078
+700,SANCAP,Sanima Capital Limited,,25,25,,,,,2077/2078
+701,CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,25,25,,,,,2077/2078
+702,NBCL,Nepal Bangladesh Capital Limited,,19,19,,,,,2077/2078
+703,MuktinathCap,Muktinath Capital Limited,,18,18,,,,,2077/2078
+704,BOKCML,BOK Capital Market Limited,,18,18,,,,,2077/2078
+705,MCML,Mega Capital Markets Limited,,16,16,,,,,2077/2078
+706,GCL,Garima Capital Limited,,15.65,15.65,,,,,2077/2078
+707,MCL,Machhapuchchhre Capital Limited,7,6.4,13.4,,,,,2077/2078
+708,RBBMBL,RBB Merchant Banking Limited,,10,10,,,,,2077/2078
+709,CCML,Century Capital Markets Limited,,6.25,6.25,,,,,2077/2078
+710,SLI,Sanima Life Insurance Company Limited,4.2,0.22,4.42,4/13/2022,2022-06-22 [Closed],,,2076/2077
+711,NLIC,Nepal Life Insurance Company Limited,14,0.74,14.74,2/6/2022,2022-03-21 [Closed],,,2076/2077
+712,NLICL,National Life Insurance Company Limited,19,1,20,1/27/2022,2022-03-06 [Closed],,,2076/2077
+713,LICN,Life Insurance Corporation Nepal Limited,20,1.05,21.05,12/24/2021,2022-02-07 [Closed],,,2076/2077
+714,RLI,Reliance Life Insurance Limited,,5.26,5.26,12/5/2021,2021-12-12 [Closed],,,2076/2077
+715,ALICL,Asian Life Insurance Company Limited,25,2,27,11/17/2021,2022-01-26 [Closed],,,2076/2077
+716,JLI,Jyoti Life Insurance Company Limited,10,0.53,10.53,11/1/2021,2022-02-07 [Closed],,,2076/2077
+717,SLICL,Surya Life Insurance Company Limited,12.7,0.67,13.37,10/31/2021,2021-12-24 [Closed],,,2076/2077
+718,PLIC,Prime Life Insurance Company Limited,15,0.87,15.87,9/26/2021,2021-11-26 [Closed],,,2076/2077
+719,RURU,Ru Ru Jalbidhyut Pariyojana Limited,,10.53,10.53,8/18/2021,2021-09-23 [Closed],,,2076/2077
+720,NRIC,Nepal Reinsurance Company Limited,16.5,2.5,19,6/22/2021,2021-12-29 [Closed],,,2076/2077
+721,NAGRO,Nepal Agro Laghubitta Bittiya Sanstha Limited,14,,14,6/14/2021,2021-06-22 [Closed],,,2076/2077
+722,NLG,NLG Insurance Company Limited,10,0.53,10.53,6/1/2021,2021-07-29 [Closed],,,2076/2077
+723,NIL,Neco Insurance Limited,15.5,0.82,16.32,5/24/2021,2021-07-02 [Closed],,,2076/2077
+724,SIC,Sagarmatha Insurance Company Limited,11,0.58,11.58,5/19/2021,2021-07-01 [Closed],,,2076/2077
+725,RADHI,Radhi Bidyut Company Limited,36.5,,36.5,5/17/2021,2021-06-29 [Closed],,,2076/2077
+726,LGIL,Lumbini General Insurance Limited,5,5,10,4/16/2021,2021-05-28 [Closed],,,2076/2077
+727,EDBL,Excel Development Bank Limited,12,0.63,12.63,4/9/2021,2021-09-17 [Closed],,,2076/2077
+728,STC,Salt Trading Corporation Limited,20,5,25,4/5/2021,2021-10-19 [Closed],,,2076/2077
+729,CIT,Citizen Investment Trust,9,8.89,17.89,4/4/2021,2021-06-22 [Closed],,,2076/2077
+730,SIL,Siddhartha Insurance Limited,12,3.79,15.79,3/25/2021,2021-05-28 [Closed],,,2076/2077
+731,SLBS,Suryodaya Laghubitta Bittiya Sanstha Limited,15.35,0.81,16.15,3/15/2021,2021-04-01 [Closed],,,2076/2077
+732,USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,17.81,,17.81,3/9/2021,2021-03-31 [Closed],,,2076/2077
+733,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,12,0.63,12.63,3/9/2021,2021-03-30 [Closed],,,2076/2077
+734,NHDL,Nepal Hydro Developer Limited,15,0.79,15.79,3/7/2021,2021-03-16 [Closed],,,2076/2077
+735,RLFL,Reliance Finance Limited,10,0.53,10.53,3/5/2021,2021-04-23 [Closed],,,2076/2077
+736,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,10,,10,3/5/2021,2021-04-04 [Closed],,,2076/2077
+737,EIC,Everest Insurance Company Limited,8,0.42,8.42,3/5/2021,2021-05-12 [Closed],,,2076/2077
+738,NTC,Nepal Doorsanchar Company Limited,,40,40,3/3/2021,2021-03-12 [Closed],,,2076/2077
+739,SADBL,Shangrila Development Bank Limited,5,0.26,5.26,2/28/2021,2021-03-23 [Closed],,,2076/2077
+740,ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,8.85,,8.85,2/24/2021,2021-03-31 [Closed],,,2076/2077
+741,NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,8.12,0.43,8.55,2/24/2021,2021-04-01 [Closed],,,2076/2077
+742,IGIL,IME General Insurance Limited,7,0.37,7.37,2/17/2021,2021-04-15 [Closed],,,2076/2077
+743,HGI,Himalayan General Insurance Company Limited,3,3.75,6.75,2/16/2021,2021-05-27 [Closed],,,2076/2077
+744,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,2/14/2021,2021-03-23 [Closed],,,2076/2077
+745,PRIN,Prabhu Insurance Company Limited,10,0.53,10.53,2/14/2021,2021-05-09 [Closed],,,2076/2077
+746,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,15,5,20,2/11/2021,2021-03-23 [Closed],,,2076/2077
+747,PICL,Prudential Insurance Company Limited,8,0.42,8.42,2/8/2021,2021-05-02 [Closed],,,2076/2077
+748,MLBL,Mahalaxmi Bikas Bank Limited,8.8,0.46,9.26,2/3/2021,2021-03-16 [Closed],,,2076/2077
+749,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,49.4,2.6,52,2/2/2021,2021-05-06 [Closed],,,2076/2077
+750,SABSL,Sabaiko Laghubitta Bittiya Sanstha Limited,10.5,0.55,11.05,1/31/2021,2021-03-12 [Closed],,,2076/2077
+751,NICL,Nepal Insurance Company Limited,8,2,10,1/22/2021,2021-03-30 [Closed],,,2076/2077
+752,MSMBS,Mahila Sahayatra Laghubitta Bittiya Sanstha Limited,10,0.53,10.53,1/21/2021,2021-03-14 [Closed],,,2076/2077
+753,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,20,1.05,21.05,1/18/2021,2021-02-12 [Closed],,,2076/2077
+754,GRDBL,Green Development Bank Limited,3.8,0.2,4,1/13/2021,2021-03-30 [Closed],,,2076/2077
+755,PIC,Premier Insurance Company (Nepal) Limited,,11.05,11.05,1/12/2021,2021-03-24 [Closed],,,2076/2077
+756,CBL,Civil Bank Limited,8,0.42,8.42,1/12/2021,2021-02-05 [Closed],,,2076/2077
+757,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),3.5,0.18,3.68,1/12/2021,2021-03-04 [Closed],,,2076/2077
+758,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,13,0.68,13.68,1/10/2021,2021-02-23 [Closed],,,2076/2077
+759,NLBBL,Nerude Laghubitta Bittiya Sanstha Limited,8,0.42,8.42,1/10/2021,2021-02-19 [Closed],,,2076/2077
+760,TRH,Taragaon Regency Hotel Limited,,10,10,1/8/2021,2021-02-12 [Closed],,,2076/2077
+761,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,25,6.58,31.58,1/7/2021,2021-02-17 [Closed],,,2076/2077
+762,NIBPO,Nepal Investment Bank Limited Promoter Share,13,5.5,18.5,1/7/2021,2021-01-06 [Closed],,,2076/2077
+763,GMFBS,Ganapati Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,1/7/2021,2021-02-26 [Closed],,,2076/2077
+764,SICL,Shikhar Insurance Company Limited,27.77,1.46,29.23,1/5/2021,2021-03-10 [Closed],,,2076/2077
+765,NMFBS,National Laghubitta Bittiya Sanstha Limited,21,6,27,1/4/2021,2021-02-26 [Closed],,,2076/2077
+766,NRN,NRN Infrastructure and Development Limited,2.85,0.15,3,1/1/2021,2021-01-25 [Closed],,,2076/2077
+767,CFCL,Central Finance Limited,7,3,10,12/28/2020,2021-01-25 [Closed],,,2076/2077
+768,GBBL,Garima Bikas Bank Limited,13.5,0.71,14.21,12/27/2020,2021-01-25 [Closed],,,2076/2077
+769,SFFIL,Srijana Finance Limited,13.59,0.68,14.27,12/24/2020,2021-03-14 [Closed],,,2076/2077
+770,NEPSE,Nepal Stock Exchange Limited,20,30,50,12/23/2020,2021-01-02 [Closed],,,2076/2077
+771,NABIL,Nabil Bank Limited,33.5,1.76,35.26,12/22/2020,2020-12-30 [Closed],,,2076/2077
+772,NGPL,Ngadi Group Power Limited,10,0.53,10.53,12/22/2020,2020-12-30 [Closed],,,2076/2077
+773,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,19,1,20,12/21/2020,2021-01-01 [Closed],,,2076/2077
+774,NMB,NMB Bank Limited,13,3.2,16.2,12/21/2020,2020-12-31 [Closed],,,2076/2077
+775,PCBL,Prime Commercial Bank Limited,15,,15,12/21/2020,2021-01-04 [Closed],,,2076/2077
+776,BPCL,Butwal Power Company Limited,10,15,25,12/20/2020,2021-01-01 [Closed],,,2076/2077
+777,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,15,8.16,23.16,12/20/2020,2021-01-01 [Closed],,,2076/2077
+778,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,19.01,1,20.01,12/20/2020,2021-03-12 [Closed],,,2076/2077
+779,NIB,Nepal Investment Bank Limited,13,5.5,18.5,12/20/2020,2021-01-06 [Closed],,,2076/2077
+780,SHINE,Shine Resunga Development Bank Limited,13,,13,12/20/2020,2020-12-31 [Closed],,,2076/2077
+781,GFCL,Goodwill Finance Company Limited,8.4,3.6,12,12/20/2020,2021-01-01 [Closed],,,2076/2077
+782,NCCB,Nepal Credit and Commerce Bank Limited,10.27,0.54,10.81,12/20/2020,2021-01-05 [Closed],,,2076/2077
+783,PFL,Pokhara Finance Limited,5,0.26,5.26,12/20/2020,2021-01-01 [Closed],,,2076/2077
+784,KSBBL,Kamana Sewa Bikas Bank Limited,4.4,0.23,4.63,12/20/2020,2020-12-31 [Closed],,,2076/2077
+785,HDL,Himalayan Distillery Limited,50,50,100,12/18/2020,2021-01-01 [Closed],,,2076/2077
+786,JBBL,Jyoti Bikash Bank Limited,10,,10,12/18/2020,2021-01-13 [Closed],,,2076/2077
+787,NBL,Nepal Bank Limited,12,4,16,12/17/2020,2020-12-31 [Closed],,,2076/2077
+788,MEGA,Mega Bank Nepal Limited,10,3.05,13.05,12/17/2020,2021-01-01 [Closed],,,2076/2077
+789,TMDBL,Tinau Mission Development Bank Limited,6,,6,12/17/2020,2021-01-15 [Closed],,,2076/2077
+790,CHL,Chhyangdi Hydropower Company Limited,5,0.26,5.26,12/16/2020,2021-01-01 [Closed],,,2076/2077
+791,SPDL,Synergy Power Development Limited,4.75,0.25,5,12/16/2020,2020-12-27 [Closed],,,2076/2077
+792,SPARS,Sparsha Laghubitta Bittiya Sanstha Limited,19.5,1.03,20.53,12/15/2020,2020-12-30 [Closed],,,2076/2077
+793,LBL,Laxmi Bank Limited,9,2.5,11.5,12/15/2020,2021-01-01 [Closed],,,2076/2077
+794,GILB,Global IME Laghubitta Bittiya Sanstha Limited,27.47,1.45,28.92,12/14/2020,2020-12-30 [Closed],,,2076/2077
+795,ADBL,Agricultural Development Bank Limited,15,0.79,15.79,12/14/2020,2020-12-30 [Closed],,,2076/2077
+796,CCBL,Century Commercial Bank Limited,5.25,2.25,7.5,12/14/2020,2020-12-31 [Closed],,,2076/2077
+797,BARUN,Barun Hydropower Company Limited,5,0.26,5.26,12/14/2020,2020-12-31 [Closed],,,2076/2077
+798,SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,18,0.95,20,12/13/2020,2020-12-31 [Closed],,,2076/2077
+799,GMFIL,Guheswori Merchant Banking & Finance Limited,8,3.4,11.4,12/10/2020,2021-01-05 [Closed],,,2076/2077
+800,UMHL,United Modi Hydropower Limited,,5.26,5.26,12/10/2020,2020-12-20 [Closed],,,2076/2077
+801,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,25,1.32,26.32,12/8/2020,2020-12-31 [Closed],,,2076/2077
+802,LBBL,Lumbini Bikas Bank Limited,7,3,10,12/8/2020,2020-12-29 [Closed],,,2076/2077
+803,MNBBL,Muktinath Bikas Bank Limited,11.25,4.26,15.51,12/7/2020,2020-12-28 [Closed],,,2076/2077
+804,ICFC,ICFC Finance Limited,10.5,4.5,15,12/7/2020,2021-01-03 [Closed],,,2076/2077
+805,PRVU,Prabhu Bank Limited,10,0.53,10.52,12/7/2020,2020-12-25 [Closed],,,2076/2077
+806,MFIL,Manjushree Finance Limited,18,5.5,23.5,12/6/2020,2020-12-30 [Closed],,,2076/2077
+807,MDB,Miteri Development Bank Limited,15,0.79,15.79,12/6/2020,2020-12-29 [Closed],,,2076/2077
+808,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,14.25,0.75,15,12/6/2020,2021-01-22 [Closed],,,2076/2077
+809,SBL,Siddhartha Bank Limited,12,3,15,12/6/2020,2021-01-12 [Closed],,,2076/2077
+810,SIFC,Shree Investment Finance Company Limited,7.37,3.16,10.53,12/4/2020,2020-12-30 [Closed],,,2076/2077
+811,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,22,7,29,12/3/2020,2020-12-30 [Closed],,,2076/2077
+812,WOMI,Womi Laghubitta Bittiya Sanstha Limited,30,,30,12/2/2020,2020-12-30 [Closed],,,2076/2077
+813,CHCL,Chilime Hydro power Company Limited,10,10,20,12/1/2020,2020-12-14 [Closed],,,2076/2077
+814,SHPC,Sanima Mai Hydropower Limited,10,5,15,12/1/2020,2020-12-28 [Closed],,,2076/2077
+815,NBB,Nepal Bangladesh Bank Limited,6,2.42,8.42,12/1/2020,2020-12-25 [Closed],,,2076/2077
+816,HBL,Himalayan Bank Limited,14,6,20,11/30/2020,2020-12-29 [Closed],,,2076/2077
+817,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,12.39,0.65,13.04,11/29/2020,2021-02-27 [Closed],,,2076/2077
+818,AHPC,Arun Valley Hydropower Development Company Limited,5,0.26,5.26,11/29/2020,2020-12-11 [Closed],,,2076/2077
+819,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,19,1,20,11/25/2020,2020-12-29 [Closed],,,2076/2077
+820,SRBL,Sunrise Bank Limited,5.8,2.48,8.28,11/23/2020,2020-12-22 [Closed],,,2076/2077
+821,SBI,Nepal SBI Bank Limited,6,3.47,9.47,11/20/2020,2020-12-30 [Closed],,,2076/2077
+822,RHPC,Ridi Hydropower Development Company Limited,5,0.26,5.26,11/20/2020,2020-11-30 [Closed],,,2076/2077
+823,AKPL,Arun Kabeli Power Limited,5.71,0.29,6,11/19/2020,2020-11-27 [Closed],,,2076/2077
+824,MMFDB,Mirmire Laghubitta Bittiya Sanstha Limited,9.2,0.48,9.68,11/12/2020,2021-03-21 [Closed],,,2076/2077
+825,EBL,Everest Bank Limited,5,5.53,10.53,11/5/2020,2020-12-25 [Closed],,,2076/2077
+826,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,16.94,0.89,17.83,11/4/2020,2021-01-01 [Closed],,,2076/2077
+827,RMDC,RMDC Laghubitta Bittiya Sanstha Limited,15,5,20,11/2/2020,2020-11-23 [Closed],,,2076/2077
+828,API,Api Power Company Limited,9,,9,11/1/2020,2020-11-16 [Closed],,,2076/2077
+829,SCB,Standard Chartered Bank Nepal Limited,7,4.84,11.84,10/30/2020,2020-12-24 [Closed],,,2076/2077
+830,GBIME,Global IME Bank Limited,14,2,16,10/28/2020,2020-12-30 [Closed],,,2076/2077
+831,KBL,Kumari Bank Limited,10.85,3.15,14,10/22/2020,2020-11-30 [Closed],,,2076/2077
+832,NICA,NIC Asia Bank Limited,19,1,20,10/21/2020,2020-11-25 [Closed],,,2076/2077
+833,CZBIL,Citizens Bank International Limited,8,3,11,10/19/2020,2020-11-26 [Closed],,,2076/2077
+834,SHIVM,Shivam Cements Limited,,24.21,24.21,10/15/2020,2020-10-29 [Closed],,,2076/2077
+835,SANIMA,Sanima Bank Limited,10,3.6,13.6,10/14/2020,2020-11-02 [Closed],,,2076/2077
+836,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,9,3.63,12.63,10/11/2020,2020-12-25 [Closed],,,2076/2077
+837,SAEF,Sanima Equity Fund,,7,7,10/4/2020,2020-10-30 [Closed],,,2076/2077
+838,BOKL,Bank of Kathmandu Limited,13,3,16,10/1/2020,2020-11-13 [Closed],,,2076/2077
+839,NLO,Nepal Lube Oil Limited,,10,10,9/30/2020,2020-10-08 [Closed],,,2076/2077
+840,UNL,Unilever Nepal Limited,,100,100,9/27/2020,2020-11-12 [Closed],,,2076/2077
+841,NMBHF1,NMB Hybrid Fund L- 1,,8,8,9/21/2020,2020-10-02 [Closed],,,2076/2077
+842,NMB50,NMB 50,,5,5,9/21/2020,2020-10-02 [Closed],,,2076/2077
+843,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,15,0.79,15.79,9/17/2020,2020-12-27 [Closed],,,2076/2077
+844,MBL,Machhapuchchhre Bank Limited,7.03,3.37,10.4,9/17/2020,2020-10-08 [Closed],,,2076/2077
+845,CMF1,Citizens Mutual Fund-1,,15,15,9/15/2020,2020-10-01 [Closed],,,2076/2077
+846,CMF2,Citizens Mutual Fund - 2,,10,10,9/15/2020,2020-10-01 [Closed],,,2076/2077
+847,SFMF,Sunrise First Mutual Fund,,7,7,9/13/2020,2020-09-27 [Closed],,,2076/2077
+848,GIMES1,Global IME Samunnat Scheme 1,,4,4,8/31/2020,2020-09-25 [Closed],,,2076/2077
+849,LEMF,Laxmi Equity Fund,,4.25,4.25,8/30/2020,2020-09-08 [Closed],,,2076/2077
+850,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,9.5,4.18,13.68,8/27/2020,2020-11-20 [Closed],,,2076/2077
+851,NBF2,Nabil Balanced Fund - 2,,9,9,8/27/2020,2020-09-10 [Closed],,,2076/2077
+852,NEF,Nabil Equity Fund,,6,6,8/27/2020,2020-09-10 [Closed],,,2076/2077
+853,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,20,6.32,26.32,8/23/2020,2020-12-20 [Closed],,,2076/2077
+854,NIBLSF,NIBL Sahabhagita Fund,,8.25,8.25,8/19/2020,2020-08-07 [Closed],,,2076/2077
+855,NIBSF1,NIBL Samriddhi Fund 1,,12,12,8/14/2020,2020-08-21 [Closed],,,2076/2077
+856,NICGF,NIC Asia Growth Fund,,12,12,8/11/2020,2020-09-10 [Closed],,,2076/2077
+857,NICBF,NIC ASIA Balanced Fund,,8,8,8/11/2020,2020-09-10 [Closed],,,2076/2077
+858,SEF,Siddhartha Equity Fund,,7.5,7.5,8/9/2020,2020-08-16 [Closed],,,2076/2077
+859,SIGS2,Siddhartha Investment Growth Scheme-2,,5,5,8/9/2020,2020-08-16 [Closed],,,2076/2077
+860,ICRA,ICRA Nepal Limited,150,51.5,201.5,,,,,2076/2077
+861,NIBLACE,NIBL Ace Capital Limited,,22.22,22.22,,,,,2076/2077
+862,CARE,Care Ratings Nepal Limited,,21.05,21.05,,,,,2076/2077
+863,NMBCAP,NMB Capital Limited,,21.05,21.05,,,,,2076/2077
+864,NABILINV,Nabil Investment Banking Limited,,20,20,,,,,2076/2077
+865,NOCL,Nepal Oil Corporation Limited,,20,20,,,,,2076/2077
+866,NICACL,NIC Asia Capital Limited,,18,18,,,,,2076/2077
+867,CDS,CDS & Clearing Limited,,15,15,,,,,2076/2077
+868,SANCAP,Sanima Capital Limited,,8.5,8.5,,,,,2076/2077
+869,GLICL,Gurans Life Insurance Company Limited,7.44,0.39,7.83,,2022-10-12 [Closed],,,2076/2077
+870,MCML,Mega Capital Markets Limited,,7,7,,,,,2076/2077
+871,GBIMEL,Global IME Capital Limited,,6.5,6.5,,,,,2076/2077
+872,MCL,Machhapuchchhre Capital Limited,,6.4,6.4,,,,,2076/2077
+873,SHBL,Sahara Bikas Bank Limited,5.05,0.27,5.32,,,,,2076/2077
+874,BOKCML,BOK Capital Market Limited,,4.5,4.5,,,,,2076/2077
+875,RBBL,Rastriya Banijya Bank Limited,2,2.5,4.5,,,,,2076/2077
+876,KCL,Kumari Capital Limited,,4,4,,,,,2076/2077
+877,CCML,Century Capital Markets Limited,,4,4,,,,,2076/2077
+878,NBCL,Nepal Bangladesh Capital Limited,,2,2,,,,,2076/2077
